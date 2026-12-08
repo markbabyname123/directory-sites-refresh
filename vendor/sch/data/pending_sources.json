@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Minnesota State Grant",
+    "source": "Minnesota Office of Higher Education",
+    "reason": "The student page that was opened did not state a current award amount. It gave an average from fiscal year 2024. Left out rather than publish a stale average as this year's award."
+  },
+  {
+    "name": "Cal Grant",
+    "source": "California Student Aid Commission",
+    "reason": "Official csac.ca.gov pages returned HTTP 405 or a bot check on November 30, 2026, so no Cal Grant amount or deadline was recorded."
+  },
+  {
+    "name": "Louisiana GO Grant and TOPS",
+    "source": "Louisiana Office of Student Financial Assistance",
+    "reason": "The documents that loaded were not a current 2026-27 student award page."
+  },
+  {
+    "name": "Colorado state grants and College Opportunity Fund",
+    "source": "Colorado Department of Higher Education",
+    "reason": "No current student award page with a 2026-27 amount was opened."
+  },
+  {
+    "name": "Access Missouri",
+    "source": "Missouri Department of Higher Education and Workforce Development",
+    "reason": "The program page timed out. News headlines were not used."
+  },
+  {
+    "name": "Iowa Tuition Grant",
+    "source": "Iowa College Aid",
+    "reason": "Pages that loaded described the application but not a current dollar amount and program date."
+  },
+  {
+    "name": "State programs not opened",
+    "source": "State higher-education agencies",
+    "reason": "Alaska, Arkansas, Delaware, Hawaii, Idaho, Kansas, Maine, Mississippi, Montana, North Dakota, Nebraska, New Hampshire, New Mexico, Nevada, Rhode Island, South Dakota, Utah, Vermont, West Virginia, and Wyoming were not verified in this pass."
+  },
+  {
+    "name": "Society of Women Engineers scholarships",
+    "source": "https://swe.org/scholarships/",
+    "reason": "The official page states 2027 deadlines but not a per-student award amount. It says nearly $1.8 million was awarded in 2026. Left out rather than treat that total as one student's award."
+  },
+  {
+    "name": "Nurses Educational Funds",
+    "source": "https://n-e-f.org/",
+    "reason": "The pages opened state a February 1, 2027 close and eligibility, but not a dollar amount."
+  },
+  {
+    "name": "UNCF General Scholarship",
+    "source": "UNCF article, not the application form",
+    "reason": "The opened page is an article that says the award is up to $5,000 and generally closes March 31. It is not the application page, and the eligibility language is hedged. Left out."
+  },
+  {
+    "name": "ACS Scholars, NSBE, and AFCEA STEM Majors",
+    "source": "Each organization's own site",
+    "reason": "ACS Scholars is closed. NSBE pages disagreed on the deadline. AFCEA lists amounts and a January 1, 2027 open date, not an application deadline."
+  },
+  {
+    "name": "Iraq and Afghanistan Service Grant",
+    "source": "Federal Student Aid Handbook, Volume 7, Chapter 1, 2026-27",
+    "reason": "Not listed. The handbook treats the former grant as a Pell eligibility path, not a separate award."
+  },
+  {
+    "name": "Udall award date",
+    "source": "Udall Foundation",
+    "reason": "The scholarship is listed because the 2027 materials state a $7,500 award and eligibility. They do not state a national calendar deadline, so the record has no countdown."
+  }
+]

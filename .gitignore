@@ -1,0 +1,6 @@
+work/
+zips
+zips/
+out/
+__pycache__/
+*.pyc

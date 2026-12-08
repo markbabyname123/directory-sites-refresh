@@ -1,0 +1,58 @@
+name: Daily refresh (directory sites)
+# Pulls fresh public data for the 16 directory sites, rebuilds each site on top of its last published
+# snapshot, and publishes the result as the new snapshot (release "current"). The deploy to Cloudflare
+# Pages runs from markbabyname123/civic-sites (directory-deploy.yml), which holds the Cloudflare token.
+on:
+  schedule:
+    - cron: "5 9 * * *"     # 4:05 AM ET (EST) every day
+  workflow_dispatch:
+    inputs:
+      sites:
+        description: "Projects to refresh, space separated (blank = all 16)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: { group: directory-refresh, cancel-in-progress: false }
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download the published snapshots
+        run: |
+          mkdir -p zips
+          SITES="${{ inputs.sites }}"; [ -z "$SITES" ] && SITES=$(python -c "import json;print(' '.join(json.load(open('sites.json'))))")
+          for p in $SITES; do gh release download current -p "$p.zip" -D zips --clobber; done
+          ls -la zips
+      - name: Fetch public sources
+        id: fetch
+        continue-on-error: true
+        run: python run.py fetch ${{ inputs.sites }} --keep-going
+      - name: Rebuild sites
+        run: python run.py build ${{ inputs.sites }} --keep-going --package dist
+      - name: Publish new snapshots
+        run: |
+          LIST=""
+          if [ -f dist/deploy-list.txt ]; then
+            for p in $(cat dist/deploy-list.txt); do gh release upload current "dist/$p.zip" --clobber && LIST="$LIST $p"; done
+          fi
+          python -c "import json,sys,datetime,zoneinfo;d=datetime.datetime.now(zoneinfo.ZoneInfo('America/New_York')).date().isoformat();json.dump({'date':d,'sites':sys.argv[1:]},open('state/last-publish.json','w'),indent=1)" $LIST
+          cat state/last-publish.json
+      - name: Commit state
+        run: |
+          git config user.name "directory-sites-refresh"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          if git diff --cached --quiet; then echo "No state change."; else
+            git commit -qm "Daily refresh $(date -u +%F)"
+            git pull -q --rebase && git push -q
+          fi
+      - name: Flag source failures
+        if: steps.fetch.outcome == 'failure'
+        run: echo "::warning::One or more sources failed to fetch today. Their sites kept the previous data and still refreshed date-driven labels. See the Fetch step log."
