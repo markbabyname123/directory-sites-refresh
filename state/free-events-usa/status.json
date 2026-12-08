@@ -1,0 +1,101 @@
+{
+ "built_at": "2026-12-08T18:52:06.067022+00:00",
+ "by_city": [
+  {
+   "city": "Austin",
+   "count": 228,
+   "state": "TX"
+  },
+  {
+   "city": "Queens",
+   "count": 15,
+   "state": "NY"
+  },
+  {
+   "city": "Manhattan",
+   "count": 14,
+   "state": "NY"
+  },
+  {
+   "city": "New York",
+   "count": 11,
+   "state": "NY"
+  },
+  {
+   "city": "Brooklyn",
+   "count": 10,
+   "state": "NY"
+  },
+  {
+   "city": "Bronx",
+   "count": 10,
+   "state": "NY"
+  },
+  {
+   "city": "Staten Island",
+   "count": 3,
+   "state": "NY"
+  }
+ ],
+ "by_source": {
+  "austin-public-library": 228,
+  "nyc-parks": 63
+ },
+ "country": "US",
+ "editorial_date": "2026-12-08",
+ "event_count": 291,
+ "rejected": {
+  "cancelled": 6,
+  "duplicate": 6,
+  "past": 1
+ },
+ "site_url": "https://freeeventsusa.com",
+ "sources": [
+  {
+   "detail": "HTTPError: HTTP Error 503: Service Unavailable Kept the previous upcoming rows from this source.",
+   "id": "chicago-public-library",
+   "parsed": 0,
+   "status": "error"
+  },
+  {
+   "detail": "Read 599 rows. Kept those whose text says the event is free.",
+   "id": "nyc-parks",
+   "parsed": 64,
+   "status": "live"
+  },
+  {
+   "detail": "Read the public RSS feed (240 items).",
+   "id": "austin-public-library",
+   "parsed": 240,
+   "status": "live"
+  },
+  {
+   "detail": "HTTPError: HTTP Error 503: Service Unavailable Kept the previous upcoming rows from this source.",
+   "id": "library-of-congress",
+   "parsed": 0,
+   "status": "error"
+  },
+  {
+   "detail": "Read 0 upcoming rows. Kept those with admission marked free.",
+   "id": "empire-state-plaza",
+   "parsed": 0,
+   "status": "live"
+  },
+  {
+   "detail": "Pending. Set the NPS_API_KEY secret to query developer.nps.gov. No events are invented without it.",
+   "id": "national-park-service",
+   "parsed": 0,
+   "status": "pending"
+  },
+  {
+   "detail": "Pending. Set the TICKETMASTER_API_KEY secret. The fetcher keeps US events whose price ranges are all $0 and drops every other country.",
+   "id": "ticketmaster",
+   "parsed": 0,
+   "status": "pending"
+  }
+ ],
+ "weekend": [
+  "2026-12-12",
+  "2026-12-13"
+ ]
+}

@@ -1,0 +1,1929 @@
+{
+ "grants-356204": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.NS1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "1,500,000",
+  "closeDate": "2027-01-26",
+  "eligibility": [
+   "State governments",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public housing authorities/Indian housing authorities",
+   "County governments",
+   "Independent school districts",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "City or township governments",
+   "For profit organizations other than small businesses",
+   "Small businesses",
+   "Special district governments",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": "11,250,000",
+  "floor": null,
+  "id": "grants-356204",
+  "instrument": "Grant",
+  "number": "RFA-NS-28-016",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-03",
+  "sourceId": "356204",
+  "summary": "The purpose of the NINDS Morris K. Udall Discovery Center Without Walls (DCWoW) initiative is to advance innovative discovery research in Parkinson's disease (PD) through interdisciplinary team science. The initiative brings together researchers to address a critical challenge through a single integrated project, with the immediate objective of understanding disease etiology and the broader goal of informing improved therapeutic strategies for PD.",
+  "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)"
+ },
+ "grants-358821": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.AA5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-02-10",
+  "eligibility": [
+   "State governments",
+   "Special district governments",
+   "City or township governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "County governments",
+   "Independent school districts",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "For profit organizations other than small businesses",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Private institutions of higher education",
+   "Small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": null,
+  "id": "grants-358821",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AA-28-005",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "358821",
+  "summary": "This NOFO is for the Administrative Resource component for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. Using advanced tools, the consortia will identify mechanisms and markers for prevention and intervention, standardize neurofunctional measures, and replicate findings. Each consortium's Administrative Resource component will serve as its lead application, describe the scientific rationale for its projects, and oversee activities. It will coordinate resources, communications, and data collection; manage advisory and steering committees; and support appropriate data access, integration, and interpretation.",
+  "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Administrative Resource Core (U24 Clinical Trial Optional)"
+ },
+ "grants-358826": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.AA5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-02-10",
+  "eligibility": [
+   "State governments",
+   "Independent school districts",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "City or township governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Special district governments",
+   "Small businesses",
+   "Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": null,
+  "id": "grants-358826",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AA-28-006",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "358826",
+  "summary": "This NOFO is for the Research Resource Cores for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. The goal is to identify mechanisms and markers for prevention and intervention. Within each consortium, Research Resource Cores will provide centralized technologies, services, and expertise to research projects and coordinate with Administrative Resource Cores. They will integrate multimodal data, harmonize protocols, support analysis and secure data sharing, and strengthen data quality, reproducibility, and collaboration across projects.",
+  "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)"
+ },
+ "grants-358827": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.AA1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-02-10",
+  "eligibility": [
+   "Special district governments",
+   "State governments",
+   "Native American tribal governments (Federally recognized)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "Small businesses",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "City or township governments",
+   "County governments",
+   "For profit organizations other than small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Independent school districts"
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": null,
+  "id": "grants-358827",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AA-28-007",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "358827",
+  "summary": "This NOFO is for the Research Projects for NIAAA's Integrative Neuroscience Initiative on Alcoholism. This initiative will be comprised of two multisite consortia to study how brain–body dysregulation contributes to excessive drinking and Alcohol Use Disorder. One will focus on stress and negative effect; the other on neuroimmune and neuroinflammatory mechanisms. Each consortium will include coordinated, hypothesis-driven Research Projects, an Administrative Resource Core, and an optional Research Resource Core. Research projects will use advanced tools across biological levels, standardize protocols and measures, and share harmonized data and resources to strengthen reproducibility and identify mechanisms relevant to prevention and intervention.",
+  "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)"
+ },
+ "grants-359073": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.00S",
+   "93.8RP",
+   "93.ADR",
+   "93.AGR",
+   "93.AR1",
+   "93.DC1",
+   "93.ESR",
+   "93.HG1",
+   "93.HL2",
+   "93.NR1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-10-15",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "For profit organizations other than small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments",
+   "City or township governments",
+   "County governments",
+   "Small businesses",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Private institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "State governments"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-359073",
+  "instrument": "Grant",
+  "number": "PAR-28-102",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "359073",
+  "summary": "This Notice of Funding Opportunity (NOFO) solicits applications that propose to conduct time-sensitive ancillary studies in conjunction with privately or publicly funded, active, ongoing clinical projects (parent projects). The parent project can be an interventional clinical trial, or a clinical study such as an observational study, or a disease-specific repository that will be actively collecting patient samples or clinical data. The parent project(s) should provide a cohort of well-characterized patients, infrastructure, data, and biological samples for the ancillary study. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument. Successful ancillary studies will enhance the scientific content and value of the parent projects, improve the research community's understanding of a disease or organ system and thus may identify novel targets for diagnosis, treatment, and prevention of disease.",
+  "title": "Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed)"
+ },
+ "grants-359827": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.242",
+   "93.393",
+   "93.543",
+   "93.846",
+   "93.853",
+   "93.HDT",
+   "93.TR3",
+   "93.TR7"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "175,000",
+  "closeDate": "2029-05-25",
+  "eligibility": [
+   "County governments",
+   "Private institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Special district governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "City or township governments",
+   "State governments",
+   "Public and State controlled institutions of higher education",
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Small businesses"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-359827",
+  "instrument": "Grant",
+  "number": "PAR-28-030",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "359827",
+  "summary": "NIH established a clinical genomics infrastructure to develop an openly accessible knowledge base that promotes data sharing and provides standardized infrastructure and tools for determining the clinical relevance of genetic variants through two initiatives: the Clinical Genomics Resource (ClinGen) and the Clinical Variant Database (ClinVar) of clinical variation. ClinGen defines the clinical relevance of genes and variants for use in precision medicine and research by standardizing clinical annotation and interpretation of variants and implementing evidence-based expert consensus assertions. ClinVar is a publicly and freely available database that aggregates information about genomic variation and its relationship to human health. The purpose of this Notice of Funding Opportunity (NOFO) is to establish Expert Panels that will select genes and genomic variants associated with diseases or conditions of high priority to participating NIH Institutes and Centers (ICs) and systematically determine their clinical significance for diagnosis and treatment of these diseases or conditions. The Genomic Curation Expert Panels funded through this NOFO are required to utilize the NHGRI ClinGen and the NCBI ClinVar procedures, interfaces, tools, and informatics infrastructure.",
+  "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)"
+ },
+ "grants-360385": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.473",
+   "93.AA1",
+   "93.AGR",
+   "93.AR1",
+   "93.CA1",
+   "93.DE1",
+   "93.HDR",
+   "93.HEA",
+   "93.HL2",
+   "93.KRP"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "550,000",
+  "closeDate": "2028-09-28",
+  "eligibility": [
+   "For profit organizations other than small businesses",
+   "State governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal governments (Federally recognized)",
+   "Small businesses",
+   "County governments",
+   "Independent school districts",
+   "City or township governments",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public housing authorities/Indian housing authorities"
+  ],
+  "estimatedFunding": "1,750,000",
+  "floor": null,
+  "id": "grants-360385",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-NS-28-017",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "360385",
+  "summary": "This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for specific or co-occurring pain conditions. High-priority areas include research testing existing medications, devices, and repurposed therapeutics. This NOFO may NOT be used for trials proposing interventions to establish initial efficacy of drugs, devices, or biologics for approval by the Food and Drug Administration (FDA).",
+  "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)"
+ },
+ "grants-360621": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.KRC"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "500,000",
+  "closeDate": "2027-03-05",
+  "eligibility": [
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "County governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public housing authorities/Indian housing authorities",
+   "Public and State controlled institutions of higher education",
+   "Independent school districts",
+   "Small businesses",
+   "For profit organizations other than small businesses"
+  ],
+  "estimatedFunding": "6,400,000",
+  "floor": null,
+  "id": "grants-360621",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-DK-28-212",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-07",
+  "sourceId": "360621",
+  "summary": "This Notice of Funding Opportunity (NOFO) requests applications for Genomic Research Centers (GRCs) and a Data Science Core for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new diagnostic biomarkers and outcome predictors to advance precision medicine for all IBD patients. The GRCs will enroll participants, collect biospecimens and clinical data, and conduct scientific projects. One GRC will serve as the IBDGC Data Science Core and will lead computational and bioinformatic analyses across the Consortium.",
+  "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional)"
+ },
+ "grants-360622": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.KRC"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "1,000,000",
+  "closeDate": "2027-02-10",
+  "eligibility": [
+   "Special district governments",
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public housing authorities/Indian housing authorities",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "County governments",
+   "For profit organizations other than small businesses",
+   "State governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Private institutions of higher education",
+   "City or township governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses"
+  ],
+  "estimatedFunding": "1,600,000",
+  "floor": null,
+  "id": "grants-360622",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-DK-28-215",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-07",
+  "sourceId": "360622",
+  "summary": "This Notice of Funding Opportunity (NOFO) requests applications for the Data Coordinating Center (DCC) for the continuation of the NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC). The NIDDK IBDGC will characterize the genetic architecture of inflammatory bowel disease (IBD) and the interactions of genetic and environmental factors in IBD development and progression and develop new diagnostic biomarkers and outcome predictors to advance precision medicine for all IBD patients. The DCC will coordinate all IBDGC activities, including common protocol development for participant enrollment, data collection and dissemination and collaborations with the IBD research community.",
+  "title": "The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Data Coordinating Center (U24 Clinical Trial Optional)"
+ },
+ "grants-360639": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.242",
+   "93.286",
+   "93.393",
+   "93.394",
+   "93.395",
+   "93.396",
+   "93.399",
+   "93.846",
+   "93.8RP",
+   "93.989",
+   "93.AGR",
+   "93.DE1",
+   "93.KRP",
+   "93.TR3",
+   "93.TR4"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2030-03-05",
+  "eligibility": [
+   "Native American tribal governments (Federally recognized)",
+   "County governments",
+   "City or township governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "For profit organizations other than small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Special district governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Independent school districts",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-360639",
+  "instrument": "Grant",
+  "number": "PA-28-023",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "360639",
+  "summary": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions and must also align with an area of interest identified by one of the RCF Finnish Research Flagships . Note while the Fogarty International Center (FIC) manages this program on behalf of NIH, FIC does not accept applications for this funding opportunity. The Research Project Grant (R01) mechanism supports discrete, specified, circumscribed projects based in scientific areas that represent the investigator's specific interests and competencies.",
+  "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)"
+ },
+ "grants-360646": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.1RP",
+   "93.637",
+   "93.8RP",
+   "93.989",
+   "93.AGR"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "300,000",
+  "closeDate": "2030-01-25",
+  "eligibility": [
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "Small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "County governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Private institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Special district governments",
+   "Public and State controlled institutions of higher education",
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-360646",
+  "instrument": "Grant",
+  "number": "PAR-28-066",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-03",
+  "sourceId": "360646",
+  "summary": "The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications responding to this NOFO should be mission-driven and result in significant public health impact. Applications should rigorously test scientific paradigms, advance understanding of key concepts or challenges in biomedical research, and propose highly impactful research. Applications proposing unexpected convergence of disciplines, new scientific directions, or the use of novel methodologies are encouraged.",
+  "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)"
+ },
+ "grants-361205": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.00S",
+   "93.24R",
+   "93.473",
+   "93.543",
+   "93.AGR",
+   "93.BZ1",
+   "93.DA1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2028-10-13",
+  "eligibility": [
+   "Special district governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "For profit organizations other than small businesses",
+   "Private institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "County governments",
+   "Public and State controlled institutions of higher education",
+   "State governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": null,
+  "id": "grants-361205",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-DA-28-014",
+  "numberOfAwards": "10",
+  "postedDate": "2026-12-07",
+  "sourceId": "361205",
+  "summary": "The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity), and environmental data from subjects behaving freely in naturalistic settings; and (2) new computational and theoretical models revealing how cognitive, physiological (including neural), and biomechanical processes interact as a system to produce behavior that is responsive to the organism's environment. This opportunity is intended to fund basic research involving human participants and/or non-human animals. Research including participants with psychiatric, neurological, or other diagnoses, or using disease-relevant animal models, will be supported when the goal is to understand fundamental behavioral processes across a range of biological contexts.",
+  "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)"
+ },
+ "grants-361369": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.24R",
+   "93.473",
+   "93.8RP",
+   "93.AA1",
+   "93.AGR",
+   "93.CA1",
+   "93.DE1",
+   "93.HEA",
+   "93.NS1",
+   "93.TR3",
+   "93.TR4"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "350,000",
+  "closeDate": "2029-10-01",
+  "eligibility": [
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "State governments",
+   "Independent school districts",
+   "Special district governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "For profit organizations other than small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Small businesses",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-361369",
+  "instrument": "Grant",
+  "number": "PAR-28-054",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "361369",
+  "summary": "The National Institute of Neurological Disorders and Stroke, National Institute of Aging, the NIH Helping to End Addiction Long Term (HEAL) initiative , and other participating ICs support applications to develop in vitro, ex vivo or in vivo assays and conduct screening efforts. Assays utilizing New Approach Methodologies (NAMs) may be used when appropriate. This is with the goal of identifying and characterizing potential therapeutic agents for disorders or diseases supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH HEAL Initiative . Therapeutic agents include small molecules and biologics.",
+  "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)"
+ },
+ "grants-361370": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.24R",
+   "93.473",
+   "93.8RP",
+   "93.AA1",
+   "93.AGR",
+   "93.CA1",
+   "93.DE1",
+   "93.HEA",
+   "93.NS1",
+   "93.TR3",
+   "93.TR4"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "350,000",
+  "closeDate": "2029-10-01",
+  "eligibility": [
+   "City or township governments",
+   "Private institutions of higher education",
+   "Independent school districts",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Small businesses",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "For profit organizations other than small businesses"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-361370",
+  "instrument": "Grant",
+  "number": "PAR-28-053",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "361370",
+  "summary": "This NOFO is to support applications to conduct pharmacodynamic, pharmacokinetic, and efficacy studies to demonstrate that proposed therapeutic agent(s) have sufficient biological activity to warrant further development as therapeutics for disorders supported by participating ICs or for non-opioid analgesic therapeutics with little or no addiction liability as a part of the NIH Helping to End Addiction Long Term (HEAL) Initiative . Therapeutic agents include small molecules or biologics. Efficacy testing can be done in validated in vivo models and/or validated New Approach Methodologies (NAMs) as appropriate.",
+  "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)"
+ },
+ "grants-361394": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.543"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-09-25",
+  "eligibility": [
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Special district governments",
+   "Independent school districts",
+   "County governments",
+   "Private institutions of higher education",
+   "Small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "State governments"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-361394",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-068",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "361394",
+  "summary": "The National Eye Institute (NEI) supports collaborative clinical vision research that addresses the burden, causes, diagnosis, prevention, treatment, and rehabilitation of eye and vision conditions across the lifespan. This funding opportunity supports complex, high-impact clinical research requiring substantial coordination, specialized resources, or enhanced NIH oversight. It provides a collaborative framework for the Chair's Grant, Coordinating Center, and Resource Center(s).",
+  "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)"
+ },
+ "grants-361426": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.675"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "400,000",
+  "closeDate": "2029-09-25",
+  "eligibility": [
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "For profit organizations other than small businesses",
+   "Small businesses",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Special district governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "City or township governments",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-361426",
+  "instrument": "Grant",
+  "number": "PAR-28-067",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "361426",
+  "summary": "The NEI Center Core Grant combines three or more Resource and/or Service Cores for a group of R01 investigators to enhance their research, consolidate resources, avoid duplication of efforts, and/or contribute to cost effectiveness by providing a service with lower costs or higher quality than could be attempted for independent projects by several individual Program Directors/Principal Investigators (PD(s)/PI(s)). Shared resources and facilities that are accessible to a group of independently funded investigators lead to greater productivity for the separate projects and can provide instrumentation and facilities that are too costly to be maintained by an individual investigator. The design and purpose of each Center Core may vary in how it serves its users. This program is designed to enhance an institution's environment and capability to conduct vision research and to facilitate collaborative studies of the visual system and its disorders and promote new research within the NEI mission and Strategic Plan.",
+  "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)"
+ },
+ "grants-361448": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.24X",
+   "93.474",
+   "93.543",
+   "93.AG3",
+   "93.BZ1",
+   "93.DA4",
+   "93.NS4"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-06-26",
+  "eligibility": [
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Small businesses",
+   "Special district governments",
+   "For profit organizations other than small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Independent school districts",
+   "County governments",
+   "City or township governments",
+   "Public and State controlled institutions of higher education",
+   "State governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "4,000,000",
+  "floor": null,
+  "id": "grants-361448",
+  "instrument": "Grant",
+  "number": "RFA-MH-28-100",
+  "numberOfAwards": "10",
+  "postedDate": "2026-12-04",
+  "sourceId": "361448",
+  "summary": "This notice of funding opportunity (NOFO) solicits applications to develop web-accessible data archives to capture, store, and curate data related to the Brain Research Through Advancing Innovative Neurotechnologies® (BRAIN) Initiative activities. The data archives teams will work with the research community to incorporate software tools that allow users to analyze and visualize the data and will use appropriate standards to describe the data.",
+  "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)"
+ },
+ "grants-361451": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.AGR",
+   "93.NS1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-10-21",
+  "eligibility": [
+   "County governments",
+   "City or township governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public and State controlled institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "State governments",
+   "Special district governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "Private institutions of higher education",
+   "Public housing authorities/Indian housing authorities"
+  ],
+  "estimatedFunding": "4,000,000",
+  "floor": null,
+  "id": "grants-361451",
+  "instrument": "Grant",
+  "number": "RFA-NS-28-018",
+  "numberOfAwards": "7",
+  "postedDate": "2026-12-07",
+  "sourceId": "361451",
+  "summary": "This Notice of Funding Opportunity (NOFO) invites applications to study how exposome factors experienced across the lifespan contribute to the onset and progression of Alzheimer's Disease Related Dementias (ADRD). Allowable research proposals will include mechanistic, translational, and/or human subject studies that aim to identify exposome factors that drive ADRD and to determine their underlying mechanisms. This initiative is expected to identify how exposome factors contribute to ADRD pathogenesis. This initiative is further expected to identify potential interventions for ADRD that prevent disease, promote resilience, and/or slow disease progression.",
+  "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)"
+ },
+ "grants-361452": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.AGR",
+   "93.NS1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "1,350,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Native American tribal governments (Federally recognized)",
+   "Independent school districts",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "County governments",
+   "Special district governments",
+   "Small businesses"
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": null,
+  "id": "grants-361452",
+  "instrument": "Grant",
+  "number": "RFA-NS-28-015",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-07",
+  "sourceId": "361452",
+  "summary": "This notice of funding opportunity (NOFO) is intended to support collaborative research teams of three to six Principal Investigators (PIs) to elucidate neurodegenerative mechanisms of Alzheimer’s disease-related dementias (ADRD) and better understand their co-pathologies, mixed etiologies, and disease heterogeneity. Interdisciplinary teams are expected to integrate state-of-the-art technologies, complex disease models, New Approach Methodologies (NAMs), and human specimens to identify new therapeutic targets, biomarkers, or other factors influencing ADRD susceptibility, resilience, and pathology. Awardee teams will be organized into a “Center without Walls” consortium that transcends ADRD disease silos and facilitates rapid data sharing and cross-discipline communication.",
+  "title": "Centers without Walls for mechanisms of neurodegeneration in Alzheimer's disease-related dementias (ADRD) (RM1 Clinical Trial Not Allowed)"
+ },
+ "grants-361522": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.1RP",
+   "93.543",
+   "93.8RP",
+   "93.AGR",
+   "93.CA1",
+   "93.DA1",
+   "93.HDR",
+   "93.HG1",
+   "93.HL2",
+   "93.NR1",
+   "93.NS1",
+   "93.WHR"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-11-07",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Private institutions of higher education",
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments",
+   "County governments",
+   "Independent school districts",
+   "Small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-361522",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-087",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-04",
+  "sourceId": "361522",
+  "summary": "This Notice of Funding Opportunity (NOFO) supports clinical trials conducted within a Clinical Trial Research Network funded by a participating NIH Institute. Applicants are encouraged to consult with the appropriate NIH-funded Clinical Trial Research Network to determine the feasibility of conducting the proposed study within that Network prior to submitting an application under this NOFO. The Network's affiliated Coordinating Center(s) will work with successful applicants to implement the proposed trial and will provide statistical and data management support, while clinical sites will provide recruitment and retention support as well as on-site implementation of the clinical protocol. Applicants are not required to be members of the existing Network infrastructure to apply under this NOFO. This NOFO invites a range of study types, including early- and middle-phase exploratory trials, later-phase confirmatory Phase 3 trials, and comparative effectiveness trials.",
+  "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)"
+ },
+ "grants-361606": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.394",
+   "93.395",
+   "93.396"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-01-25",
+  "eligibility": [
+   "County governments",
+   "Special district governments",
+   "City or township governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education",
+   "Small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "For profit organizations other than small businesses",
+   "State governments",
+   "Independent school districts"
+  ],
+  "estimatedFunding": "1,200,000",
+  "floor": null,
+  "id": "grants-361606",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-032",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-02",
+  "sourceId": "361606",
+  "summary": "The National Cancer Institute (NCI) is announcing its intent to issue a single source cooperative agreement award to Sloan Kettering Institute for Cancer Research to continue support for the Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium that will continue to focus on prevention, diagnosis, treatment, and mechanisms of treatment resistance in SCLC. Please see Section III. Eligibility for additional information. The CC will support the administrative coordination of the SCLC Consortium, create and support database(s) for -omics or other data pertinent to the Consortium, secure centralized tissue banking for specimens submitted by the members of the Consortium and a virtual biospecimen database that would include all tissue resources of the Consortium. The CC will also provide centralized biostatistics, bioinformatics and data analysis support, establish SCLC in vivo and in vitro model repositories and distribution units, support meeting and communications coordination among members of the Consortium, and form and maintain a Consortium website. In accordance with NIH standard peer-review processes, the application(s) will be peer-reviewed, and only meritorious application(s) will be considered for funding.",
+  "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)"
+ },
+ "grants-361831": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.8RP"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "500,000",
+  "closeDate": "2027-03-08",
+  "eligibility": [
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Independent school districts",
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "County governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "For profit organizations other than small businesses",
+   "Small businesses",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Special district governments"
+  ],
+  "estimatedFunding": "1,280,000",
+  "floor": null,
+  "id": "grants-361831",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AI-28-030",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-08",
+  "sourceId": "361831",
+  "summary": "The purpose of this notice of funding opportunity (NOFO) is to support development and/or refinement of new approach methodologies (NAMs) and/or mouse models of allogeneic organ or pancreatic islet transplantation through innovative and clinically translatable in vitro and in vivo systems that model local and systemic immune responses and accelerate translation of new therapies to clinical practice.",
+  "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)"
+ },
+ "grants-362101": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.1RP",
+   "93.24R",
+   "93.310",
+   "93.473",
+   "93.543",
+   "93.AA1",
+   "93.AGR",
+   "93.DA1",
+   "93.EB1",
+   "93.ESR",
+   "93.GM7",
+   "93.HG1",
+   "93.HL2",
+   "93.KRP",
+   "93.NR1",
+   "93.THR",
+   "93.WHR"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "350,000",
+  "closeDate": "2030-03-16",
+  "eligibility": [
+   "City or township governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "For profit organizations other than small businesses",
+   "State governments",
+   "Special district governments",
+   "County governments",
+   "Small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Independent school districts"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362101",
+  "instrument": "Grant",
+  "number": "PAR-28-011",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "362101",
+  "summary": "This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies include mixed methods and feasibility clinical trials to assess the feasibility of recruitment, randomization, retention, intervention delivery, data collection, adherence, acceptability, and/or to develop or adapt intervention components or protocols. The proposed feasibility research is expected to enhance the rigor and reproducibility of the future trial methods. The subsequent definitive clinical trial is expected to have the potential to make a significant impact on public health.",
+  "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)"
+ },
+ "grants-362108": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.1RP",
+   "93.310",
+   "93.313",
+   "93.473",
+   "93.543",
+   "93.8RP",
+   "93.AA1",
+   "93.AGR",
+   "93.CA1",
+   "93.DA1",
+   "93.DC1",
+   "93.ESR",
+   "93.HDR",
+   "93.HG1",
+   "93.HL2",
+   "93.KRP",
+   "93.NR1",
+   "93.NS1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-11-09",
+  "eligibility": [
+   "City or township governments",
+   "Special district governments",
+   "For profit organizations other than small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "State governments",
+   "County governments",
+   "Small businesses",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362108",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-010",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-04",
+  "sourceId": "362108",
+  "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different types of health systems and organizations to examine how interventions can be adapted across systems and regions. Results are intended to help decision makers – such as patients, communities, clinicians, administrators, health care systems, and payers – make informed choices to improve individual and population health.",
+  "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)"
+ },
+ "grants-362276": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.CA5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-02-15",
+  "eligibility": [
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public housing authorities/Indian housing authorities",
+   "For profit organizations other than small businesses",
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Small businesses",
+   "State governments",
+   "City or township governments"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362276",
+  "instrument": "Grant",
+  "number": "PAR-28-069",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-07",
+  "sourceId": "362276",
+  "summary": "This notice of funding opportunity (NOFO) invites grant applications for the Research Specialist Award (R50), which provides salary support for outstanding, non-tenure track scientists working in research laboratories and core facilities who make essential contributions to cancer research. The Research Specialist Award is designed to encourage the development of stable research career opportunities for exceptional scientists who want to continue to pursue research within the context of an existing NCI-funded basic, translational, clinical, or population science cancer research program, but not serve as independent investigators. These highly trained, highly productive non-tenure track scientists are vital to sustaining the biomedical research enterprise. Working within laboratories, core facilities, and shared resources, they provide critical expertise, technical leadership, and continuity that strengthen the research infrastructure and enhance the productivity of cancer research programs. It is anticipated that only exceptional scientists who are committed to a research career within the context of an existing NCI-funded cancer research program, but do not want to serve as independent investigators, will be competitive for this award.",
+  "title": "NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed)"
+ },
+ "grants-362278": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.3RC",
+   "93.8RC",
+   "93.HL6"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "300,000",
+  "closeDate": "2028-01-25",
+  "eligibility": [
+   "For profit organizations other than small businesses",
+   "Independent school districts",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "City or township governments",
+   "Private institutions of higher education",
+   "Special district governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362278",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-018",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "362278",
+  "summary": "This Notice of Funding Opportunity (NOFO) invites applications for continued support of the National Swine Resource and Research Center (NSRRC), a centralized national resource that creates, breeds, cryopreserves, and distributes genetically modified models for biomedical research. By providing consistent, high-quality, specific pathogen-free models, the NSRRC supports rigorous, reproducible research and reduces duplication and the costs of maintaining separate facilities and breeding programs. The Center provides genotyping, phenotyping, infectious disease monitoring, and research protocols, as well as information and training on model care, use, and suitability for studying human health and disease. The NSRRC also leads the development of alternative and complementary approaches, including new approach methodologies (NAMs), alongside in vivo models.",
+  "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)"
+ },
+ "grants-362313": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.24R",
+   "93.543",
+   "93.AGR",
+   "93.BZ1",
+   "93.DA1",
+   "93.DE1",
+   "93.ESR"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-02-09",
+  "eligibility": [
+   "State governments",
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "County governments",
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Special district governments",
+   "Native American tribal governments (Federally recognized)",
+   "Independent school districts"
+  ],
+  "estimatedFunding": "4,000,000",
+  "floor": null,
+  "id": "grants-362313",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-DA-28-015",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-07",
+  "sourceId": "362313",
+  "summary": "The NIH Blueprint (a consortium of NIH Institutes that support neuroscience research) seeks to advance its mission by supporting the development, optimization, validation, and application of germline and somatic transgenic and gene-editing approaches in experimental systems modeling key features of human brain anatomy, circuitry, cognition, behavior, and lifespan. Previously, Blueprint supported foundational development of marmoset gene-editing infrastructure to advance modeling capabilities of complex conditions such as autism spectrum disorders, schizophrenia and other behavioral/neurodevelopmental disorders in a tractable primate system. This funding opportunity reissue is expanding those fundamental developments by integrating New Approach Methodologies (NAMs) to advance our ability to bidirectionally examine disease mechanisms in organismal and human-derived systems for cross-species comparisons across development. Appropriate model systems should be proposed that clearly articulate and justify their utility in addressing aspects of neuroanatomy, circuit functions, cognition, behavior, and/or lifespan phenotyping related to disorders of the human brain.",
+  "title": "NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed)"
+ },
+ "grants-362575": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.859"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "750,000",
+  "closeDate": "2027-05-25",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362575",
+  "instrument": "Grant",
+  "number": "PAR-28-025",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "362575",
+  "summary": "This funding opportunity announcement encourages applications for a Resource Center as part of the Support for Research Excellence (SuRE) program to develop and sustain research excellence at U.S. higher education institutions that receive limited NIH research support. The Resource Center will: (1) assist SuRE-eligible institutions to build research capacity, (2) conduct outreach and training to their professional staff and faculty, and (3) collect and report data relevant to the goals of the R16 SuRE programs.",
+  "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)"
+ },
+ "grants-362576": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.083",
+   "93.084",
+   "93.113",
+   "93.121",
+   "93.136",
+   "93.143",
+   "93.172",
+   "93.173",
+   "93.1SB",
+   "93.213",
+   "93.233",
+   "93.273",
+   "93.279",
+   "93.286",
+   "93.313",
+   "93.326",
+   "93.350",
+   "93.351",
+   "93.361",
+   "93.393",
+   "93.394",
+   "93.395",
+   "93.396",
+   "93.480",
+   "93.625",
+   "93.837",
+   "93.838",
+   "93.839",
+   "93.840",
+   "93.846",
+   "93.847",
+   "93.853",
+   "93.859",
+   "93.865",
+   "93.866",
+   "93.867",
+   "93.879",
+   "93.AG7",
+   "93.DA2",
+   "93.DC2",
+   "93.DE6",
+   "93.ESS",
+   "93.GM2",
+   "93.HDS",
+   "93.HG6",
+   "93.HL3",
+   "93.KSB",
+   "93.LM5",
+   "93.NR4",
+   "93.SRS",
+   "93.TR5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-09-05",
+  "eligibility": [
+   "Small businesses"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362576",
+  "instrument": "Grant",
+  "number": "PAR-27-039",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-02",
+  "sourceId": "362576",
+  "summary": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
+  "title": "Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional)"
+ },
+ "grants-362577": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.113",
+   "93.121",
+   "93.172",
+   "93.173",
+   "93.1SB",
+   "93.213",
+   "93.233",
+   "93.273",
+   "93.279",
+   "93.286",
+   "93.313",
+   "93.350",
+   "93.351",
+   "93.361",
+   "93.393",
+   "93.394",
+   "93.395",
+   "93.396",
+   "93.480",
+   "93.625",
+   "93.837",
+   "93.838",
+   "93.839",
+   "93.840",
+   "93.846",
+   "93.853",
+   "93.859",
+   "93.865",
+   "93.866",
+   "93.867",
+   "93.879",
+   "93.AG7",
+   "93.DA2",
+   "93.DC2",
+   "93.DE6",
+   "93.GM2",
+   "93.HDS",
+   "93.HG6",
+   "93.HL3",
+   "93.LM5",
+   "93.NR4",
+   "93.TR5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-09-05",
+  "eligibility": [
+   "Small businesses"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362577",
+  "instrument": "Grant",
+  "number": "PAR-27-040",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-02",
+  "sourceId": "362577",
+  "summary": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
+  "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)"
+ },
+ "grants-362957": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.8RP"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-06-17",
+  "eligibility": [
+   "County governments",
+   "For profit organizations other than small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "State governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Independent school districts",
+   "Special district governments",
+   "Small businesses",
+   "Public housing authorities/Indian housing authorities"
+  ],
+  "estimatedFunding": "35,094,000",
+  "floor": null,
+  "id": "grants-362957",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AI-28-006",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-07",
+  "sourceId": "362957",
+  "summary": "The purpose of this notice of funding opportunity (NOFO) is to solicit applications for the National Institute of Allergy and Infectious Diseases (NIAID) Division of Allergy, Immunology and Transplantation (DAIT) Clinical Data, Safety, and Statistical Centers (CDSSC). The CDSSC will provide operational and scientific support for the design, development, execution, and analysis of NIAID-funded clinical research in the following disease areas: allergic diseases and asthma, autoimmune diseases, and transplantation.",
+  "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)"
+ },
+ "grants-363052": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.KRC"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2030-05-30",
+  "eligibility": [
+   "Public housing authorities/Indian housing authorities",
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Special district governments",
+   "Independent school districts",
+   "For profit organizations other than small businesses",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "estimatedFunding": "28,000,000",
+  "floor": null,
+  "id": "grants-363052",
+  "instrument": "Grant",
+  "number": "RFA-DK-28-112",
+  "numberOfAwards": "20",
+  "postedDate": "2026-12-07",
+  "sourceId": "363052",
+  "summary": "This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, reproducibility, replication and research cost efficiencies at institutions that already have a large established research base in one of the above focused areas within NIDDK's mission. They should also provide a rich mentoring environment for trainees and early-stage investigators. The P30 Centers accomplish their purpose by providing a Pilot and Feasibility Grant Program, a Scientific Catalyst Program, and importantly shared access to the services of Cores. Within a given P30 Center, the Scientific Catalyst Program, which works within the Administrative Core, supports activities that strengthen the Center's scientific community and advance its research mission. Activities may include research team building, investigator mentoring, seminars, workshops, visiting scientists, and scientific research series. The program is intended to foster multidisciplinary collaboration, attract new investigators, and engage investigators with expertise relevant to the Center's chronic disease research focus. The Core Services reflect the research needs of the Center and may include research consulta",
+  "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)"
+ },
+ "grants-363222": {
+  "agency": "Administration for Children and Families",
+  "alns": [
+   "93.872"
+  ],
+  "categories": [
+   "Income Security and Social Services"
+  ],
+  "ceiling": "1,000,000",
+  "closeDate": "2027-03-05",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": "9,000,000",
+  "floor": "250,000",
+  "id": "grants-363222",
+  "instrument": "Cooperative Agreement",
+  "number": "HHS-2027-ACF-ECD-TH-0003",
+  "numberOfAwards": "18",
+  "postedDate": "2026-12-03",
+  "sourceId": "363222",
+  "summary": "The Office of Early Childhood Development (ECD) within the Administration for Children and Families (ACF) will be soliciting applications for the Fiscal Year 2027 Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants. Funds will support 5-year cooperative agreements between ACF and federally recognized Indian tribes (or a consortium of Indian tribes), tribal organizations, or urban Indian organizations interested in developing and implementing an evidence-based home visiting program serving expectant families and families with young children aged birth to kindergarten. Awards will support development and implementation of high-quality, culturally grounded, evidence-based home visiting services to American Indian and Alaska Native (AI/AN) children and families; implementation of performance measurement and continuous quality improvement systems; and development of early childhood systems. Home visiting programs are intended to promote outcomes such as improved maternal and prenatal health, infant health, and child health and development; reduced child maltreatment; improved parenting practices related to child development outcomes; improved school readiness; improved family socio-economic status; improved coordination of referrals to community resources and supports; and reduced incidence of injuries, crime, and domestic violence.",
+  "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants"
+ },
+ "grants-363861": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.8RP",
+   "93.AR1",
+   "93.ESR",
+   "93.HDR",
+   "93.NS1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-02-03",
+  "eligibility": [
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Special district governments",
+   "Private institutions of higher education",
+   "County governments",
+   "For profit organizations other than small businesses",
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities"
+  ],
+  "estimatedFunding": "15,000,000",
+  "floor": null,
+  "id": "grants-363861",
+  "instrument": "Grant",
+  "number": "RFA-ES-27-009",
+  "numberOfAwards": "20",
+  "postedDate": "2026-12-04",
+  "sourceId": "363861",
+  "summary": "The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through which metals may alter immune homeostasis, cross the placental barrier, or gain access to and affect the central nervous system. Studies may employ experimental models, new approach methodologies, computational approaches, or leverage human biospecimens where these approaches are used to address defined mechanistic hypotheses. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument.",
+  "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)"
+ },
+ "grants-364241": {
+  "agency": "Angela  Mellerson\nGrantor",
+  "alns": [
+   "94.006"
+  ],
+  "categories": [
+   "Community Development",
+   "Disaster Prevention and Relief",
+   "Education",
+   "Employment, Labor and Training",
+   "Environment",
+   "Food and Nutrition",
+   "Health",
+   "Housing",
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-04-09",
+  "eligibility": [
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-364241",
+  "instrument": "Grant",
+  "number": "AC-12-04-2026",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-04",
+  "sourceId": "364241",
+  "summary": "AmeriCorps improves lives, strengthens communities, and fosters civic engagement through service and volunteering. AmeriCorps brings people together to tackle some of the country’s most pressing challenges through national service and volunteerism. AmeriCorps members serve with organizations dedicated to the improvement of communities and those serving. AmeriCorps grants are awarded to eligible organizations engaging AmeriCorps members in evidence-based or evidence-informed interventions to strengthen communities. An AmeriCorps member is person who does community service through AmeriCorps. Members may receive a living allowance and other benefits. After successful completion of their service, members earn a Segal AmeriCorps Education Award they can use to pay for higher education expenses or apply to qualified student loans.",
+  "title": "Fiscal Year (FY) 2027 AmeriCorps State and National Native Nations Grants"
+ },
+ "grants-364308": {
+  "agency": "Timothy M McCliggott\nGrantor",
+  "alns": [
+   "19.108"
+  ],
+  "categories": [
+   "Business and Commerce"
+  ],
+  "ceiling": "17,000,000",
+  "closeDate": "2027-02-01",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "17,000,000",
+  "id": "grants-364308",
+  "instrument": "Cooperative Agreement",
+  "number": "DFOP0020022",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-03",
+  "sourceId": "364308",
+  "summary": "The project aims to improve port efficiency, cut shipping costs, and strengthen cybersecurity. It would also make U.S. technology and expertise the foundation of Sri Lanka's critical port infrastructure, which advances U.S. economic and security interests in the Indo-Pacific.",
+  "title": "Port of Colombo Digitalization Project"
+ },
+ "grants-364328": {
+  "agency": "Office for Victims of Crime",
+  "alns": [
+   "16.582"
+  ],
+  "categories": [
+   "Income Security and Social Services"
+  ],
+  "ceiling": "200,000",
+  "closeDate": "2027-01-07",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "200,000",
+  "floor": "0",
+  "id": "grants-364328",
+  "instrument": "Grant",
+  "number": "O-OVC-2026-172830",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-01",
+  "sourceId": "364328",
+  "summary": "This is a notice of funding opportunity (NOFO) for the OJP FY 2026 Kayla Hamilton Grant Program. This opportunity supports the provision of victim services for victims of crime. This NOFO will support direct services for victims of crime, including, but not limited to, emergency assistance, case management, shelter and housing, medical care, victim advocacy, transportation, and legal services. All services proposed under this program must directly address the needs of crime victims. This program honors the life and memory of Kayla Hamilton, as well as the lives and memories of all victims who have been impacted by crimes committed by aliens unlawfully present in the United States.",
+  "title": "OJP FY 2026 Invited to Apply Kayla Hamilton Grant Program"
+ },
+ "grants-364329": {
+  "agency": "Robert W Phillips\nSenior Microbiology",
+  "alns": [
+   "10.479"
+  ],
+  "categories": [
+   "Agriculture"
+  ],
+  "ceiling": "140,000",
+  "closeDate": "2027-01-22",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "140,000",
+  "floor": "140,000",
+  "id": "grants-364329",
+  "instrument": "Cooperative Agreement",
+  "number": "12022026",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-02",
+  "sourceId": "364329",
+  "summary": "The Food Emergency Response Network (FERN), co-led by USDA FSIS and FDA, comprises federal, state, and local regulatory laboratories that conduct critical food defense and food safety laboratory testing. The network is charged with: · identifying and responding to intentional and un-intentional contamination of the food supply · maintaining U.S. agricultural and industrial economic stability by responding to contamination events · ensuring consumer confidence in the safety of the nation’s food supply. The need for FERN falls under the federal regulation of the FDA Food Safety Modernization Act (FSMA) Section 202(b), and National Security Memorandum (NSM-16) to strengthen the resilience and security of U.S. food and agriculture. FERN’s activities support FSIS inspection requirements as mandated by the Federal Meat Inspection Act (FMIA) (21 USC 601 et seq.), Poultry Products Inspection Act (PPIA) (21 USC 451 et seq.), and Egg Products Inspection Act (EPIA) (21 USC 1031 et seq.). The Contaminants and Threat Agents Group (CTAG), within the Laboratory Quality Assurance, Response, and Coordination Staff (LQARCS) of the USDA Food Safety and Inspection Service (FSIS), is announcing a cooperative agreement opportunity for a proficiency testing (PT) provider. The cooperative agreement will support a PT provider serving a network of laboratories across the nation. The provider will produce proficiency testing samples in a variety of food matrices for the analysis of multiple microbiolog",
+  "title": "FSIS FERN Cooperative Agreement Program  - Proficiency Testing"
+ },
+ "grants-364330": {
+  "agency": "Advanced Research Projects Agency Energy",
+  "alns": [
+   "81.135"
+  ],
+  "categories": [
+   "Opportunity Zone Benefits",
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "500,000",
+  "closeDate": "2027-02-02",
+  "eligibility": [
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": "10,000,000",
+  "floor": "0",
+  "id": "grants-364330",
+  "instrument": "Grant",
+  "number": "DE-FOA-0003642",
+  "numberOfAwards": "20",
+  "postedDate": "2026-12-02",
+  "sourceId": "364330",
+  "summary": "NOFO Number: DE-FOA-0003642 - Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER) To obtain a copy of the Notice of Funding Opportunity (NOFO) please go to DOE eXCHANGE at https://exchange.energy.gov/. To apply to this NOFO, Applicants must register with and submit application materials through DOE eXCHANGE (https://exchange.energy.gov/Registration.aspx). For detailed guidance on using DOE eXCHANGE, please refer to the DOE eXCHANGE User Guide (https://exchange.energy.gov/Manuals.aspx). ARPA-E will not review or consider application materials submitted through other means. For problems with DOE eXCHANGE, email ExchangeHelp@hq.doe.gov (with NOFO name and number in the subject line). Questions about this NOFO? Check the Frequently Asked Questions available at http://arpa-e.energy.gov/faq. For questions that have not already been answered, email ARPA-E-CO@hq.doe.gov. Agency Overview: The Advanced Research Projects Agency – Energy (ARPA-E), an organization within the Department of Energy (DOE), is chartered by Congress in the America COMPETES Act of 2007 (P.L. 110-69), as amended by the America COMPETES Reauthorization Act of 2010 (P.L. 111-358), as further amended by the Energy Act of 2020 (P.L. 116-260): ARPA-E issues this Notice of Funding Opportunity (NOFO) under its authorizing statute codified at 42 U.S.C. § 16538. The NOFO and any cooperative agreements or grants made under this NOFO are subject to 2 C.F.R. Part 200 as supplemented by 2 C.F.R. Part ",
+  "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)"
+ },
+ "grants-364332": {
+  "agency": "Thomas Ramirez-Pugh\nPeer Review Administrator",
+  "alns": [
+   "43.012"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "2,000,000",
+  "closeDate": "2027-04-22",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364332",
+  "instrument": "Grant",
+  "number": "NNH26ZTR001N-27NIAC-A3",
+  "numberOfAwards": "2",
+  "postedDate": "2026-12-03",
+  "sourceId": "364332",
+  "summary": "Appendix NNH26ZTR001N-27NIAC_A3 seeks NIAC Phase III proposals that will strategically advance and transition the most promising NIAC Phase II studies. NIAC’s goal is to “Change the Possible” in aerospace missions – including exploration, science, aeronautics, commercial, or other U.S. activities in the Earth’s atmosphere and/or space — by supporting visionary, yet credible, concept development across multiple phases of award. Phase III projects continue NIAC funded early exploration of transformative aerospace architectures, mission approaches, and system concepts, with an emphasis on maturing technologies toward infusion into other NASA programs, other government agencies, or commercial partners. Phase III awards are intended for the rare cases in which a concept emerging from NIAC Phase II demonstrates a unique and compelling need for additional strategic investment. These awards enable continued advancement of transformative technologies that have clearly defined, realistic transition paths into future NASA missions, other government programs, or commercial applications.",
+  "title": "NASA Innovative Advanced Concepts (NIAC) Phase III"
+ },
+ "grants-364333": {
+  "agency": "Nasreddine Lazghem\nGrantor",
+  "alns": [
+   "19.040"
+  ],
+  "categories": [
+   "Community Development"
+  ],
+  "ceiling": "25,000",
+  "closeDate": "2027-02-02",
+  "eligibility": [
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Individuals"
+  ],
+  "estimatedFunding": "25,000",
+  "floor": "25,000",
+  "id": "grants-364333",
+  "instrument": "Cooperative Agreement",
+  "number": "PAS-MOROCCO-FY27-01",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-03",
+  "sourceId": "364333",
+  "summary": "U.S. Mission Morocco's Public Diplomacy Section (PDS) is looking for an organization to plan and administer the third English Speakers' Job Fair in Casablanca. The fair connects American education and education technology (EdTech) companies with Moroccan schools and universities. It also helps those schools hire qualified English-language teachers. See attached Notice Of Funding Opportunity full text for additional information.",
+  "title": "English Speakers Job Fair &ndash; Third Edition"
+ },
+ "grants-364340": {
+  "agency": "Anoko A Zankli\nGrantor",
+  "alns": [
+   "20.614"
+  ],
+  "categories": [
+   "Regional Development"
+  ],
+  "ceiling": "2,000,000",
+  "closeDate": "2027-01-07",
+  "eligibility": [
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Private institutions of higher education"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": "1,000,000",
+  "id": "grants-364340",
+  "instrument": "Cooperative Agreement",
+  "number": "NHTSA-693JJ927R000014-FY27",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-03",
+  "sourceId": "364340",
+  "summary": "Data-Driven Approaches to Crime and Traffic Safety (DDACTS) 2.0 is a law enforcement operational model that integrates location-based data such as traffic crashes, crime, and calls for service, activity to establish effective and efficient methods for deploying law enforcement, and other resources. Using technologies to identify geographies through temporal and spatial analyses that have high incidences of crime and crashes, the DDACTS model leverages the deterrent value of highly visible traffic safety enforcement with the knowledge of location-based data. DDACTS 2.0 affords the dual goal of reducing traffic crashes and crime, thus reducing overall social harm. The DDACTS 2.0 model has been implemented in many communities in the United States. It has existing operational guidelines, training courses designed for law enforcement implementation, and other support resources.1 Recognizing that technologies, law enforcement tactics and strategies, and community and citizen expectations evolve over time, NHTSA intends to update DDACTS 2.0 to address new technology, strategies, and community expectations, and to demonstrate the updated DDACTS model and assess it. This Cooperative Agreement seeks to 1) Update the current DDACTS 2.0 model through a comprehensive analysis and redevelopment of the implementation guidelines, and training resources, 2) Establish a formal process for identifying and selecting sites to participate in pilot demonstrations of the updated materials, and 3) en",
+  "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0"
+ },
+ "grants-364341": {
+  "agency": "U.S. National Science Foundation",
+  "alns": [
+   "47.041",
+   "47.049",
+   "47.050",
+   "47.070",
+   "47.074",
+   "47.075",
+   "47.076",
+   "47.078",
+   "47.079",
+   "47.083",
+   "47.084"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-03-03",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "50,000,000",
+  "floor": "6,000,000",
+  "id": "grants-364341",
+  "instrument": "Grant",
+  "number": "27-503",
+  "numberOfAwards": "10",
+  "postedDate": "2026-12-03",
+  "sourceId": "364341",
+  "summary": "The Nation is entering a new Golden Age of Science , marked by unprecedented opportunities to address the complex scientific and technological challenges of our time. To cultivate the next generation of scientific leaders and innovators with the skills and ingenuity to meet those challenges, we need to rethink how we develop the STEM research workforce. The traditional pathway to the PhD is often lengthy and has not kept pace with the changing landscape of STEM careers. New accelerated pathways that offer training in advanced research skills in applied settings are needed to better prepare students for the full range of careers. The Accelerated Bachelor's to PhD (AccelPhD) program invests in pilots that innovate training pathways enabling students to earn STEM bachelor's and PhD degrees in six years and enter the STEM workforce faster than ever before. This program seeks proposals to: Provide direct support to students enrolled in accelerated Bachelor's to PhD programs in STEM fields that underpin American leadership in strategic technologies; and Streamline training for talented undergraduates to attain PhDs and enter the STEM workforce at an accelerated pace. AccelPhD provides stipend, cost of education, and professional skill development for undergraduate students looking to earn dual BS/PhD degrees in cutting-edge interdisciplinary research in areas of national priority.",
+  "title": "Accelerated Bachelor's to PhD (AccelPhD)"
+ },
+ "grants-364342": {
+  "agency": "Bureau of Justice Assistance",
+  "alns": [
+   "16.076"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "129,858,216",
+  "closeDate": "2026-12-09",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364342",
+  "instrument": "Grant",
+  "number": "O-BJA-2026-172834",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-03",
+  "sourceId": "364342",
+  "summary": "The Office of Justice Programs (OJP) is committed to advancing work that furthers the U.S. Department of Justice’s (DOJ) mission to keep our country safe and secure and uphold the rule of law and protect the rights of American citizens. OJP provides federal leadership, funding, and other critical resources to directly support law enforcement, combat violent crime, protect American children, provide services to American crime victims, and address public safety challenges, including human trafficking and the opioid crisis. This is a notice of funding opportunity (NOFO) for the BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation).",
+  "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)"
+ },
+ "grants-364343": {
+  "agency": "Kaouthar Ben Mohamed\nGrantor",
+  "alns": [
+   "19.040"
+  ],
+  "categories": [
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": "200,000",
+  "closeDate": "2027-01-08",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "200,000",
+  "floor": "10,000",
+  "id": "grants-364343",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "PDS-TUNIS-FY2027-01",
+  "numberOfAwards": "6",
+  "postedDate": "2026-12-04",
+  "sourceId": "364343",
+  "summary": "The Public Diplomacy Section (PDS) of U.S. Embassy Tunis invites proposals for results-oriented programs that support one or more of the following priority areas (subject to availability of funds): o Strengthening U.S. – Tunisia partnership for Security and Prosperity o Advancing American Leadership in Trade, Standards, Science, Technology, and Health Sciences o Advancing American Excellence through Education, Sports, and Culture All proposed programs must include a strong American element, such as participation by or a connection with U.S. experts, organizations, or institutions. This element should promote greater understanding of U.S. policies, perspectives, and society and/or celebrate U.S. culture and values. Each proposal must also set concrete, measurable outcomes, such as the number of participants reached, partnerships formed, or follow-up actions taken, and explain how the applicant will track and report results. PDS especially welcomes proposals that include programming outside Greater Tunis or across multiple governorates, and proposals that promote collaboration and networking among alumni of U.S. government-sponsored exchange programs. Examples of possible PD small grant proposals include, but are not limited to: • Subject-matter expert, academic, and professional lectures, seminars, and speaker programs that include U.S. speakers/experts. • Programs that connect U.S. companies with Tunisian partners, suppliers, and market opportunities, facilitate business-to-b",
+  "title": "Annual Program Statement (APS) for Fiscal Year 2027"
+ },
+ "grants-364344": {
+  "agency": "Elizabeth  January\nProgram Analyst",
+  "alns": [
+   "66.511"
+  ],
+  "categories": [
+   "Environment"
+  ],
+  "ceiling": "3,166,667",
+  "closeDate": "2027-02-03",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-364344",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "EPA-OA-OASES-26-11",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-04",
+  "sourceId": "364344",
+  "summary": "The U.S. Environmental Protection Agency (EPA), through its National Priorities Water Research Grant Program, is announcing this funding opportunity to strengthen the scientific understanding of the occurrence and characteristics of micro- and nanoplastics (MNPs) in drinking water across the United States. On April 2, 2026, the EPA Administrator and U.S. Department of Health and Human Services (HHS) announced coordinated actions to address microplastics contamination . At that time, EPA released the draft Sixth Contaminant Candidate List (CCL 6) , which identified microplastics as a priority contaminant group for evaluation under the Safe Drinking Water Act (SDWA). However, citing the lack of validated drinking water analytical methods for microplastics, EPA announced on July 1, 2026, that microplastics would not be included on the Sixth Unregulated Contaminant Monitoring Rule (UCMR 6) list. Despite growing public concern about the potential health impacts of these emerging contaminants, significant gaps remain in understanding the real-world occurrence and characteristics of MNPs in public drinking water systems, including how these vary across geographic regions and drinking water infrastructure. To inform the broader scientific and regulatory community’s understanding of human exposure and identify meaningful risk-mitigation opportunities, this funding opportunity seeks to fund research on analytical workflows for the detection, quantification, and characterization of MNPs",
+  "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water"
+ },
+ "grants-364345": {
+  "agency": "Elizabeth  January\nProgram Analyst",
+  "alns": [
+   "66.509"
+  ],
+  "categories": [
+   "Environment"
+  ],
+  "ceiling": "1,650,000",
+  "closeDate": "2027-02-03",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "6,600,000",
+  "floor": null,
+  "id": "grants-364345",
+  "instrument": "Grant",
+  "number": "EPA-OA-OASES-26-12",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-04",
+  "sourceId": "364345",
+  "summary": "The U.S. Environmental Protection Agency (EPA), as part of its Science to Achieve Results (STAR) program, is seeking applications proposing to advance the recovery and recycling of critical minerals from waste materials in the United States. Critical minerals, including rare earth elements, are key ingredients in a wide range of advanced technologies, and demand continues to increase rapidly. Ensuring ample domestic production and processing of critical minerals is vital to the U.S. economy and national security, and further research on recovering critical minerals is needed. Recycling of commercially usable critical minerals from waste materials can help the U.S. increase its recovery of critical minerals while simultaneously removing hazardous substances from waste streams, thus protecting human health and the environment. Therefore, the EPA is seeking research proposals to develop and improve innovative methods to more effectively recover and recycle usable critical minerals from waste materials, especially to increase the efficiency of recovery processes, reduce the environmental impact of those processes, and reduce economic barriers that may hinder scaling up those processes to commercially useful levels. The EPA is specifically interested in research that focuses on the later stages of the recovery process chain, where critical minerals are recovered and refined to commodities meeting widely recognized commercial standards. The goal of STAR is to stimulate and support ",
+  "title": "Recovery and Recycling of Critical Minerals from Waste Materials"
+ },
+ "grants-364346": {
+  "agency": "Elizabeth  January\nProgram Analyst",
+  "alns": [
+   "66.521"
+  ],
+  "categories": [
+   "Environment"
+  ],
+  "ceiling": "1,000,000",
+  "closeDate": "2027-02-03",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": null,
+  "id": "grants-364346",
+  "instrument": "Grant",
+  "number": "EPA-OA-OASES-26-13",
+  "numberOfAwards": "2",
+  "postedDate": "2026-12-04",
+  "sourceId": "364346",
+  "summary": "The U.S. Environmental Protection Agency (EPA) is announcing this Innovative Water Technology Notice of Funding Opportunity (NOFO) to fund research that uses Super Intelligence (SI) to enhance realtime control and optimization in drinking water, wastewater treatment processes, or both—emphasizing solutions that are practical for small- and medium-size utilities and drawing on transferable lessons and data from utilities of all sizes, especially larger systems that have greater capacity to pilot and sustain SI applications. This NOFO seeks to address key research gaps in SI data infrastructure and availability, model development, system integration, validation and transferability, and to support pilot or fullscale testing in real-world drinking water or wastewater treatment systems. It aligns with the FY 2026–2030 EPA Strategic Plan , especially Goals 1, 3, and 4 and supports Executive Orders 14365 and 14409 by safely advancing water quality for every American. Expected outputs and outcomes include prototype and validated SI software tools, web-based interfaces, user manuals, training materials, datasets and data inventories, published reports and field validation studies, integration approaches for utility systems, cybersecurity and governance guidance, cost-benefit analysis, case studies, and documented pathways for transfer adoption and use by small-and medium- sized utilities. These results will help improve water treatment performance, operational resilience, and delivery",
+  "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence"
+ },
+ "grants-364347": {
+  "agency": "U.S. National Science Foundation",
+  "alns": [
+   "12.800",
+   "47.041",
+   "47.049"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "2,000,000",
+  "closeDate": "2027-02-01",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "40,000,000",
+  "floor": "1,500,000",
+  "id": "grants-364347",
+  "instrument": "Grant",
+  "number": "27-504",
+  "numberOfAwards": "25",
+  "postedDate": "2026-12-04",
+  "sourceId": "364347",
+  "summary": "The U.S. National Science Foundation Designing Materials to Revolutionize and Engineer our Future (DMREF) program invests in the design, discovery, and development of materials. The program accelerates discovery and deployment of materials for applications that strengthen the U.S. economy, national security, and enhance quality of life. DMREF is a partnership between NSF and other U.S. and international science agencies and organizations. DMREF supports interdisciplinary teams of researchers. The program requires a deeply collaborative integration and iterative process between predictive theory, simulations, materials synthesis, and characterization. It promotes the effective use of super intelligence and digital data in materials development, from discovery to demonstration. DMREF projects provide access to materials data through findable, accessible, interoperable, and reusable practices.",
+  "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)"
+ },
+ "grants-364348": {
+  "agency": "Office of Juvenile Justice Delinquency Prevention",
+  "alns": [
+   "16.758"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "900,000",
+  "closeDate": "2026-12-15",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "3,600,000",
+  "floor": "0",
+  "id": "grants-364348",
+  "instrument": "Cooperative Agreement",
+  "number": "O-OJJDP-2026-172835",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-04",
+  "sourceId": "364348",
+  "summary": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Regional Children’s Advocacy Centers Program. This opportunity will support four regional CACs that will deliver coordinated training and technical assistance to improve the investigation and prosecution of child abuse and neglect and the provision of services to child victims and their families. Additionally, under the RCAC program, each RCAC will work collaboratively and strategically with all other VOCAA partners to provide strategic leadership, resource maximization, and capacity building nationwide.",
+  "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program"
+ },
+ "grants-364351": {
+  "agency": "Fish and Wildlife Service",
+  "alns": [
+   "15.637"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "400,000",
+  "closeDate": "2027-03-13",
+  "eligibility": [
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": "400,000",
+  "floor": "10,000",
+  "id": "grants-364351",
+  "instrument": "Cooperative Agreement, Grant, Other",
+  "number": "F27AS00018",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-07",
+  "sourceId": "364351",
+  "summary": "The Sea Duck Joint Venture (SDJV) is a collaborative conservation partnership operating under the North American Waterfowl Management Plan (NAWMP). Its mission is to advance the conservation and sustainable management of North American sea ducks by improving scientific understanding of their biology, ecology, population dynamics, and habitat needs. The SDJV brings together Federal and state/provincial agencies in the U.S. and Canada, along with non-governmental organizations and other partners, to address priority information needs through coordinated research and monitoring. Projects are implemented through efficient public–private partnerships and cooperative funding. The SDJV is jointly coordinated by the U.S. Fish and Wildlife Service (USFWS) and the Canadian Wildlife Service. Core U.S. funding comes from Congressional appropriations, with a portion distributed through competitive grants authorized under the Fish and Wildlife Coordination Act - Cooperation of agencies (16 U.S.C. 661). These grants support work aligned with the missions of USFWS and the Department of the Interior (DOI), including DOI’s responsibilities under the Migratory Bird Treaty Act to ensure the sustainable management of waterfowl populations. Healthy sea duck populations are important culturally, ecologically, and economically. They support subsistence harvests in rural northern communities and contribute to recreational waterfowl hunting opportunities across coastal regions of the Atlantic, Great L",
+  "title": "F27AS00018 Sea Duck Joint Venture FY27 Competitive Grants"
+ },
+ "grants-364352": {
+  "agency": "Office of Juvenile Justice Delinquency Prevention",
+  "alns": [
+   "16.758"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "28,880,315",
+  "closeDate": "2026-12-16",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "31,880,315",
+  "floor": "1,000,000",
+  "id": "grants-364352",
+  "instrument": "Cooperative Agreement",
+  "number": "O-OJJDP-2026-172836",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-07",
+  "sourceId": "364352",
+  "summary": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Children's Advocacy Centers National Subgrants Program. This opportunity provides support to children’s advocacy centers (CACs), multidisciplinary teams, and state chapters of CACs through a variety of subgrant assistance designed to enhance effective interventions in child abuse cases. CACs provide a coordinated response to child abuse victims through multidisciplinary teams composed of representatives from agencies involved in the intervention, prevention, prosecution, and investigation systems that respond to child abuse.",
+  "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program"
+ }
+}

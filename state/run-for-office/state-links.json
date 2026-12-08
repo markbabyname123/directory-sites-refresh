@@ -1,0 +1,468 @@
+{
+ "alabama": [
+  "http://sos.alabama.gov/alabama-votes",
+  "https://arc-sos.state.al.us/cgi/contrsrh.mbr/input",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18156",
+  "https://www.sos.alabama.gov/alabama-votes",
+  "https://www.sos.alabama.gov/alabama-votes/candidates/candidate-resources",
+  "https://www.sos.alabama.gov/business-services/filing-fees",
+  "https://www.sos.alabama.gov/city-county-lookup",
+  "https://www.sos.alabama.gov/index.php/city-county-lookup"
+ ],
+ "alaska": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18161",
+  "https://www.elections.alaska.gov/",
+  "https://www.elections.alaska.gov/Core/contactusandsitemap.php",
+  "https://www.elections.alaska.gov/candidates/?election=26genr",
+  "https://www.elections.alaska.gov/candidates/file-for-candidacy/",
+  "https://www.elections.alaska.gov/doc/forms/H05.pdf",
+  "https://www.elections.alaska.gov/election-candidates/",
+  "https://www.elections.alaska.gov/petitions-and-ballot-measures/",
+  "https://www.elections.alaska.gov/reaa/file-for-an-reaa-election/",
+  "https://www.elections.alaska.gov/reaa/reaa-candidates/"
+ ],
+ "arizona": [
+  "https://azsos.gov/county-election-info",
+  "https://azsos.gov/elections",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18166"
+ ],
+ "arkansas": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18171",
+  "https://www.sos.arkansas.gov/elections",
+  "https://www.sos.arkansas.gov/elections/elected-officials/",
+  "https://www.sos.arkansas.gov/elections/for-candidates",
+  "https://www.sos.arkansas.gov/elections/for-ethics-filings",
+  "https://www.sos.arkansas.gov/petitionfraud",
+  "https://www.sos.arkansas.gov/rules-regulations"
+ ],
+ "california": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18176",
+  "https://www.sos.ca.gov/elections",
+  "https://www.sos.ca.gov/elections/",
+  "https://www.sos.ca.gov/elections/ballot-measures/how-qualify-initiative",
+  "https://www.sos.ca.gov/elections/candidate-statements",
+  "https://www.sos.ca.gov/elections/frequently-asked-questions",
+  "https://www.sos.ca.gov/elections/upcoming-elections",
+  "https://www.sos.ca.gov/elections/upcoming-elections/candidate-information",
+  "https://www.sos.ca.gov/elections/voting-resources/county-elections-offices"
+ ],
+ "colorado": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18181",
+  "https://www.sos.state.co.us/pubs/elections/",
+  "https://www.sos.state.co.us/pubs/elections/Resources/CountyElectionOffices.html"
+ ],
+ "connecticut": [
+  "https://portal.ct.gov/SOTS/Common-Elements/V5-Template---Redesign/Elections--Voting--Home-Page",
+  "https://portal.ct.gov/SOTS/Election-Services/Find-Your-Town-Clerk-Registrar-and-Elected-Officials/Find-Your-Town-Clerk-Registrar-of-Voters-and-Elected-Officials",
+  "https://portal.ct.gov/en/404error/?item=%2fsots%2felection-services%2fcandidate-services&amp;user=extranet%5cAnonymous&amp;site=website",
+  "https://portal.ct.gov/sots/election-services/audio-files/conference-calls-for-election-officials?archived=true",
+  "https://portal.ct.gov/sots/election-services/candidate-information/candidate-ballot-access",
+  "https://portal.ct.gov/sots/election-services/early-voting/early-voting-information---election-officials",
+  "https://portal.ct.gov/sots/election-services/v5-side-navigation/ele---candidate-information",
+  "https://portal.ct.gov/sots/election-services/webinars-for-election-officials/webinars-for-election-officials",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18186"
+ ],
+ "delaware": [
+  "https://elections.delaware.gov/candidates/",
+  "https://elections.delaware.gov/candidates/campaignfinance/cf_annual.html",
+  "https://elections.delaware.gov/candidates/campaignfinance/filingfees2020.html",
+  "https://elections.delaware.gov/candidates/index.html",
+  "https://elections.delaware.gov/candidates/regtotals.html",
+  "https://elections.delaware.gov/index.html",
+  "https://elections.delaware.gov/index.shtml",
+  "https://elections.delaware.gov/locations.html",
+  "https://elections.delaware.gov/locations.shtml",
+  "https://elections.delaware.gov/municipality/index.html",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18191"
+ ],
+ "district-of-columbia": [
+  "https://dcboe.org/candidates",
+  "https://dcboe.org/candidates/anc-advisory-neighborhood-commissioners",
+  "https://dcboe.org/candidates/candidate-ballot-access-information",
+  "https://www.dcboe.org/candidates",
+  "https://www.dcboe.org/candidates/anc-advisory-neighborhood-commissioners",
+  "https://www.dcboe.org/candidates/campaign-finance",
+  "https://www.dcboe.org/candidates/candidate-ballot-access-information",
+  "https://www.dcboe.org/candidates/petition-challenge-process",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18196"
+ ],
+ "florida": [
+  "https://dos.fl.gov/elections/",
+  "https://dos.fl.gov/elections/candidates-committees/",
+  "https://dos.fl.gov/elections/candidates-committees/campaign-finance/",
+  "https://dos.fl.gov/elections/candidates-committees/qualifying/",
+  "https://dos.fl.gov/elections/contacts/frequently-asked-questions/faq-candidates",
+  "https://dos.fl.gov/elections/contacts/supervisor-of-elections/",
+  "https://dos.fl.gov/elections/for-voters/",
+  "https://dos.myflorida.com/elections/contacts/supervisor-of-elections/",
+  "https://dos.myflorida.com/elections/for-voters/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18201"
+ ],
+ "georgia": [
+  "https://sos.ga.gov/county-elections-offices",
+  "https://sos.ga.gov/index.php/elections",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18206"
+ ],
+ "hawaii": [
+  "https://elections.hawaii.gov/",
+  "https://elections.hawaii.gov/candidates/",
+  "https://elections.hawaii.gov/candidates/candidate-filing/",
+  "https://elections.hawaii.gov/candidates/candidate-reports/",
+  "https://elections.hawaii.gov/candidates/nonpartisan-candidates-in-partisan-contests/",
+  "https://elections.hawaii.gov/news-release/candidate-filing-for-2026-elections-begins-february-2/",
+  "https://elections.hawaii.gov/resources/county-election-divisions/",
+  "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18211"
+ ],
+ "idaho": [
+  "https://idahovotes.gov/",
+  "https://press.voteidaho.gov/press-release/secretary-of-state-phil-mcgrane-and-idahos-county-clerks-affirm-commitment-to-secure-and-accessible-elections/",
+  "https://voteidaho.gov/",
+  "https://voteidaho.gov/candidate-filing/",
+  "https://voteidaho.gov/county-clerk/",
+  "https://voteidaho.gov/county-clerks/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18216"
+ ],
+ "illinois": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18221",
+  "https://www.elections.il.gov/",
+  "https://www.elections.il.gov/CandidateFilingAndResults.aspx?MID=kvB0px3%2bckA%3d",
+  "https://www.elections.il.gov/ElectionOperations/ElectionAuthorities.aspx?T=637854683538357993",
+  "https://www.elections.il.gov/Main/CalendarEventDetail.aspx?Date=Z6Ojuy2%2bnF47w89Yn6lhKmzEi4sNBi8x",
+  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=5wk8w%2fc%2b1Xs%3d",
+  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=pFyTcYF7F08%3d",
+  "https://www.elections.il.gov/RunningForOffice.aspx?MID=rOlNCTNZd9A%3d"
+ ],
+ "indiana": [
+  "https://forms.in.gov/Download.aspx?id=9780",
+  "https://forms.in.gov/Download.aspx?id=9782",
+  "https://indianavoters.in.gov/CountyContact/Index",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18226",
+  "https://www.in.gov/dA/1eada35c3e/2026-Candidate-Guide.FINAL.pdf?language_id=1",
+  "https://www.in.gov/sos/elections/",
+  "https://www.in.gov/sos/elections/candidate-information/",
+  "https://www.in.gov/sos/elections/files/2026-Candidate-Guide.FINAL.pdf"
+ ],
+ "iowa": [
+  "https://sos.iowa.gov/elections/auditors/auditorslist.html",
+  "https://sos.iowa.gov/elections/voterinformation/index.html",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18231"
+ ],
+ "kansas": [
+  "https://sos.ks.gov/elections/candidate-information.html",
+  "https://sos.ks.gov/elections/elections.html",
+  "https://sos.ks.gov/elections/elections_upcoming_candidate.aspx",
+  "https://sos.ks.gov/elections/substantial-interest-center.html",
+  "https://sos.ks.gov/general-services/cemetery-filings.html",
+  "https://sos.ks.gov/general-services/professional-employer-organization.html",
+  "https://sos.ks.gov/general-services/ucc-filing-information.html",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18236",
+  "https://www.sos.ks.gov/elections/county_election_officers.aspx"
+ ],
+ "kentucky": [
+  "https://elect.ky.gov/About-Us/Pages/County-Clerks.aspx",
+  "https://elect.ky.gov/Candidates/Pages/Candidate-Filing.aspx",
+  "https://elect.ky.gov/Candidates/Pages/Qualifications-and-Filing-Fees.aspx",
+  "https://elect.ky.gov/Candidates/Pages/Request-Voter-Registration-Data.aspx",
+  "https://elect.ky.gov/Candidates/Pages/default.aspx",
+  "https://elect.ky.gov/Pages/default.aspx",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18241"
+ ],
+ "louisiana": [
+  "https://voterportal.sos.la.gov/registrar",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18246",
+  "https://www.sos.la.gov/business-services/search-business-filings",
+  "https://www.sos.la.gov/elections-voting",
+  "https://www.sos.la.gov/elections-voting/become-a-candidate",
+  "https://www.sos.la.gov/elections-voting/how-candidates-are-elected",
+  "https://www.sos.la.gov/elections-voting/qualify-for-an-election"
+ ],
+ "maine": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18251",
+  "https://www.maine.gov/sos/bmv/municipal-and-agent-services",
+  "https://www.maine.gov/sos/bmv/municipal-and-agent-services/meet-the-team",
+  "https://www.maine.gov/sos/bmv/municipal-and-agent-services/training-and-workshops",
+  "https://www.maine.gov/sos/cec/elec/",
+  "https://www.maine.gov/sos/cec/elec/munic.html",
+  "https://www.maine.gov/sos/elections-voting",
+  "https://www.maine.gov/sos/elections-voting/becoming-a-candidate",
+  "https://www.maine.gov/sos/elections-voting/find-a-municipal-clerk-or-registrar"
+ ],
+ "maryland": [
+  "https://elections.maryland.gov/",
+  "https://elections.maryland.gov/about/county_boards.html",
+  "https://elections.maryland.gov/candidacy/documents/local_candidate_filing_packages.pdf",
+  "https://elections.maryland.gov/candidacy/index.html",
+  "https://elections.maryland.gov/candidacy/qualifications.html",
+  "https://elections.maryland.gov/candidacy/requirements.html",
+  "https://elections.maryland.gov/elections/municipal/index.html",
+  "https://elections.maryland.gov/petitions/index.html",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18256"
+ ],
+ "massachusetts": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18261",
+  "https://www.sec.state.ma.us/divisions/elections/voter-resources/find-my-local-election-office.htm",
+  "https://www.sec.state.ma.us/ele/eleidx.htm"
+ ],
+ "michigan": [
+  "https://mvic.sos.state.mi.us/",
+  "https://mvic.sos.state.mi.us/Voter/Index/#yourclerk",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18266"
+ ],
+ "minnesota": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18271",
+  "https://www.sos.state.mn.us/elections-voting/",
+  "https://www.sos.state.mn.us/elections-voting/find-county-election-office/"
+ ],
+ "mississippi": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18276",
+  "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms",
+  "https://www.sos.ms.gov/elections-voting/candidate-qualifying-list",
+  "https://www.sos.ms.gov/elections-voting/candidate-referenda-information",
+  "https://www.sos.ms.gov/elections-voting/candidate-referenda-information/referenda-petitions",
+  "https://www.sos.ms.gov/elections-voting/elections-officials-training/municipal-elections-training-and-certification",
+  "https://www.sos.ms.gov/index.php/elections-voting/county-election-information",
+  "https://www.sos.ms.gov/yall-vote"
+ ],
+ "missouri": [
+  "https://s1.sos.mo.gov/elections",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18281",
+  "https://www.sos.mo.gov/elections/goVoteMissouri/localelectionauthority"
+ ],
+ "montana": [
+  "https://sosmt.gov/elections/",
+  "https://sosmt.gov/wp-admin/admin-ajax.php?juwpfisadmin=false&amp;amp;action=wpfd&amp;amp;task=file.download&amp;amp;wpfd_category_id=23&amp;amp;wpfd_file_id=57492&amp;amp;token=396efffc86fba262c7b589671481d694&amp;amp;preview=1",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18286"
+ ],
+ "nebraska": [
+  "https://sos.nebraska.gov/business-services/uccefs-search-and-filing-center",
+  "https://sos.nebraska.gov/current-petitions-circulation",
+  "https://sos.nebraska.gov/election-officials-contact-information",
+  "https://sos.nebraska.gov/elections/election-officials-contact-information",
+  "https://sos.nebraska.gov/elections/general-voter-information",
+  "https://sos.nebraska.gov/elections/information-candidates",
+  "https://sos.nebraska.gov/new-online-business-filing-system",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18291",
+  "https://www.nebraska.gov/apps-sos-edocs/"
+ ],
+ "nevada": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18296",
+  "https://www.nvsos.gov/sos/elections",
+  "https://www.nvsos.gov/sos/elections/voters/county-clerk-contact-information"
+ ],
+ "new-hampshire": [
+  "https://app.sos.nh.gov/clerkinformation",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18301",
+  "https://www.sos.nh.gov/elections"
+ ],
+ "new-jersey": [
+  "https://bergencountynj.gov/election-officials/about-the-superintendent-of-elections/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18306",
+  "https://www.nj.gov/state/elections/candidate-information.shtml",
+  "https://www.nj.gov/state/elections/candidate-petition-challenge.shtml",
+  "https://www.nj.gov/state/elections/candidate-petition-filing.shtml",
+  "https://www.nj.gov/state/elections/candidate-recall-election-process.shtml",
+  "https://www.nj.gov/state/elections/vote-county-election-officials.shtml",
+  "https://www.state.nj.us/state/elections/index.shtml",
+  "https://www.state.nj.us/state/elections/vote-county-election-officials.shtml"
+ ],
+ "new-mexico": [
+  "http://www.co.mckinley.nm.us/190/County-Clerk",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18311",
+  "https://www.eddycountynm.gov/185/County-Clerk",
+  "https://www.sos.nm.gov/",
+  "https://www.sos.nm.gov/candidate-and-campaigns/",
+  "https://www.sos.nm.gov/candidate-and-campaigns/how-to-become-a-candidate/campaign-contribution-limits/",
+  "https://www.sos.nm.gov/voting-and-elections/county-clerk-information/",
+  "https://www.sos.nm.gov/voting-and-elections/local-election-act-information/",
+  "https://www.sos.state.nm.us/",
+  "https://www.sos.state.nm.us/voting-and-elections/voter-information-portal/county-clerk-information/"
+ ],
+ "new-york": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18316",
+  "https://www.elections.ny.gov/",
+  "https://www.elections.ny.gov/CountyBoards.html"
+ ],
+ "north-carolina": [
+  "https://vt.ncsbe.gov/BOEInfo/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18321",
+  "https://www.ncsbe.gov/",
+  "https://www.ncsbe.gov/candidates",
+  "https://www.ncsbe.gov/candidates/candidate-challenges",
+  "https://www.ncsbe.gov/candidates/filing-candidacy",
+  "https://www.ncsbe.gov/candidates/running-office",
+  "https://www.ncsbe.gov/candidates/terms-office",
+  "https://www.ncsbe.gov/candidates/withdrawal-candidacy"
+ ],
+ "north-dakota": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18326",
+  "https://www.sos.nd.gov/business/lien-filings-ucc",
+  "https://www.sos.nd.gov/business/lien-filings-ucc/filing-lien",
+  "https://www.sos.nd.gov/business/lien-filings-ucc/filing-lien/lien-types-and-fees",
+  "https://www.sos.nd.gov/business/lien-filings-ucc/lien-searches",
+  "https://www.sos.nd.gov/elections",
+  "https://www.sos.nd.gov/elections/candidate",
+  "https://www.sos.nd.gov/elections/election-official",
+  "https://www.sos.nd.gov/elections/voter/current-officials/county-election-officials"
+ ],
+ "ohio": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18331",
+  "https://www.ohiosos.gov/elections",
+  "https://www.ohiosos.gov/elections/elections-officials/county-boards-of-elections-directory/"
+ ],
+ "oklahoma": [
+  "https://oklahoma.gov/elections.html",
+  "https://oklahoma.gov/elections/about-us/county-election-boards/county-election-board-directory.html",
+  "https://oklahoma.gov/elections/candidates.html",
+  "https://oklahoma.gov/elections/candidates/2026-candidate-filing-information.html",
+  "https://oklahoma.gov/elections/candidates/campaign-finance.html",
+  "https://oklahoma.gov/elections/candidates/candidate-filing.html",
+  "https://oklahoma.gov/elections/candidates/district-and-precinct-maps.html",
+  "https://oklahoma.gov/elections/candidates/state-and-county-officer-roster-archive.html",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18336",
+  "https://www.ok.gov/elections/"
+ ],
+ "oregon": [
+  "https://sos.oregon.gov/elections/Documents/federal-minor-political-party.pdf",
+  "https://sos.oregon.gov/elections/Documents/federal-nonaffiliated-candidates.pdf",
+  "https://sos.oregon.gov/elections/Documents/statewide-minor-political-party.pdf",
+  "https://sos.oregon.gov/elections/Documents/statewide-nonaffiliated-candidates.pdf",
+  "https://sos.oregon.gov/elections/Pages/Candidate-Filings-Local-Measures.aspx",
+  "https://sos.oregon.gov/elections/pages/county-officials.aspx",
+  "https://sos.oregon.gov/elections/pages/countyofficials.aspx",
+  "https://sos.oregon.gov/elections/pages/default.aspx",
+  "https://sos.oregon.gov/voting-elections/Pages/default.aspx",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18341"
+ ],
+ "pennsylvania": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18346",
+  "https://www.pa.gov/agencies/dos/programs/business/filing-guidelines",
+  "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations",
+  "https://www.pa.gov/agencies/dos/programs/voting-and-elections/running-for-office",
+  "https://www.pa.gov/agencies/vote",
+  "https://www.pa.gov/agencies/vote/contact-us/contact-your-election-officials",
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf",
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf",
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/declarations%20of%20candidacy%20tracking%20web.pdf",
+  "https://www.vote.pa.gov/Pages/default.aspx",
+  "https://www.vote.pa.gov/Resources/Pages/Contact-Your-Election-Officials.aspx"
+ ],
+ "rhode-island": [
+  "https://elections.ri.gov/",
+  "https://elections.ri.gov/canvassers/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18351"
+ ],
+ "south-carolina": [
+  "https://scvotes.gov/candidates/",
+  "https://scvotes.gov/candidates/campaign-finance-ethics/",
+  "https://scvotes.gov/candidates/certified-political-parties-of-south-carolina/",
+  "https://scvotes.gov/contact/county-voter-registration-election-offices/",
+  "https://scvotes.gov/elections-statistics/municipal-elections/",
+  "https://vrems.scvotes.sc.gov/Candidate/SelectElection",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18356",
+  "https://www.scvotes.gov/",
+  "https://www.scvotes.gov/candidates/"
+ ],
+ "south-dakota": [
+  "https://sdsos.gov/404.aspx?aspxerrorpath=/elections-voting/running-for-office.aspx",
+  "https://sdsos.gov/elections-voting/",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-Independent-Candidate-Information.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-candidate-calendar.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-signature-requirements-candidates.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/Circulate-2026-nominating-petitions-candidates.aspx",
+  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/office-term-limits-and-qualifications.aspx",
+  "https://vip.sdsos.gov/CountyAuditors.aspx",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18361"
+ ],
+ "tennessee": [
+  "https://sos.tn.gov/elections",
+  "https://sos.tn.gov/elections/guides",
+  "https://sos.tn.gov/elections/guides/qualifications-for-all-elected-offices",
+  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-president-of-the-united-states",
+  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates",
+  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-running-for-political-offices",
+  "https://sos.tn.gov/elections/press-releases/notice-of-revised-congressional-districts-and-special-qualifying-period",
+  "https://tnsos.org/elections/election_commissions.php",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18366"
+ ],
+ "texas": [
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18371",
+  "https://www.sos.state.tx.us/elections/candidates/candidates-guide-for-local-political-subdivisions.shtml",
+  "https://www.sos.state.tx.us/elections/voter/votregduties.shtml",
+  "https://www.sos.texas.gov/corp/options.shtml",
+  "https://www.sos.texas.gov/corp/sosda/index.shtml",
+  "https://www.sos.texas.gov/elections/candidates/candidates-guide-for-local-political-subdivisions.shtml",
+  "https://www.sos.texas.gov/elections/candidates/guide/2024/index.shtml",
+  "https://www.sos.texas.gov/elections/candidates/index.shtml",
+  "https://www.votetexas.gov/"
+ ],
+ "utah": [
+  "https://vote.utah.gov/",
+  "https://vote.utah.gov/contact-your-county-election-officials/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18376"
+ ],
+ "vermont": [
+  "https://sos.vermont.gov/elections",
+  "https://sos.vermont.gov/elections/",
+  "https://sos.vermont.gov/elections/election-info-resources/candidates",
+  "https://sos.vermont.gov/elections/election-info-resources/candidates/local-office-candidates",
+  "https://sos.vermont.gov/elections/election-info-resources/candidates/local-office-descriptions",
+  "https://sos.vermont.gov/elections/election-info-resources/candidates/presidential-candidates",
+  "https://sos.vermont.gov/elections/election-info-resources/faqs",
+  "https://sos.vermont.gov/elections/election-info-resources/town-meeting-local-elections",
+  "https://sos.vermont.gov/elections/town-clerks",
+  "https://sos.vermont.gov/elections/town-clerks/",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18381"
+ ],
+ "virginia": [
+  "https://vote.elections.virginia.gov/VoterInformation/PublicContactLookup",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18386",
+  "https://www.elections.virginia.gov/",
+  "https://www.elections.virginia.gov/candidatepac-info/",
+  "https://www.elections.virginia.gov/candidatepac-info/becoming-a-candidate/",
+  "https://www.elections.virginia.gov/candidatepac-info/campaign-finance-disclosure-forms/",
+  "https://www.elections.virginia.gov/candidatepac-info/candidate-bulletins/",
+  "https://www.elections.virginia.gov/candidatepac-info/regulation-and-policies/"
+ ],
+ "washington": [
+  "https://voter.votewa.gov/ScheduledRaces.aspx?y=2026&amp;amp;c=99",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18391",
+  "https://www.sos.wa.gov/elections",
+  "https://www.sos.wa.gov/elections#candidates",
+  "https://www.sos.wa.gov/elections/",
+  "https://www.sos.wa.gov/elections/auditors/",
+  "https://www.sos.wa.gov/elections/candidates/filing-resources/file-office",
+  "https://www.sos.wa.gov/elections/candidates/filing-resources/running-president-united-states",
+  "https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices",
+  "https://www.sos.wa.gov/elections/voters/voter-registration/county-elections-offices",
+  "https://www.sos.wa.gov/sites/default/files/2026-11/StateCandidatesGuide2027.pdf"
+ ],
+ "west-virginia": [
+  "https://sos.wv.gov/administrative-law/rules/electronic-filing-rules",
+  "https://sos.wv.gov/business/registration-and-waivers/land-reuse-agenciesmunicipal-land-banks",
+  "https://sos.wv.gov/business/service-process/service-process-filing-procedures",
+  "https://sos.wv.gov/business/uniform-commercial-code-ucc/ucc-xml-filing-service-sign-information",
+  "https://sos.wv.gov/elections",
+  "https://sos.wv.gov/elections/Pages/CountyClerkDirectory.aspx",
+  "https://sos.wv.gov/licensing/trademarks-and-service-marks/other-trademark-and-service-mark-filings",
+  "https://sos.wv.gov/media/202/download?inline=",
+  "https://sos.wv.gov/west-virginia-county-clerk-directory",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18396"
+ ],
+ "wisconsin": [
+  "https://elections.wi.gov/clerks/directory",
+  "https://elections.wi.gov/elections",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18401"
+ ],
+ "wyoming": [
+  "https://sos.wyo.gov/Business/ReportFraud/",
+  "https://sos.wyo.gov/Elections/CandidateInformation.aspx",
+  "https://sos.wyo.gov/Elections/Default.aspx",
+  "https://sos.wyo.gov/Elections/Docs/WYCountyClerks.pdf",
+  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18406",
+  "https://www.wycampaignfinance.gov/WYCFWebApplication/Reports/ResearchToolsAndLists.aspx",
+  "https://wyobiz.wyo.gov/Business/AnnualReport.aspx",
+  "https://wyobiz.wyo.gov/Business/Default.aspx",
+  "https://wyobiz.wyo.gov/Business/FilingSearch.aspx"
+ ]
+}
