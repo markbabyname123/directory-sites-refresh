@@ -62,8 +62,17 @@ def fetch(url: str, *, headers: dict | None = None, timeout: int = 90, retries: 
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers=h, data=data, method=method)
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+            import signal
+            def _alarm(*_):
+                raise TimeoutError("hard timeout")
+            old = signal.signal(signal.SIGALRM, _alarm)
+            signal.alarm(timeout + 20)   # a server that drips bytes forever must not stall the whole run
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    return r.read()
+            finally:
+                signal.alarm(0)
+                signal.signal(signal.SIGALRM, old)
         except urllib.error.HTTPError as e:
             last = e
             if e.code in (400, 401, 403, 404, 410):
@@ -398,7 +407,7 @@ def robots_allowed(url: str) -> bool:
     if rp is None:
         rp = urllib.robotparser.RobotFileParser()
         try:
-            rp.parse(fetch(base + "/robots.txt", timeout=20, retries=0).decode("utf-8", "replace").splitlines())
+            rp.parse(fetch(base + "/robots.txt", timeout=10, retries=0).decode("utf-8", "replace").splitlines())
         except Exception as e:
             m = re.search(r"HTTP Error (\d+)", str(e))
             if m and m.group(1) in ("401", "403"):
@@ -447,3 +456,17 @@ def check_urls(urls, state: "State", name: str = "links.json", pause: float = 0.
         _t.sleep(pause)
     state.save(name, hist)
     return hist
+
+
+def status_page(site: "Site", slug: str, title: str, body_html: str, desc: str, home: str = "index.html") -> None:
+    """Add or refresh a plain-HTML page that reuses the home page's head, header and footer."""
+    page = strip_next_runtime(site.read(home))
+    m = re.search(r"<main[^>]*>.*?</main>", page, re.S)
+    if not m:
+        raise RuntimeError("no <main> in home page")
+    page = page[: m.start()] + f'<main id="content"><div style="max-width:60rem;margin:0 auto;padding:24px 16px">{body_html}</div></main>' + page[m.end():]
+    url = f"{site.origin}/{slug.strip('/')}/"
+    page = re.sub(r'<script type="application/ld\+json">.*?</script>', "", page, flags=re.S)
+    page = set_title_desc(page, title=title, desc=desc)
+    page = set_canonical(page, url)
+    site.add_page(f"/{slug.strip('/')}/", page)
