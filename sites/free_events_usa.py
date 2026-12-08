@@ -40,6 +40,13 @@ def fetch(state: core.State):
             r["detail"] = (r["detail"] + " Kept the previous upcoming rows from this source.")[:500]
     if not parsed:
         raise RuntimeError("every source failed and there is nothing to keep")
+    # A source that errored today and has no rows saved from an earlier good run must not silently vanish from
+    # the site: keep the published snapshot (date-only refresh) and retry tomorrow.
+    snap_sources = _snapshot_sources()
+    have = {row.get("source_id") for row in prev}
+    missing = [i for i in bad if i in _CRITICAL and i not in have and _SNAP_IDS.get(i) in snap_sources]
+    if missing:
+        raise RuntimeError("source(s) " + ", ".join(sorted(missing)) + " errored and nothing from them is saved yet; keeping the published events, retrying tomorrow")
     kept, rejected = select_public(parsed, now)
     by_source = dict(Counter(e.source_id for e in kept))
     by_city = [{"city": c, "state": s, "count": n} for (c, s), n in Counter((e.city, e.state) for e in kept).most_common()]
@@ -56,8 +63,21 @@ def fetch(state: core.State):
     return {"events": len(kept), "carried_from_failed_sources": carried, "sources": {r["id"]: r["status"] for r in runs}}
 
 
+_CRITICAL = {"chicago-public-library"}   # 2,500+ listings: never drop silently
+_SNAP_IDS = {"chicago-public-library": "Chicago Public Library", "library-of-congress": "Library of Congress", "nyc-parks": "NYC Parks via NYC Open Data"}
+
+
+def _snapshot_sources() -> set:
+    import zipfile
+    z = core.ROOT / "zips" / "free-events-usa.zip"
+    if not z.exists():
+        return set()
+    with zipfile.ZipFile(z) as zf:
+        return {r.get("source") for r in json.loads(zf.read("events.json"))}
+
+
 def _arch_row(e: Event) -> dict:
-    return {"title": e.title, "start": e.start.isoformat(), "city": e.city, "state": e.state, "venue": e.venue,
+    return {"source": e.source_name, "title": e.title, "start": e.start.isoformat(), "city": e.city, "state": e.state, "venue": e.venue,
             "time": time_label(e)}
 
 
@@ -70,7 +90,7 @@ def _seed_archive() -> dict:
         with zipfile.ZipFile(z) as zf:
             rows = json.loads(zf.read("events.json"))
         for r in rows:
-            arch[r["id"]] = {"title": r["title"], "start": r["start"], "city": r["city"], "state": r["state"],
+            arch[r["id"]] = {"source": r.get("source"), "title": r["title"], "start": r["start"], "city": r["city"], "state": r["state"],
                              "venue": r.get("venue", ""), "time": r.get("timeLabel", "")}
     return arch
 
@@ -144,6 +164,10 @@ def _render_archive(site: core.Site, arch: dict):
 
 def _mark_passed(site: core.Site, arch: dict, current: set):
     today = site.today.isoformat()
+    st = site.state.load("status.json", None)
+    live = bool(st and site.state.load("events.json", []))
+    ok_sources = {e.get("source_name") for e in site.state.load("events.json", []) if e.get("source_id") in
+                  {k for k, v in (st or {}).get("by_source", {}).items()}}
     ev_dir = site.out / "event"
     for d in ev_dir.iterdir():
         eid = d.name
@@ -156,7 +180,7 @@ def _mark_passed(site: core.Site, arch: dict, current: set):
         start_day = (r or {}).get("start", "")[:10]
         if start_day and start_day < today:
             msg = f"This event has passed. It was listed for {core.fmt_long(datetime.fromisoformat(start_day).date())}. See today's free events on the home page."
-        elif start_day:
+        elif start_day and live and (r or {}).get("source") in ok_sources:
             msg = "This event is no longer in the source calendar. It may have been cancelled or changed. Check the source before you go."
         else:
             continue
