@@ -1,0 +1,3261 @@
+[
+ {
+  "id": "federal-pell-grant",
+  "name": "Federal Pell Grant",
+  "provider": "U.S. Department of Education, Federal Student Aid",
+  "official_url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+  "source_name": "Federal Student Aid Knowledge Center, Dear Colleague Letter GEN-26-01 (updated Feb. 18, 2026)",
+  "source_url": "https://fsapartners.ed.gov/knowledge-center/library/dear-colleague-letters/2026-01-30/2026-27-federal-pell-grant-maximum-and-minimum-award-amounts",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "2026–27 maximum $7,395; minimum $740",
+  "amount_min": 740,
+  "amount_max": 7395,
+  "amount_quote": "Therefore, the Pell Grant minimum award amount for 2026–27 is $740.",
+  "deadline_display": "No student application deadline is stated. The letter covers the 2026–27 award year (July 1, 2026, through June 30, 2027).",
+  "deadline_quote": "This letter includes the Federal Pell Grant (Pell Grant) maximum and minimum award amounts for the 2026–27 award year (July 1, 2026, through June 30, 2027).",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "For 2026–27, the published maximum Federal Pell Grant is $7,395 and the minimum is $740, equal to 10 percent of the maximum rounded to the nearest $5. The StudentAid.gov article opened the same day says Pell Grants are typically for undergraduate students who have not earned a bachelor’s, graduate, or professional degree, who show financial need, and who submit the FAFSA. Maximum and minimum eligibility depend on tax filing, family size and composition, federal poverty guidelines, and state of residence. An applicant whose Student Aid Index is at least twice the maximum Pell Grant ($14,790 for 2026–27) cannot receive a Pell Grant, except students who qualify under the Special Rule for certain deceased servicemembers and public safety officers.",
+  "eligibility_requirements": [
+   "For 2026–27, the published maximum Federal Pell Grant is $7,395 and the minimum is $740, equal to 10 percent of the maximum rounded to the nearest $5.",
+   "The StudentAid.gov article opened the same day says Pell Grants are typically for undergraduate students who have not earned a bachelor’s, graduate, or professional degree, who show financial need, and who submit the FAFSA.",
+   "Maximum and minimum eligibility depend on tax filing, family size and composition, federal poverty guidelines, and state of residence.",
+   "An applicant whose Student Aid Index is at least twice the maximum Pell Grant ($14,790 for 2026–27) cannot receive a Pell Grant, except students who qualify under the Special Rule for certain deceased servicemembers and public safety officers."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Maximum quote from the same letter: \"Under these continuing appropriations, for the 2026–27 award year, the maximum Pell Grant award remains fixed at $7,395.\" The Feb. 18, 2026 note says these amounts are correct under the Consolidated Appropriations Act, 2026 (P.L. 119-75), effective July 1, 2026, through June 30, 2027. StudentAid.gov article https://studentaid.gov/articles/dont-miss-out-on-pell-grants/ confirms the $7,395 maximum and says \"The FAFSA form is always free,\" but it does not state the $740 minimum. A student may receive up to 150 percent of the scheduled award in an award year. Citizenship was not stated on the pages opened, so citizen tags are omitted. No application deadline was on the letter or the student article; the FAFSA deadlines page returned only a loading shell.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "teacher-education-assistance-for-college-and-higher-education-teach-grant",
+  "name": "Teacher Education Assistance for College and Higher Education (TEACH) Grant",
+  "provider": "U.S. Department of Education, Federal Student Aid",
+  "official_url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-05-13/fy27-sequester-required-changes-title-iv-student-aid-programs",
+  "source_name": "Federal Student Aid Electronic Announcement GENERAL-26-28 (May 13, 2026)",
+  "source_url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-05-13/fy27-sequester-required-changes-title-iv-student-aid-programs",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Statutory maximum $4,000; FY27 sequester-reduced maximum $3,772",
+  "amount_min": null,
+  "amount_max": 3772,
+  "amount_quote": "5.70% reduction from the TEACH Grant statutory maximum award amount of $4,000. This is a dollar reduction of $228, resulting in an adjusted maximum award amount of $3,772.",
+  "deadline_display": "No application deadline is stated on the sequester announcement or in the 2026–27 TEACH Grant handbook volume that was opened.",
+  "deadline_quote": "",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "The 2026–27 Federal Student Aid Handbook, Volume 9, says the TEACH Grant is a non-need-based grant of up to $4,000 per year before sequestration, for students in a TEACH Grant-eligible program at a participating school that prepares them to teach in a high-need field and leads to a bachelor’s or master’s degree, or a qualifying post-baccalaureate program. Students must meet general Title IV eligibility, complete the FAFSA, complete counseling, and sign an Agreement to Serve or Repay. Academic eligibility is a cumulative GPA of at least 3.25 on a 4.0 scale, or a qualifying score on a nationally normed admissions test. The service obligation is four years of full-time teaching in a high-need field at a low-income school or educational service agency, completed within eight years after leaving the school where the grant was received. If the service is not completed, the grant converts to a Direct Unsubsidized Loan.",
+  "eligibility_requirements": [
+   "The 2026–27 Federal Student Aid Handbook, Volume 9, says the TEACH Grant is a non-need-based grant of up to $4,000 per year before sequestration, for students in a TEACH Grant-eligible program at a participating school that prepares them to teach in a high-need field and leads to a bachelor’s or master’s degree, or a qualifying post-baccalaureate program.",
+   "Students must meet general Title IV eligibility, complete the FAFSA, complete counseling, and sign an Agreement to Serve or Repay.",
+   "Academic eligibility is a cumulative GPA of at least 3.25 on a 4.0 scale, or a qualifying score on a nationally normed admissions test.",
+   "The service obligation is four years of full-time teaching in a high-need field at a low-income school or educational service agency, completed within eight years after leaving the school where the grant was received.",
+   "If the service is not completed, the grant converts to a Direct Unsubsidized Loan."
+  ],
+  "grade_levels": [
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "education"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.25,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The 5.70 percent reduction applies to TEACH Grants whose first disbursement is on or after Oct. 1, 2020, and before Oct. 1, 2027. Eligibility and service quotes are from the 2026–27 Handbook Volume 9 PDF at https://fsapartners.ed.gov/sites/default/files/2026-2027/2026-2027_Federal_Student_Aid_Handbook/_knowledge-center_fsa-handbook_2026-2027_vol9.pdf, which says there are no substantive changes to Volume 9 for 2026–2027. High-need fields named in that volume are bilingual education and English language acquisition, foreign language, mathematics, reading specialist, science (including computer science), special education, and other fields on the Teacher Shortage Area Nationwide Listing. The student-facing studentaid.gov TEACH page returned HTTP 500, so it was not used. Prorated less-than-full-time amounts in the handbook are pre-sequester scheduled amounts ($4,000, $3,000, $2,000, and $1,000) and are not restated here as current sequester-reduced figures because the announcement gives only the $4,000 example. No application deadline was stated.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "federal-supplemental-educational-opportunity-grant-fseog",
+  "name": "Federal Supplemental Educational Opportunity Grant (FSEOG)",
+  "provider": "U.S. Department of Education, Federal Student Aid",
+  "official_url": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol6/ch6-federal-supplemental-educational-opportunity-grant-program",
+  "source_name": "2026–2027 Federal Student Aid Handbook, Volume 6, Chapter 6",
+  "source_url": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol6/ch6-federal-supplemental-educational-opportunity-grant-program",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Usually $100 to $4,000 for a full academic year; up to $4,400 for an approved study-abroad program",
+  "amount_min": 100,
+  "amount_max": 4000,
+  "amount_quote": "The maximum FSEOG for a full academic year is usually $4,000. However, you may award as much as $4,400 to a student participating in a study-abroad program that is approved for credit by the home school. The minimum FSEOG amount is $100, but you may prorate this amount if the student is enrolled for less than an academic year.",
+  "deadline_display": "No national student deadline is stated. Schools select recipients and award funds.",
+  "deadline_quote": "Students with the lowest SAIs who will also receive Pell Grants for the award year have primary consideration for an FSEOG.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "FSEOG is a campus-based grant for undergraduate students who have financial need, meet general Title IV eligibility, are enrolled or accepted for enrollment, and have not earned a bachelor’s or first professional degree. Schools select recipients. Students with the lowest Student Aid Indexes who will also receive Pell Grants have primary consideration; if funds remain, the school may award students with the lowest SAIs who will not receive Pell Grants. Not every school participates, and a school can award only the FSEOG funds it has. The minimum may be prorated for less than a full academic year.",
+  "eligibility_requirements": [
+   "FSEOG is a campus-based grant for undergraduate students who have financial need, meet general Title IV eligibility, are enrolled or accepted for enrollment, and have not earned a bachelor’s or first professional degree.",
+   "Schools select recipients.",
+   "Students with the lowest Student Aid Indexes who will also receive Pell Grants have primary consideration; if funds remain, the school may award students with the lowest SAIs who will not receive Pell Grants.",
+   "Not every school participates, and a school can award only the FSEOG funds it has.",
+   "The minimum may be prorated for less than a full academic year."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "34 CFR 676.20, opened at https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-676/section-676.20, states an FSEOG for a full academic year may not be less than $100 or more than $4,000, with the study-abroad increase to $4,400. 34 CFR 676.10 says the institution selects students, first those with the lowest expected family contributions who will also receive Federal Pell Grants. The handbook uses SAI language and was treated as the current 2026–27 operating rule. amount_max is the usual full-year maximum, not the $4,400 study-abroad exception. The student-facing studentaid.gov FSEOG page returned HTTP 500. No national deadline sentence was on the chapter.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "army-rotc-scholarship",
+  "name": "Army ROTC Scholarship",
+  "provider": "U.S. Army",
+  "official_url": "https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships",
+  "source_name": "U.S. Army official ROTC Scholarships page (goarmy.com)",
+  "source_url": "https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Tuition and fees or room and board, plus $420 each month in the school year and $1,200 a year for books",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "All ROTC scholarships include an extra $420 each month throughout the school year for expenses like housing, along with $1,200 each year to spend on books.",
+  "deadline_display": "High school applications open June 14, 2026, and must be started no later than March 4, 2027. Board due dates are October 12, 2026, January 18, 2027, and March 8, 2027. College applicants are told to contact the school’s Recruiting Operations Officer; no college calendar deadline is stated.",
+  "deadline_quote": "ROTC scholarship applications open on June 14, 2026. Applications must be started no later than March 4, 2027 to be eligible for review by the Army ROTC National Scholarship Board for the High School Class of 2027 for the 2026 – 2027 school year.",
+  "deadline_type": "cycle",
+  "deadline_date": "2027-01-18",
+  "deadline_dates": [
+   "2026-10-12",
+   "2027-01-18",
+   "2027-03-04",
+   "2027-03-08"
+  ],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "The page says scholarships are for a high school student enrolling in college, a student enrolled in college, or an active-duty enlisted Soldier, at more than 1,000 participating schools. Requirements listed are U.S. citizenship, age at least 17 and under 31 in the year of commissioning, a high school diploma or equivalent, an unweighted high school GPA of at least 2.50 if applying while in high school, having taken the SAT or ACT, and passing the Army Physical Fitness Assessment and later the Army Fitness Test. Awards are based on academic achievement. Acceptance creates an eight-year service obligation in the Army, with active duty and/or Reserve or National Guard service depending on the scholarship. The page says scholarship recipients may exit after the freshman year of college without obligation.",
+  "eligibility_requirements": [
+   "The page says scholarships are for a high school student enrolling in college, a student enrolled in college, or an active-duty enlisted Soldier, at more than 1,000 participating schools.",
+   "Requirements listed are U.S.",
+   "citizenship, age at least 17 and under 31 in the year of commissioning, a high school diploma or equivalent, an unweighted high school GPA of at least 2.50 if applying while in high school, having taken the SAT or ACT, and passing the Army Physical Fitness Assessment and later the Army Fitness Test.",
+   "Awards are based on academic achievement.",
+   "Acceptance creates an eight-year service obligation in the Army, with active duty and/or Reserve or National Guard service depending on the scholarship.",
+   "The page says scholarship recipients may exit after the freshman year of college without obligation."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "military"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit",
+   "veterans-military"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.5,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Tuition quote: \"covering either tuition and fees or room and board.\" The page also says \"Get tuition covered 100%.\" No dollar cap for tuition or room and board was on this page, so amount_min and amount_max are null. armyrotc.army.mil/scholarships/ could not be opened because the TLS certificate could not be verified, so that .mil page was not used. The page does not say whether an essay is required. College two-, three-, and four-year scholarships are described, but the dated board deadlines are for the high school class of 2027.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [
+   "2027-03-04",
+   "2027-03-08"
+  ],
+  "status": "active",
+  "next_deadline": "2027-01-18",
+  "days_left": 49,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "navy-rotc-four-year-national-scholarship",
+  "name": "Navy ROTC Four-Year National Scholarship",
+  "provider": "U.S. Navy, Naval Service Training Command",
+  "official_url": "https://www.netc.navy.mil/Commands/Naval-Service-Training-Command/NROTC/Prospective-Midshipmen/Scholarship-and-Non-Scholarship-Options/Four-Year-National-Scholarship/",
+  "source_name": "Naval Service Training Command, NROTC Four-Year National Scholarship page",
+  "source_url": "https://www.netc.navy.mil/Commands/Naval-Service-Training-Command/NROTC/Prospective-Midshipmen/Scholarship-and-Non-Scholarship-Options/Four-Year-National-Scholarship/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Full tuition and educational fees, or room and board up to $11,500 per year, plus a $750 textbook stipend and a monthly subsistence allowance",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "The Four-Year National Scholarship provides full tuition and educational fees or room and board (up to $11,500 per year), stipends, uniforms, and summer training cruises.",
+  "deadline_display": "The FY2027 NROTC Navy, Nurse, and Marine Option online application is open and closes at midnight on January 31, 2027.",
+  "deadline_quote": "The Fiscal Year 2027 NROTC Navy, Nurse, and Marine Option Scholarship Applications are now open. The online application will close at midnight on 31 January 2027.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-01-31",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Applicants must be U.S. citizens, naturalized U.S. citizens, or in the process of becoming naturalized U.S. citizens; at least 17 and not yet 23 by September 1 of the year they start college; and without a pending criminal record or federal conviction. The scholarship is for a baccalaureate degree and a commission as a Navy or Marine Corps officer. Navy option scholarship midshipmen, excluding nurses and Marines, must serve a minimum of five years of active duty. Navy Nurse Corps option midshipmen must serve at least four years on active duty. Benefits also include a textbook stipend of $750 per academic year and subsistence of $250, $300, $350, and $400 per academic month for freshman through senior years.",
+  "eligibility_requirements": [
+   "Applicants must be U.S.",
+   "citizens, naturalized U.S.",
+   "citizens, or in the process of becoming naturalized U.S.",
+   "citizens; at least 17 and not yet 23 by September 1 of the year they start college; and without a pending criminal record or federal conviction.",
+   "The scholarship is for a baccalaureate degree and a commission as a Navy or Marine Corps officer.",
+   "Navy option scholarship midshipmen, excluding nurses and Marines, must serve a minimum of five years of active duty.",
+   "Navy Nurse Corps option midshipmen must serve at least four years on active duty.",
+   "Benefits also include a textbook stipend of $750 per academic year and subsistence of $250, $300, $350, and $400 per academic month for freshman through senior years."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "military"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "veterans-military"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "The January 31, 2027 close time was on the official application login page that was opened, https://netfocus.dc3n.navy.mil/Gateway/NRSALogin.aspx, not on the benefits page. amount_max is null because tuition is full tuition; $11,500 is the room-and-board alternative, not a tuition cap. The same application covers the Marine Corps option and the Navy Nurse Corps option. Those are not listed as separate awards. The page does not say whether an essay is required. Two- and three-year scholarships are described on a separate NROTC page that was not used for these figures.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-31",
+  "days_left": 62,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "air-force-rotc-high-school-scholarship",
+  "name": "Air Force ROTC High School Scholarship",
+  "provider": "U.S. Air Force ROTC, Department of the Air Force",
+  "official_url": "https://www.afrotc.com/scholarships/high-school/types/",
+  "source_name": "Official U.S. Air Force ROTC high school scholarship types and application pages",
+  "source_url": "https://www.afrotc.com/scholarships/high-school/application/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Capped or uncapped tuition, with an option to convert to a room scholarship of up to $10,000 per academic year; $900 annual book stipend; monthly stipend of $300, $350, $450, or $500 by class year",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Applicants who receive a scholarship will have the option to convert their scholarship benefits (capped or uncapped) to a room scholarship where on-campus housing or housing billed through the university will be paid up to $10,000 per academic year.",
+  "deadline_display": "The high school scholarship application window for students entering AFROTC in the 2027–2028 academic year is July 1, 2026, through December 11, 2026.",
+  "deadline_quote": "The scholarship application window will be open July 1, 2026, through December 11, 2026.",
+  "deadline_type": "fixed",
+  "deadline_date": "2026-12-11",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "This entry is the AFROTC High School Scholarship Program for students who will enroll in college and enter AFROTC in the 2027–2028 academic year. Applicants must be U.S. citizens or obtain citizenship by the last day of the first term of freshman year, have a cumulative unweighted GPA of 3.3 or higher, and have an SAT composite of 1310, an ACT composite of 28 including the Science section, or a CLT composite of 93. Super scores are not accepted. Accepting the scholarship obligates the student to the Department of the Air Force, either the U.S. Air Force or the U.S. Space Force, including a commission and at least four years on active duty. The length of the service commitment otherwise depends on the career field. Space Force is a commissioning path under this scholarship, not a separate award.",
+  "eligibility_requirements": [
+   "This entry is the AFROTC High School Scholarship Program for students who will enroll in college and enter AFROTC in the 2027–2028 academic year.",
+   "Applicants must be U.S.",
+   "citizens or obtain citizenship by the last day of the first term of freshman year, have a cumulative unweighted GPA of 3.3 or higher, and have an SAT composite of 1310, an ACT composite of 28 including the Science section, or a CLT composite of 93.",
+   "Super scores are not accepted.",
+   "Accepting the scholarship obligates the student to the Department of the Air Force, either the U.S.",
+   "Air Force or the U.S.",
+   "Space Force, including a commission and at least four years on active duty.",
+   "The length of the service commitment otherwise depends on the career field."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "military"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit",
+   "veterans-military"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.3,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "Book and monthly stipend quote from the types page: \"The annual book stipend is $900 per academic year, and the monthly stipend increases based on an individual’s student status.\" Freshman $300, sophomore $350, junior $450, senior $500. The types page says scholarship types are capped or uncapped but does not publish the tuition-cap dollar amounts, so amount_min and amount_max are null. The $10,000 figure is the room-scholarship conversion cap. The Air Force fact sheet on af.mil returned Access Denied and was not used. An in-college scholarship program is linked on the site but was not used for these figures. The application page says a student who accepts and continues past freshman year \"will be obligated to serve in the U.S. Air Force or Space Force upon graduation.\" Requirements page: \"Accept a commission as an officer of the DAF, either the USAF or the USSF, and serve at least four years on active duty.\" Essay requirement is not stated.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2026-12-11",
+  "days_left": 11,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "segal-americorps-education-award",
+  "name": "Segal AmeriCorps Education Award",
+  "provider": "AmeriCorps",
+  "official_url": "https://www.americorps.gov/members-volunteers/segal-americorps-education-award/find-out-more",
+  "source_name": "AmeriCorps, Education Award Find Out More",
+  "source_url": "https://www.americorps.gov/members-volunteers/segal-americorps-education-award/find-out-more",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "FY2027 full-time award $7,395.00",
+  "amount_min": 7395,
+  "amount_max": 7395,
+  "amount_quote": "Full-time (FT) | 1,700 (365 days for AmeriCorps VISTA) | $7,395.00",
+  "deadline_display": "No application deadline is stated. The $7,395 full-time amount is for national service positions approved in FY2027 (October 1, 2026–September 30, 2027).",
+  "deadline_quote": "Segal AmeriCorps Education Award amounts for national service positions approved in Fiscal Year 2027 (October 1, 2026-September 30, 2027)",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "The full-time Segal AmeriCorps Education Award equals the maximum Pell Grant for the fiscal year in which the term of national service is approved. For positions approved in FY2027, the full-time amount is $7,395.00 after at least 1,700 hours, or 365 days for AmeriCorps VISTA. Once earned, the dollar amount does not change. The award can pay current educational expenses at Title IV schools and certain GI Bill-approved programs, or repay qualified student loans. The page that was opened does not state citizenship, age, or an application deadline.",
+  "eligibility_requirements": [
+   "The full-time Segal AmeriCorps Education Award equals the maximum Pell Grant for the fiscal year in which the term of national service is approved.",
+   "For positions approved in FY2027, the full-time amount is $7,395.00 after at least 1,700 hours, or 365 days for AmeriCorps VISTA.",
+   "Once earned, the dollar amount does not change.",
+   "The award can pay current educational expenses at Title IV schools and certain GI Bill-approved programs, or repay qualified student loans.",
+   "The page that was opened does not state citizenship, age, or an application deadline."
+  ],
+  "grade_levels": [
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "public-service"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "amount_min and amount_max are the full-time FY2027 amount only, which is what was requested. The same table lists smaller awards for shorter terms, from $416.17 to $5,176.50. The page also says the full-time award \"is equivalent to the maximum value of the Pell Grant for the fiscal year in which the term of national service is approved.\" Payments are taxable. A separate AmeriCorps eligibility URL returned 404, so citizenship and other service-eligibility rules are not filled in.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "barry-goldwater-scholarship",
+  "name": "Barry Goldwater Scholarship",
+  "provider": "Barry Goldwater Scholarship and Excellence in Education Foundation",
+  "official_url": "https://goldwaterscholarship.gov/students/overview/",
+  "source_name": "Barry Goldwater Scholarship and Excellence in Education Foundation, Students Overview",
+  "source_url": "https://goldwaterscholarship.gov/students/overview/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Up to $7,500 per academic year",
+  "amount_min": null,
+  "amount_max": 7500,
+  "amount_quote": "Up to $7,500 per academic year toward tuition, mandatory fees, books, and housing and meals — after other support you receive is considered.",
+  "deadline_display": "Nominations are due the last Friday in January at 5:00 p.m. Central Time. Campus representatives set earlier campus deadlines. The application opens the first Tuesday in September.",
+  "deadline_quote": "Last Friday in January, 5:00 p.m. Central Time Nomination deadline — your CR must submit your complete nomination by this time",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": "last-friday-of-january",
+  "eligibility_summary": "The scholarship is for sophomores and juniors who intend a research career in the natural sciences, mathematics, or engineering, with a college GPA of at least 3.00 on a 4.00 scale. Applicants must be U.S. citizens or U.S. nationals, or permanent residents who submit a copy of their Permanent Resident Card. Students cannot apply directly; a campus representative nominates them. Sophomores may receive up to two years of support and juniors up to one year, or until graduation if sooner. Medicine, veterinary medicine, and engineering careers qualify only if research is central. A research essay is required.",
+  "eligibility_requirements": [
+   "The scholarship is for sophomores and juniors who intend a research career in the natural sciences, mathematics, or engineering, with a college GPA of at least 3.00 on a 4.00 scale.",
+   "Applicants must be U.S.",
+   "citizens or U.S.",
+   "nationals, or permanent residents who submit a copy of their Permanent Resident Card.",
+   "Students cannot apply directly; a campus representative nominates them.",
+   "Sophomores may receive up to two years of support and juniors up to one year, or until graduation if sooner.",
+   "Medicine, veterinary medicine, and engineering careers qualify only if research is central.",
+   "A research essay is required."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Deadline quote is from https://goldwaterscholarship.gov/students/nomination/, which was opened. That page also says campus deadlines are earlier and that a complete nomination includes a research essay. The last Friday in January is not a fixed month-day, so deadline_date and deadline_recurring_month_day are null. eligible-noncitizen is used here for the permanent-resident category the page states. No application fee is mentioned.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-29",
+  "days_left": 60,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "harry-s-truman-scholarship",
+  "name": "Harry S. Truman Scholarship",
+  "provider": "Harry S. Truman Scholarship Foundation",
+  "official_url": "https://www.truman.gov/apply",
+  "source_name": "Harry S. Truman Scholarship Foundation, Important Dates and Bulletin of Information",
+  "source_url": "https://www.truman.gov/apply/applying/important-dates",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Up to $30,000 for graduate school",
+  "amount_min": null,
+  "amount_max": 30000,
+  "amount_quote": "Scholars receive up to $30,000 for graduate school as well as access to extensive Scholar programming, priority admission and financial support from public service graduate programs, advising and mentoring from other public service leaders, and preferred hiring with the federal government.",
+  "deadline_display": "February 2, 2027, by 11:59 p.m. in the applicant’s time zone. Campuses may set an earlier deadline.",
+  "deadline_quote": "Truman Application Deadline: February 2, 2027",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-02-02",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": "first-tuesday-of-february",
+  "eligibility_summary": "Nominees must be full-time junior-level students at a four-year institution pursuing a bachelor’s degree during the 2026–2027 academic year, nominated by the institution’s Truman Faculty Representative, in the upper quarter of their class, and a U.S. citizen or a U.S. national from American Samoa. The bulletin says resident aliens (green card holders) are not eligible. Candidates plan careers in government or other public service. The award may be used for graduate or professional study. Scholars must work in public service for three of the seven years after completing a Foundation-funded graduate degree. The application includes a policy proposal.",
+  "eligibility_requirements": [
+   "Nominees must be full-time junior-level students at a four-year institution pursuing a bachelor’s degree during the 2026–2027 academic year, nominated by the institution’s Truman Faculty Representative, in the upper quarter of their class, and a U.S.",
+   "citizen or a U.S.",
+   "national from American Samoa.",
+   "The bulletin says resident aliens (green card holders) are not eligible.",
+   "Candidates plan careers in government or other public service.",
+   "The award may be used for graduate or professional study.",
+   "Scholars must work in public service for three of the seven years after completing a Foundation-funded graduate degree.",
+   "The application includes a policy proposal."
+  ],
+  "grade_levels": [
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "public-service"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Amount quote is from https://www.truman.gov/apply, which was opened. The bulletin at https://www.truman.gov/apply/applying/bulletin-information says \"Deadline for receipt of nominations: February 2, 2027\" and \"Up to $30,000 toward a public service-related graduate degree.\" The important-dates page also says \"Submit materials by 11:59 pm, your time zone.\" Notes to candidates, seen in search and consistent with the bulletin, say the campus deadline is often earlier; the bulletin says candidates typically go through an on-campus selection process. In 2027 one scholarship is available to a resident nominee of each state, D.C., Puerto Rico, and the Islands as a single entity, plus up to 15 at-large scholars. The February 2, 2027 date is the published date for this cycle, so it is marked fixed rather than a recurring month-day. The apply page says candidates complete \"a lengthy application and policy proposal,\" so essay_required is true. No fee is stated.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-02-02",
+  "days_left": 64,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "udall-undergraduate-scholarship",
+  "name": "Udall Undergraduate Scholarship",
+  "provider": "Morris K. Udall and Stewart L. Udall Foundation",
+  "official_url": "https://www.udall.gov/OurPrograms/Scholarship/Scholarship",
+  "source_name": "Udall Foundation, Udall Undergraduate Scholarship page",
+  "source_url": "https://www.udall.gov/OurPrograms/Scholarship/Scholarship",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "In 2027, up to 65 scholarships of $7,500 each",
+  "amount_min": 7500,
+  "amount_max": 7500,
+  "amount_quote": "In 2027, the Udall Foundation anticipates awarding up to 65 scholarships of $7,500 each.",
+  "deadline_display": "No national calendar deadline is stated on the scholarship page or the faculty-instruction PDF. Faculty instructions refer to a campus deadline and a submission deadline without giving the date.",
+  "deadline_quote": "Your campus deadline and the message will be included in your students' registration emails.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "The scholarship identifies future leaders in environmental, Tribal public policy, and health care fields. The 2027 eligibility criteria say the environmental category is for U.S. citizens, nationals, and lawful permanent residents who are sophomores or juniors at accredited institutions and intend careers related to the environment. The Native American and Alaska Native categories are for U.S. citizens, nationals, and lawful permanent residents who are enrolled members of a federally recognized Indian Tribe and intend careers in health care or Tribal public policy. Students go through their school’s internal competition before Udall Foundation consideration. The scholarship page does not state an essay rule.",
+  "eligibility_requirements": [
+   "The scholarship identifies future leaders in environmental, Tribal public policy, and health care fields.",
+   "The 2027 eligibility criteria say the environmental category is for U.S.",
+   "citizens, nationals, and lawful permanent residents who are sophomores or juniors at accredited institutions and intend careers related to the environment.",
+   "The Native American and Alaska Native categories are for U.S.",
+   "citizens, nationals, and lawful permanent residents who are enrolled members of a federally recognized Indian Tribe and intend careers in health care or Tribal public policy.",
+   "Students go through their school’s internal competition before Udall Foundation consideration.",
+   "The scholarship page does not state an essay rule."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "environment",
+   "public-service",
+   "health"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Eligibility is from the opened PDF https://www.udall.gov/documents/pdf/2027%20SIF%20Eligibility%20Criteria_FINAL.pdf. The deadline quote is from the opened faculty PDF https://www.udall.gov/documents/scholarship/ApplicationInstructions.pdf. That PDF does not give a national date, so deadline_date is null. The $7,500 figure is what the foundation says it anticipates awarding in 2027, not a range. A 2027 sample application found in search mentions an essay, but that file was not opened, so essay_required is null. No fee is stated. The Native American Congressional Internship and the graduate fellowship are different programs and are not listed.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "benjamin-a-gilman-international-scholarship",
+  "name": "Benjamin A. Gilman International Scholarship",
+  "provider": "U.S. Department of State, Bureau of Educational and Cultural Affairs",
+  "official_url": "https://www.gilmanscholarship.org/",
+  "source_name": "Benjamin A. Gilman International Scholarship Program, Applicants FAQ",
+  "source_url": "https://www.gilmanscholarship.org/applicants/applicants-faq-2/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Up to $5,000 for up to one academic year of undergraduate study or intern abroad",
+  "amount_min": null,
+  "amount_max": 5000,
+  "amount_quote": "Awards of up to $5,000 are made for up to one academic year of undergraduate study abroad.",
+  "deadline_display": "Several cycles. The next standard Gilman cycle on the deadlines page, Spring 2027, has a student deadline of February 25, 2027, at 11:59 p.m. Pacific Time. The Fall 2026 cycle closed October 1, 2026.",
+  "deadline_quote": "The application deadline is Thursday, February 25, 2027, at 11:59pm Pacific Time, and the advisor certification deadline is Thursday, March 4, 2027.",
+  "deadline_type": "cycle",
+  "deadline_date": "2027-02-25",
+  "deadline_dates": [
+   "2027-02-25",
+   "2027-03-04"
+  ],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Gilman awards are for U.S. citizens or U.S. nationals who are undergraduates at a U.S. institution and who are receiving a Federal Pell Grant at application or during the study-abroad or internship term. Permanent residents are not eligible. Programs must be credit-bearing study or internships abroad; there is no minimum program length on the FAQ. The FAQ says only undergraduates may apply, not high school, graduate, or post-graduate students. Four short essays are required. Award amounts vary by selection group, financial need, and program length. Optional supplements, which are limited and not automatic, are a Critical Need Language Award of up to $3,000 and a STEM Supplemental Award of up to $1,000.",
+  "eligibility_requirements": [
+   "Gilman awards are for U.S.",
+   "citizens or U.S.",
+   "nationals who are undergraduates at a U.S.",
+   "institution and who are receiving a Federal Pell Grant at application or during the study-abroad or internship term.",
+   "Permanent residents are not eligible.",
+   "Programs must be credit-bearing study or internships abroad; there is no minimum program length on the FAQ.",
+   "The FAQ says only undergraduates may apply, not high school, graduate, or post-graduate students.",
+   "Four short essays are required."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "study-abroad"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Deadline quote is from https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/, which was opened. That page also lists a closed Fall 2026 student deadline of October 1, 2026, 11:59 p.m. PT, and a separate Gilman-McCain Winter deadline of January 5, 2027. Gilman-McCain is a different scholarship for military-family dependents and is not listed as its own award. amount_max is the base Gilman maximum, not the sum of supplements. The FAQ says \"There are four short essays required.\" exchanges.state.gov returned Access Denied to a direct download; the program site the user allowed was used. The FAQ says the program is funded by a congressional appropriation and administered with IIE. No application fee is stated.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [
+   "2027-03-04"
+  ],
+  "status": "active",
+  "next_deadline": "2027-02-25",
+  "days_left": 87,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "dod-smart-scholarship",
+  "name": "DoD SMART Scholarship",
+  "provider": "U.S. Department of War, SMART Scholarship-for-Service Program",
+  "official_url": "https://www.smartscholarship.org/smart",
+  "source_name": "Official SMART Scholarship brochure on smartscholarship.org",
+  "source_url": "https://www.smartscholarship.org/sys_attachment.do?sys_id=8179e64b1bdc871060e7a798624bcbc2",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Full tuition and a $30,000–$46,000 annual stipend",
+  "amount_min": 30000,
+  "amount_max": 46000,
+  "amount_quote": "Recipients receive full-tuition coverage for their education in exchange for a commitment to work as a Department of War civilian.",
+  "deadline_display": "Applications open annually beginning August 1. The brochure does not state a closing date.",
+  "deadline_quote": "How Do I Apply? Applications are open annually beginning August 1.",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "SMART is a merit-based scholarship for U.S. citizens pursuing a STEM bachelor’s, master’s, or doctoral degree, including incoming college freshmen, at a U.S. accredited college. The brochure requires age 18 or older by January 1 following the award start date, a minimum 3.0 GPA, ability to obtain and maintain a security clearance, 1 to 5 years of degree funding, summer internships for multi-year scholars, and acceptance of Department of War civilian employment after graduation. The service commitment is one year of civilian employment for every year of SMART-funded study. The stipend line on the brochure is \"$30,000 - $46,000 Annual Stipend,\" in addition to full tuition.",
+  "eligibility_requirements": [
+   "SMART is a merit-based scholarship for U.S.",
+   "citizens pursuing a STEM bachelor’s, master’s, or doctoral degree, including incoming college freshmen, at a U.S.",
+   "accredited college.",
+   "The brochure requires age 18 or older by January 1 following the award start date, a minimum 3.0 GPA, ability to obtain and maintain a security clearance, 1 to 5 years of degree funding, summer internships for multi-year scholars, and acceptance of Department of War civilian employment after graduation.",
+   "The service commitment is one year of civilian employment for every year of SMART-funded study.",
+   "The stipend line on the brochure is \"$30,000 - $46,000 Annual Stipend,\" in addition to full tuition."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The public portal at https://www.smartscholarship.org/smart loaded only a shell and did not show award text. Facts are from the official brochure attachment on that same host. amount_min and amount_max are the published annual stipend range, not the full cost of tuition. The brochure does not state a tuition dollar cap, a closing date, or whether an essay is required. The brochure uses \"Department of War (DoW)\" rather than Department of Defense. A book and health allowance is named but not given a dollar amount.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "noaa-ernest-f-hollings-undergraduate-scholarship",
+  "name": "NOAA Ernest F. Hollings Undergraduate Scholarship",
+  "provider": "National Oceanic and Atmospheric Administration",
+  "official_url": "https://www.noaa.gov/office-education/hollings-scholarship",
+  "source_name": "NOAA Office of Education, Hollings scholarship and prospective-scholars pages",
+  "source_url": "https://www.noaa.gov/office-education/hollings-scholarship/prospective",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Up to $9,500 per year for two years, plus a 10-week paid internship at $700 per week",
+  "amount_min": null,
+  "amount_max": 9500,
+  "amount_quote": "The Hollings Scholarship Program provides successful undergraduate applicants with awards that include academic assistance (up to $9,500 per year) for two years of full-time study and a 10-week, full-time paid ($700/week) internship at a NOAA facility during the summer.",
+  "deadline_display": "Open through January 31, 2027, 11:59 p.m. Eastern Time. The prospective page says applicants apply annually from September through January.",
+  "deadline_quote": "The Hollings undergraduate scholarship application is open through January 31, 2027, 11:59 p.m. Eastern Time.",
+  "deadline_type": "recurring",
+  "deadline_date": "2027-01-31",
+  "deadline_dates": [],
+  "recurring_month_day": "01-31",
+  "recurring_rule": null,
+  "eligibility_summary": "At the time of application, applicants must be U.S. citizens and enrolled or accepted full time as a second-year student in a four-year program, a third-year student in a five-year program, or a community-college or transfer student applying to a four-year institution. They must have and maintain at least a 3.0 GPA on a 4.0 scale and a declared major in a NOAA mission field, including oceanic, environmental, biological, and atmospheric sciences, mathematics, engineering, remote sensing, computer and information science, physical and social sciences, or teacher education that supports NOAA. The prospective page says the academic award is up to a maximum of $9,500 per year for junior and senior year. The pages that were opened do not say whether an essay is required.",
+  "eligibility_requirements": [
+   "At the time of application, applicants must be U.S.",
+   "citizens and enrolled or accepted full time as a second-year student in a four-year program, a third-year student in a five-year program, or a community-college or transfer student applying to a four-year institution.",
+   "They must have and maintain at least a 3.0 GPA on a 4.0 scale and a declared major in a NOAA mission field, including oceanic, environmental, biological, and atmospheric sciences, mathematics, engineering, remote sensing, computer and information science, physical and social sciences, or teacher education that supports NOAA.",
+   "The prospective page says the academic award is up to a maximum of $9,500 per year for junior and senior year.",
+   "The pages that were opened do not say whether an essay is required."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "Both noaa.gov pages were opened and both show the January 31, 2027, 11:59 p.m. Eastern Time deadline. The prospective page also says the package is \"up to $40,000,\" including the academic award, the $700-per-week internship, and a $400-per-week housing allowance if the scholar does not live at home during the internship. amount_max is the academic-year maximum, not that $40,000 package total. The page says \"End of January Scholarship applications due\" and that application is \"annually September through January,\" so the deadline is marked recurring as well as dated for 2027. No application fee is stated.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-31",
+  "days_left": 62,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "usda-1890-national-scholars-program",
+  "name": "USDA 1890 National Scholars Program",
+  "provider": "U.S. Department of Agriculture",
+  "official_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-partnerships-and-public-engagement/minority-serving-higher-education-institutions/1890-program/usda-1890-national-scholars-program",
+  "source_name": "USDA 1890 National Scholars Program page",
+  "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-partnerships-and-public-engagement/minority-serving-higher-education-institutions/1890-program/usda-1890-national-scholars-program",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Full tuition, fees, books, and room and board",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "The USDA 1890 National Scholars Program pays full tuition, fees, books, and room and board for students earning a bachelor's degree in agriculture, food, natural resource sciences, or a related field at one of the 19 1890 land-grant universities.",
+  "deadline_display": "The 2027 application window opens January 8, 2027, and closes March 8, 2027.",
+  "deadline_quote": "The 2027 application window will open on January 8, 2027 and close on March 8, 2027.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-03-08",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Applicants must be U.S. citizens who are high school seniors entering their first year of college or college students entering sophomore or junior year. They need a cumulative GPA of 3.0 or higher on a 4.0 scale, a minimum ACT of 21 or SAT of 1080, acceptance or attendance at one of the 19 1890 land-grant universities, and a major in agriculture, food, natural resource sciences, or a related field, plus leadership and community service. Two essays of 250 to 500 words are required. The scholarship can be renewed for up to four years. Scholars do paid summer work at USDA and agree to one year of USDA service for each year of support.",
+  "eligibility_requirements": [
+   "Applicants must be U.S.",
+   "citizens who are high school seniors entering their first year of college or college students entering sophomore or junior year.",
+   "They need a cumulative GPA of 3.0 or higher on a 4.0 scale, a minimum ACT of 21 or SAT of 1080, acceptance or attendance at one of the 19 1890 land-grant universities, and a major in agriculture, food, natural resource sciences, or a related field, plus leadership and community service.",
+   "Two essays of 250 to 500 words are required.",
+   "The scholarship can be renewed for up to four years.",
+   "Scholars do paid summer work at USDA and agree to one year of USDA service for each year of support."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "agriculture",
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "No dollar cap is published, so amount_min and amount_max are null. The page does not limit eligibility by race; attendance is limited to the 19 1890 universities, which the page identifies as historically Black land-grant universities. Home-state residence is not limited, so states is ALL. The page says the application portal will not be active until January 8, 2027. No application fee is stated. The page was opened through the fetch tool after a direct download was denied.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-03-08",
+  "days_left": 98,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "nih-undergraduate-scholarship-program",
+  "name": "NIH Undergraduate Scholarship Program",
+  "provider": "National Institutes of Health",
+  "official_url": "https://www.training.nih.gov/research-training/pb/ugsp/",
+  "source_name": "NIH Office of Intramural Training and Education, Undergraduate Scholarship Program",
+  "source_url": "https://www.training.nih.gov/research-training/pb/ugsp/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "Up to $20,000 per academic year",
+  "amount_min": null,
+  "amount_max": 20000,
+  "amount_quote": "The program provides scholarship recipients up to $20,000 per academic year for tuition, educational, and reasonable living expenses.",
+  "deadline_display": "The application opens January 5, 2027, at 9 a.m. ET and closes March 31, 2027, at 12 noon ET.",
+  "deadline_quote": "The UGSP application closes on Wednesday, March 31, 2027 at 12 noon ET",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-03-31",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "The program is active. Applicants must be U.S. citizens or permanent residents, enrolled or accepted full time at an accredited four-year U.S. college or university, with a GPA of 3.3 or higher on a 4.0 scale or class rank in the top 5 percent, and exceptional financial need certified by the school’s financial aid office. Eligible students are community-college students transferring to a four-year U.S. institution or full-time juniors or seniors. High school seniors and students who already have an undergraduate degree are not eligible. Awards are for one year and can be renewed for up to two additional years. For each year of support, the scholar owes a 10-week summer internship and one year of full-time work in the NIH Intramural Research Program after graduation, deferrable for an advanced degree. The maximum service obligation is three years. A personal statement is required.",
+  "eligibility_requirements": [
+   "The program is active.",
+   "Applicants must be U.S.",
+   "citizens or permanent residents, enrolled or accepted full time at an accredited four-year U.S.",
+   "college or university, with a GPA of 3.3 or higher on a 4.0 scale or class rank in the top 5 percent, and exceptional financial need certified by the school’s financial aid office.",
+   "Eligible students are community-college students transferring to a four-year U.S.",
+   "institution or full-time juniors or seniors.",
+   "High school seniors and students who already have an undergraduate degree are not eligible.",
+   "Awards are for one year and can be renewed for up to two additional years."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "health",
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.3,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page also says \"UGSP Scholars may receive up to $20,000 of scholarship support each academic year.\" Reference letters are due April 7, 2027, at 12 noon ET, and exceptional-financial-need forms are due May 13, 2027, at 12 noon ET. The academic year for admission listed on the page is 2027–2028. essay_required is true because the application materials include a personal statement. No application fee is stated. The program is still active: the page publishes 2027 opening and closing dates.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-03-31",
+  "days_left": 121,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "boren-scholarship",
+  "name": "Boren Scholarship",
+  "provider": "National Security Education Program, Defense Language and National Security Education Office",
+  "official_url": "https://www.borenawards.org/",
+  "source_name": "Boren Awards official homepage",
+  "source_url": "https://www.borenawards.org/",
+  "source_kind": "federal",
+  "state": null,
+  "amount_display": "$8,000 for 8–11 weeks (STEM majors only), $12,500 for 12–24 weeks, or $25,000 for 25–52 weeks",
+  "amount_min": 8000,
+  "amount_max": 25000,
+  "amount_quote": "Maximum awards are determined by duration abroad: $25,000 for 25-52 weeks (preferred) $12,500 for 12-24 weeks $8,000 for 8-11 weeks (STEM majors only)",
+  "deadline_display": "National deadline for the 2027 Boren Scholarships is January 27, 2027. A campus representative may set an earlier campus deadline.",
+  "deadline_quote": "Boren Scholarships: January 27, 2027",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-01-27",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Boren Scholarships fund immersive language study by U.S. undergraduate students in world regions critical to U.S. interests. The eligible-programs page says applicants must be U.S. citizens at the national deadline, high school graduates or GED holders, at least 18 when the application is submitted, and matriculated in a U.S. associate or bachelor’s program for the whole scholarship. Most programs must be at least 12 weeks; STEM majors may propose 8 to 11 weeks. Preference is for longer study and for preferred languages and regions. Western Europe, Canada, Australia, and New Zealand are ineligible. The homepage tells applicants to draft essays and says recipients commit to federal service. Boren Fellowships are a separate graduate award and are not included in the amounts above except where the homepage lists both deadlines.",
+  "eligibility_requirements": [
+   "Boren Scholarships fund immersive language study by U.S.",
+   "undergraduate students in world regions critical to U.S.",
+   "interests.",
+   "The eligible-programs page says applicants must be U.S.",
+   "citizens at the national deadline, high school graduates or GED holders, at least 18 when the application is submitted, and matriculated in a U.S.",
+   "associate or bachelor’s program for the whole scholarship.",
+   "Most programs must be at least 12 weeks; STEM majors may propose 8 to 11 weeks.",
+   "Preference is for longer study and for preferred languages and regions."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "foreign-language"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The homepage says \"Boren Awards are an initiative of the Defense Language and National Security Education Office (DLNSEO)\" and \"The National Security Education Program (NSEP) awards Boren Scholarships and Fellowships to U.S. undergraduate and graduate students.\" Award-duration detail matching the homepage was also on https://www.borenawards.org/eligible-programs, which was opened. That page says 2027-cycle funding may apply to programs starting as early as June 2027 or as late as March 1, 2028. The homepage says \"Draft your essays as early as you can,\" so essay_required is true. It does not state a time of day; a search snippet for the Apply Now page said 5 p.m. Eastern, but that time was not on the homepage that was opened, so it is not included. The homepage says the campus representative may set an earlier deadline. No application fee is stated. amount_min is the smallest published maximum (the STEM summer award), not a floor paid to every scholar.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-27",
+  "days_left": 58,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "tuition-assistance-program-tap",
+  "name": "Tuition Assistance Program (TAP)",
+  "provider": "New York State Higher Education Services Corporation (HESC)",
+  "official_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+  "source_name": "New York State Higher Education Services Corporation",
+  "source_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+  "source_kind": "state-agency",
+  "state": "NY",
+  "amount_display": "$1,000 to $5,665 a year toward tuition. The award cannot exceed tuition and depends on income, family members in college, dependency status, and when the student started receiving TAP.",
+  "amount_min": 1000,
+  "amount_max": 5665,
+  "amount_quote": "AMOUNT: $1,000 to $5,665",
+  "deadline_display": "June 30, 2027 for the 2026-27 academic year and June 30, 2028 for 2027-28. Students must file the FAFSA and TAP application, or the NYS DREAM Act application, each year.",
+  "deadline_quote": "06/30/2027 For Academic Year 2026-27. 06/30/2028 For Academic Year 2027-28",
+  "deadline_type": "recurring",
+  "deadline_date": "2027-06-30",
+  "deadline_dates": [],
+  "recurring_month_day": "06-30",
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based tuition grant for students at an approved New York college. Legal New York residence for 12 continuous months, or eligibility under the NYS DREAM Act. Net taxable income limits are $125,000 for dependent undergraduates, $60,000 for married independents without tax dependents, and $30,000 for single independents without tax dependents. Full-time students must take 12 or more credits; part-time TAP is also available. Must be charged at least $200 tuition per year and be in good standing on state or federal education loans.",
+  "eligibility_requirements": [
+   "Need-based tuition grant for students at an approved New York college.",
+   "Legal New York residence for 12 continuous months, or eligibility under the NYS DREAM Act.",
+   "Net taxable income limits are $125,000 for dependent undergraduates, $60,000 for married independents without tax dependents, and $30,000 for single independents without tax dependents.",
+   "Full-time students must take 12 or more credits; part-time TAP is also available.",
+   "Must be charged at least $200 tuition per year and be in good standing on state or federal education loans."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "NY"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Official page also states a minimum award of $1,000 and a maximum of $5,665. Duration is up to 3 years for a full-time associate degree and 4 years for a full-time bachelor's degree.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-06-30",
+  "days_left": 212,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "toward-excellence-access-and-success-texas-grant",
+  "name": "Toward EXcellence, Access, and Success (TEXAS) Grant",
+  "provider": "Texas Higher Education Coordinating Board",
+  "official_url": "https://reportcenter.highered.texas.gov/agency-publication/guidelines-manuals/fiscal-year-2027-state-financial-aid-guidelines/",
+  "source_name": "Texas Higher Education Coordinating Board, Fiscal Year 2027 State Financial Aid Guidelines",
+  "source_url": "https://reportcenter.highered.texas.gov/agency-publication/guidelines-manuals/fiscal-year-2027-state-financial-aid-guidelines/",
+  "source_kind": "state-agency",
+  "state": "TX",
+  "amount_display": "For 2026-27 at public universities and health-related institutions, the semester maximum is $5,399 and the year maximum across fall, spring, and summer is $16,197. A target of $2,500 per semester ($7,500 for the year) is encouraged. Institutions set the actual grant up to the semester maximum.",
+  "amount_min": null,
+  "amount_max": 16197,
+  "amount_quote": "Public Universities, HRIs Semester Max $5,399 Year Max (fall, spring, and summer) $16,197 Target Semester Max $2,500 Target Year Max (fall, spring, and summer) $7,500",
+  "deadline_display": "General academic teaching institutions must use January 15 as the state priority deadline for FAFSA and TASFA. Meeting it does not guarantee funding, and students may still apply after that date. A separate June 1 FAFSA or TASFA date applies to the top-25-percent initial-year priority.",
+  "deadline_quote": "General Academic Teaching Institutions (GATIs) in Texas (including Lamar State College Orange and Lamar State College Port Arthur), as defined in TEC Section 61.003(3), must publicize and use January 15 as the state priority application deadline for identifying eligible students to receive priority consideration for state financial aid programs.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [
+   "2027-01-15",
+   "2027-06-01"
+  ],
+  "recurring_month_day": "01-15",
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for Texas residents enrolled at least three-quarter time in a baccalaureate program at an eligible public university or health-related institution who have not earned a bachelor's degree. Students apply with the FAFSA or, if ineligible for the FAFSA, the Texas Application for State Financial Aid. Initial awards use high-school, transfer, associate-degree, or military-discharge pathways. Renewal requires satisfactory academic progress.",
+  "eligibility_requirements": [
+   "Need-based grant for Texas residents enrolled at least three-quarter time in a baccalaureate program at an eligible public university or health-related institution who have not earned a bachelor's degree.",
+   "Students apply with the FAFSA or, if ineligible for the FAFSA, the Texas Application for State Financial Aid.",
+   "Initial awards use high-school, transfer, associate-degree, or military-discharge pathways.",
+   "Renewal requires satisfactory academic progress."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "TX"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The same guidelines state that beginning in FY 2027 an eligible initial-year student in the top 25 percent of the high school class, with SAI at or below the priority SAI, who submitted a FAFSA or TASFA by June 1 must be offered a grant. Priority SAI for 2026-27 is $6,478. The January 15 priority date is published without a year.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "priority",
+  "also_dates": [
+   "2027-06-01"
+  ],
+  "status": "active",
+  "next_deadline": "2027-01-15",
+  "days_left": 46,
+  "deadline_label": "Recurring priority date"
+ },
+ {
+  "id": "florida-student-assistance-grant-fsag",
+  "name": "Florida Student Assistance Grant (FSAG)",
+  "provider": "Florida Department of Education, Office of Student Financial Assistance",
+  "official_url": "https://www.floridastudentfinancialaidsg.org/PDF/factsheets/FSAG.pdf",
+  "source_name": "Florida Department of Education, 2026-27 FSAG Fact Sheet",
+  "source_url": "https://www.floridastudentfinancialaidsg.org/PDF/factsheets/FSAG.pdf",
+  "source_kind": "state-agency",
+  "state": "FL",
+  "amount_display": "The 2026-27 fact sheet sets a minimum annual award of $200. The maximum is set each year by the Legislature in the General Appropriations Act and is not printed as a dollar figure on this fact sheet. Each institution determines the award amount.",
+  "amount_min": 200,
+  "amount_max": null,
+  "amount_quote": "The annual award amount may vary each academic year. The minimum annual award amount is $200. The maximum award amount is set by the Legislature in the General Appropriations Act each year.",
+  "deadline_display": "No single statewide date. The FAFSA must be processed error-free by the deadline set by the student's institution.",
+  "deadline_quote": "Each participating institution determines application procedures, deadlines, student eligibility, and award amount.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for degree-seeking Florida resident undergraduates with substantial financial need at participating public or eligible private institutions. Public-sector students must enroll at least 6 credit hours per term. Private and postsecondary FSAG requires 12 credit hours per term, or 360 clock hours in an eligible aviation program. Renewal requires a 2.0 institutional GPA and the credit hours specified for the sector.",
+  "eligibility_requirements": [
+   "Need-based grant for degree-seeking Florida resident undergraduates with substantial financial need at participating public or eligible private institutions.",
+   "Public-sector students must enroll at least 6 credit hours per term.",
+   "Private and postsecondary FSAG requires 12 credit hours per term, or 360 clock hours in an eligible aviation program.",
+   "Renewal requires a 2.0 institutional GPA and the credit hours specified for the sector."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "FL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.0,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The fact sheet does not print the 2026-27 statutory maximum. A separate FSAG-CE fact sheet covers career education. Talented Twenty students receive priority funding.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "hope-scholarship",
+  "name": "HOPE Scholarship",
+  "provider": "Georgia Student Finance Commission",
+  "official_url": "https://www.gafutures.org/hope-state-aid-programs/hope-zell-miller-scholarships/hope-scholarship/application-and-deadline",
+  "source_name": "Georgia Student Finance Commission, HOPE Scholarship and HOPE Grant Standard Undergraduate Award Amounts for Fiscal Year 2027",
+  "source_url": "https://gsfc.georgia.gov/document/document/award-amounts-2026-2027/download",
+  "source_kind": "state-agency",
+  "state": "GA",
+  "amount_display": "FY 2027 public awards are an hourly rate, paid for up to 15 credit hours per term, and the rate differs by institution. Examples on the chart: Georgia Highlands College $105.00 per hour; Georgia Institute of Technology $350.40 per hour ($5,256.00 for 15 hours). Eligible private institutions are listed at $2,985.00 per semester or $2,034.00 per quarter at the full-time columns. The college determines the final amount.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Georgia Law requires that HOPE Scholarship at TCSG and USG institutions pay at an hourly rate up to 15 credit hours per term.",
+  "deadline_display": "The application deadline is the last day of the school term or the student's withdrawal date, whichever comes first. Students file the FAFSA or the Georgia Student Finance Application.",
+  "deadline_quote": "The application deadline is the last day of the school term or a student's withdrawal date, whichever occurs first.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "State scholarship administered by the Georgia Student Finance Commission. Students apply with the FAFSA or the Georgia Student Finance Application. The FY 2027 award chart says final eligibility and the award amount are determined by the college or university. The application page does not print a GPA cutoff.",
+  "eligibility_requirements": [
+   "State scholarship administered by the Georgia Student Finance Commission.",
+   "Students apply with the FAFSA or the Georgia Student Finance Application.",
+   "The FY 2027 award chart says final eligibility and the award amount are determined by the college or university.",
+   "The application page does not print a GPA cutoff."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "GA"
+  ],
+  "eligibility_tags": [
+   "merit",
+   "no-essay"
+  ],
+  "gpa_policy": "mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Award chart is labeled Fall 2026 through Summer 2027 and dated as of September 2026. Because rates differ by institution and are per term, no single statewide annual minimum or maximum is recorded. Zell Miller rates are on the same chart and are a separate program.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "monetary-award-program-map",
+  "name": "Monetary Award Program (MAP)",
+  "provider": "Illinois Student Assistance Commission (ISAC)",
+  "official_url": "https://www.isac.org/students/during-college/types-of-financial-aid/grants/monetary-award-program/",
+  "source_name": "Illinois Student Assistance Commission",
+  "source_url": "https://www.isac.org/students/during-college/types-of-financial-aid/grants/monetary-award-program/",
+  "source_kind": "state-agency",
+  "state": "IL",
+  "amount_display": "Up to $8,064 for the 2026-27 school year and up to $8,064 for 2027-28, applied only to tuition and mandatory fees. The student's amount depends on financial need and the college's tuition and fees.",
+  "amount_min": null,
+  "amount_max": 8064,
+  "amount_quote": "The maximum MAP award amount that a student can receive for the 2026-27 school year is $8,064 and the maximum MAP award amount that a student can receive for the 2027-28 school years is $8,064.",
+  "deadline_display": "No application deadline, but awards are first-come and ISAC suspends announcements when funds are projected to run out. The 2026-27 suspense date was April 23, 2026. Priority access for returning recipients is March 1, 2026 for 2026-27 and February 1, 2027 for 2027-28.",
+  "deadline_quote": "There is no application deadline for the MAP grant. However, funding often runs out before all eligible students can be awarded. ... The 2027-28 priority access date for returning MAP recipients is February 1, 2027.",
+  "deadline_type": "cycle",
+  "deadline_date": "2027-02-01",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for Illinois residents enrolled at least 3 semester-equivalent hours in an undergraduate degree or certificate program at an approved Illinois college. No specific major. Students must not already have a bachelor's degree and must not have used 135 or more MAP paid credit hours. Application is the FAFSA; ISAC does not require a separate MAP application.",
+  "eligibility_requirements": [
+   "Need-based grant for Illinois residents enrolled at least 3 semester-equivalent hours in an undergraduate degree or certificate program at an approved Illinois college.",
+   "No specific major.",
+   "Students must not already have a bachelor's degree and must not have used 135 or more MAP paid credit hours.",
+   "Application is the FAFSA; ISAC does not require a separate MAP application."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "IL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "The page states ISAC suspended 2026-27 award announcements for initial FAFSAs received after April 23, 2026. The February 1, 2027 date is priority access for returning recipients, not a hard close for all applicants. A July 24, 2026 court ruling described on the page ended 2026-27 Alternative Application eligibility.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "none",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "No single countdown date"
+ },
+ {
+  "id": "pa-state-grant",
+  "name": "PA State Grant",
+  "provider": "Pennsylvania Higher Education Assistance Agency (PHEAA)",
+  "official_url": "https://www.pheaa.org/grants/state-grant-program",
+  "source_name": "Pennsylvania Higher Education Assistance Agency",
+  "source_url": "https://www.pheaa.org/grants/state-grant-program/apply-renew",
+  "source_kind": "state-agency",
+  "state": "PA",
+  "amount_display": "Maximum 2026-27 award is $6,000 for qualifying students. The amount depends on financial circumstances and the type of Pennsylvania school. The program page says awards range from a minimum to a maximum and can change annually; it does not print a dollar minimum.",
+  "amount_min": null,
+  "amount_max": 6000,
+  "amount_quote": "For qualifying students, the maximum 2026-27 PA State Grant award is $6,000.",
+  "deadline_display": "May 1 before the academic year for most first-time degree or transferable programs and for all renewal applicants. August 1 before the academic year for community colleges, designated open-admission institutions, business, trade, or technical schools, hospital nursing schools, and nontransferable two-year programs. September 1 for the summer term.",
+  "deadline_quote": "May 1, prior to the academic year—If you plan to enroll in a degree program or a college transferable program at a 2-year private college or other college or university (excludes community colleges and designated Pennsylvania Open-Admission institutions), you must submit the FAFSA by May 1.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "05-01",
+  "recurring_rule": null,
+  "eligibility_summary": "Undergraduate need-based grant for Pennsylvania students. First-time applicants complete the FAFSA and the PA State Grant Form. Most renewal students file a renewal FAFSA. PHEAA calculates eligibility from the federal need analysis and its board-approved formula. Late applications other than summer may still be considered if funding permits.",
+  "eligibility_requirements": [
+   "Undergraduate need-based grant for Pennsylvania students.",
+   "First-time applicants complete the FAFSA and the PA State Grant Form.",
+   "Most renewal students file a renewal FAFSA.",
+   "PHEAA calculates eligibility from the federal need analysis and its board-approved formula.",
+   "Late applications other than summer may still be considered if funding permits."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "PA"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Dates are published as month and day 'prior to the academic year' without a calendar year, so deadline_date is null. Out-of-state portable and veteran maximums are described on the prepare page and are lower than the in-state maximum.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-05-01",
+  "days_left": 152,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "ohio-college-opportunity-grant-ocog",
+  "name": "Ohio College Opportunity Grant (OCOG)",
+  "provider": "Ohio Department of Higher Education",
+  "official_url": "https://highered.ohio.gov/educators/financial-aid/sgs/ocog/ocog",
+  "source_name": "Ohio Department of Higher Education, OCOG 2026-2027 award chart",
+  "source_url": "https://highered.ohio.gov/educators/financial-aid/sgs/ocog/ocog",
+  "source_kind": "state-agency",
+  "state": "OH",
+  "amount_display": "2026-27 full-time sector maximums include $4,000.00 at all other public main campuses, $1,250.00 at all other private nonprofit colleges, and $2,000.00 at private for-profit colleges. Some campuses have adjusted amounts; the highest full-time figure on the chart is $4,010.00 at Valor Christian College. Community colleges are $0.00 except for specified foster-youth, veteran, and third-term exceptions. Awards are annual and are divided by two for semesters or three for quarters.",
+  "amount_min": null,
+  "amount_max": 4010,
+  "amount_quote": "All Other Public Main Campuses $4,000.00 ... All other Private, Non-Profit $1,250.00 ... Private, For-Profit $2,000.00 ... Valor Christian College** $4,010.00",
+  "deadline_display": "October 1 of each year. The page's example for 2026-27 is October 1, 2026. Students apply only by filing the FAFSA.",
+  "deadline_quote": "To be considered for OCOG, the application deadline is October 1 of each year. For example, the deadline to complete the 2026-2027 FAFSA and be considered for OCOG is October 1, 2026.",
+  "deadline_type": "recurring",
+  "deadline_date": "2026-10-01",
+  "deadline_dates": [],
+  "recurring_month_day": "10-01",
+  "recurring_rule": null,
+  "eligibility_summary": "Ohio residents in an associate degree, first bachelor's degree, or nurse diploma program at an eligible Ohio or Pennsylvania institution, with an SAI of $3,750 or less and household income of $96,000 or less.",
+  "eligibility_requirements": [
+   "Ohio residents in an associate degree, first bachelor's degree, or nurse diploma program at an eligible Ohio or Pennsylvania institution, with an SAI of $3,750 or less and household income of $96,000 or less."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "OH"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "dead",
+  "link_checked": "2026-12-08",
+  "notes": "The student-facing OCOG page still displays 2023-24 maximums. Amounts here are taken from the Department's 2026-2027 chart, which the same agency published. The chart's $0 community-college cells are not recorded as amount_min.",
+  "us_only": true,
+  "link_code": 404,
+  "link_error": "HTTP Error 404: Not Found",
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-10-01",
+  "days_left": 305,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "michigan-achievement-scholarship",
+  "name": "Michigan Achievement Scholarship",
+  "provider": "Michigan Student Aid",
+  "official_url": "https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/college-and-university",
+  "source_name": "Michigan Student Aid",
+  "source_url": "https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/college-and-university",
+  "source_kind": "state-agency",
+  "state": "MI",
+  "amount_display": "Up to $5,500 per year for up to five years ($27,500) at a Michigan public university, private college or university, or in a bachelor's program at a Michigan community college.",
+  "amount_min": null,
+  "amount_max": 5500,
+  "amount_quote": "Up to $5,500 if they attend a Michigan public university, private college or university or are enrolled in a baccalaureate degree program at a Michigan community college, per year, up to five years",
+  "deadline_display": "The college and university page does not state a FAFSA calendar deadline. Students must complete the FAFSA and enroll at an eligible institution within 15 months of high school graduation or a high school equivalency certificate. Class of 2026 spring graduates must enroll by fall semester 2027.",
+  "deadline_quote": "Enroll at an eligible institution within 15 months of high school graduation or earning a high school equivalency certificate. ... Class of 2026 spring graduates: Must enroll by Fall semester 2027.",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Michigan residents since July 1 of the previous calendar year (dependent students' parents must also meet that residency). U.S. citizen, permanent resident, or approved refugee. High school diploma, certificate of completion, or equivalency in 2023 or later. SAI of 30,000 or less, with a stated exception for some 2023-24 recipients. Full-time undergraduate enrollment. Not in default on a federal student loan.",
+  "eligibility_requirements": [
+   "Michigan residents since July 1 of the previous calendar year (dependent students' parents must also meet that residency).",
+   "U.S.",
+   "citizen, permanent resident, or approved refugee.",
+   "High school diploma, certificate of completion, or equivalency in 2023 or later.",
+   "SAI of 30,000 or less, with a stated exception for some 2023-24 recipients.",
+   "Full-time undergraduate enrollment.",
+   "Not in default on a federal student loan."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "MI"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "A separate Community College Guarantee pathway is described on the same site and is not the award recorded here. The page says 'up to up to $27,500 over five years.'",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "See the provider page"
+ },
+ {
+  "id": "next-nc-scholarship",
+  "name": "Next NC Scholarship",
+  "provider": "College Foundation of North Carolina (state portal; state grant funds administered with the North Carolina State Education Assistance Authority)",
+  "official_url": "https://www.cfnc.org/pay-for-college/apply-for-financial-aid/next-nc-scholarship/",
+  "source_name": "College Foundation of North Carolina",
+  "source_url": "https://www.cfnc.org/pay-for-college/apply-for-financial-aid/next-nc-scholarship/",
+  "source_kind": "state-agency",
+  "state": "NC",
+  "amount_display": "At least $3,000 per year at a North Carolina community college and a minimum of $5,000 per year at a UNC System university, from combined federal Pell and state aid. The page says students with the greatest need could qualify for more. No maximum dollar amount is stated.",
+  "amount_min": 3000,
+  "amount_max": null,
+  "amount_quote": "Students attending a community college will receive at least $3,000 per year. Those attending a public university in North Carolina will get a minimum of $5,000 per year.",
+  "deadline_display": "Priority FAFSA date is June 1 for UNC System universities and for North Carolina community colleges. After June 1, applications are reviewed in the order received and funding is awarded as available. No year is printed on the student page.",
+  "deadline_quote": "Submit the FAFSA form by the priority dates to ensure you qualify for your maximum award — that’s June 1 for UNC System universities and for NC community colleges.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "06-01",
+  "recurring_rule": null,
+  "eligibility_summary": "North Carolina resident eligible for in-state tuition, high school graduate or equivalency completer, enrolled at least 6 credit hours in an eligible undergraduate program at a North Carolina community college or UNC System university. Household AGI of $80,000 or less and SAI at or below 7,500. Must meet Pell eligibility and institutional satisfactory academic progress. Part-time students receive a partial award.",
+  "eligibility_requirements": [
+   "North Carolina resident eligible for in-state tuition, high school graduate or equivalency completer, enrolled at least 6 credit hours in an eligible undergraduate program at a North Carolina community college or UNC System university.",
+   "Household AGI of $80,000 or less and SAI at or below 7,500.",
+   "Must meet Pell eligibility and institutional satisfactory academic progress.",
+   "Part-time students receive a partial award."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "NC"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page states the Next NC Scholarship combines the federal Pell Grant with state aid and that Pell is part of the total award, not a separate award. amount_min is the lower published guarantee, not a floor for every campus.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "priority",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-06-01",
+  "days_left": 183,
+  "deadline_label": "Recurring priority date"
+ },
+ {
+  "id": "washington-college-grant",
+  "name": "Washington College Grant",
+  "provider": "Washington Student Achievement Council (WSAC)",
+  "official_url": "https://wsac.wa.gov/media-2026-10-01-Financial-Aid-Applications-Now-Open",
+  "source_name": "Washington Student Achievement Council, 2026-27 Maximum WCG and CBS Award Amounts",
+  "source_url": "https://wsac.wa.gov/sites/default/files/2026-27_WCG-CBS_AwardChart.pdf",
+  "source_kind": "state-agency",
+  "state": "WA",
+  "amount_display": "2026–27 maximums are school-specific and income-specific on the Washington Student Achievement Council table. The excerpt reviewed on November 30, 2026 shows more than one figure for a single institution (the University of Washington row includes $13,703 and $13,203). Use the official table for the column that matches the student. Private for-profit colleges are listed at $0.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "University of Washington $13,703 $13,203 $500 ... Community & Technical Colleges $5,595 $5,095 $500 ... Private Four-year Non-Profit $13,452 $6,476",
+  "deadline_display": "No deadline and no separate application. Students who complete a FAFSA or WASFA are automatically considered. The grant is guaranteed to anyone who meets the requirements.",
+  "deadline_quote": "There’s no deadline or separate application—people who complete a FAFSA or WASFA are automatically considered for WA Grant.",
+  "deadline_type": "rolling",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for eligible Washington residents, including undocumented students who file the WASFA. Amounts depend on income, family size, and the school or program. The October 1, 2026 WSAC release says a family of four making up to $139,500 can qualify for 2026-27 state financial aid.",
+  "eligibility_requirements": [
+   "Need-based grant for eligible Washington residents, including undocumented students who file the WASFA.",
+   "Amounts depend on income, family size, and the school or program.",
+   "The October 1, 2026 WSAC release says a family of four making up to $139,500 can qualify for 2026-27 state financial aid."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "WA"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "amount_max is the highest full Washington College Grant figure on the 2026-27 chart for a 3-quarter or 2-semester year (University of Washington). The chart footnote says students enrolled for more than 3 quarters or 2 semesters may receive more. College Bound Scholarship columns are separate.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "rolling",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Rolling — no fixed deadline"
+ },
+ {
+  "id": "tuition-aid-grant-tag",
+  "name": "Tuition Aid Grant (TAG)",
+  "provider": "Higher Education Student Assistance Authority (HESAA)",
+  "official_url": "https://www.hesaa.org/Pages/Tag.aspx",
+  "source_name": "New Jersey Higher Education Student Assistance Authority, TAG program sheet",
+  "source_url": "https://www.hesaa.org/Documents/TAG_program.pdf",
+  "source_kind": "state-agency",
+  "state": "NJ",
+  "amount_display": "AY 2026-2027 maximum full-time awards listed by sector: county colleges $3,098; state colleges and universities $9,496; public research universities $10,964; independent colleges and universities $14,404. Part-time county-college semester maximums are $774 for 6-8 credits and $1,161 for 9-11 credits. Actual awards vary with need, tuition, and funding and are applied only to tuition.",
+  "amount_min": null,
+  "amount_max": 14404,
+  "amount_quote": "Maximum TAG awards for AY 2026-2027 ... County Colleges $3,098 -State Colleges & Universities $9,496 -Public Research Universities $10,964 -Independent College & Universities $14,404",
+  "deadline_display": "The program sheet says to file the FAFSA or the NJ Alternative Financial Aid Application before the applicable state deadline and to renew each year. The sheet does not print the calendar date. The HESAA deadlines page did not return readable dates when opened.",
+  "deadline_quote": "Make sure to complete and submit your application before the applicable State deadline.",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based tuition grant for New Jersey undergraduates at an approved New Jersey institution. Students need a high school diploma or equivalent, demonstrated need, New Jersey residence for at least 12 consecutive months immediately before enrollment, satisfactory academic progress, and enrollment in an approved program. Full-time for most sectors; part-time TAG is for 6-11 credits at a county college. Citizens, eligible non-citizens, and students eligible for the NJ Alternative Financial Aid Application may apply.",
+  "eligibility_requirements": [
+   "Need-based tuition grant for New Jersey undergraduates at an approved New Jersey institution.",
+   "Students need a high school diploma or equivalent, demonstrated need, New Jersey residence for at least 12 consecutive months immediately before enrollment, satisfactory academic progress, and enrollment in an approved program.",
+   "Full-time for most sectors; part-time TAG is for 6-11 credits at a county college.",
+   "Citizens, eligible non-citizens, and students eligible for the NJ Alternative Financial Aid Application may apply."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "NJ"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Sector figures are maximums, so amount_min is null. The TAG program page says the grant value may decrease based on appropriated funds, tuition, cost of attendance, and other resources.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "See the provider page"
+ },
+ {
+  "id": "massgrant-plus",
+  "name": "MASSGrant Plus",
+  "provider": "Massachusetts Department of Higher Education",
+  "official_url": "https://www.mass.gov/info-details/massgrant-plus",
+  "source_name": "Massachusetts Department of Higher Education",
+  "source_url": "https://www.mass.gov/info-details/massgrant-plus",
+  "source_kind": "state-agency",
+  "state": "MA",
+  "amount_display": "For a family of about $85,000 in adjusted gross income, the page says MASSGrant Plus covers the full cost of tuition and fees at a public four-year college, plus an annual allowance of up to $1,200 for books and supplies. Between about $85,000 and $100,000, full-time students may have tuition and fees reduced by up to half of out-of-pocket expenses. Room and board are not covered. No single tuition dollar cap is printed.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "If your family makes approximately $85,000 a year*: Whether you are a full- or part-time student enrolling in or attending a public four-year college or university, MASSGrant Plus covers the full cost of your tuition and fees. ... It provides an annual allowance of up to $1,200 for books and supplies.",
+  "deadline_display": "The MASSGrant Plus page does not print a filing date. Awards are made by the public college at enrollment. Students file the FAFSA, or the MASFA if they cannot file the FAFSA.",
+  "deadline_quote": "MASSGrant Plus awards will be made directly by the college or university at the point of enrollment throughout the academic year.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "No prior bachelor's degree. Massachusetts residence for at least one year before the first semester, or a high school completer. Satisfactory academic progress, not in default, and no refund owed. At least 6 credits at a community college or 12 credits at a four-year public institution. Income figures on the page are estimates for a family of four and exclude assets.",
+  "eligibility_requirements": [
+   "No prior bachelor's degree.",
+   "Massachusetts residence for at least one year before the first semester, or a high school completer.",
+   "Satisfactory academic progress, not in default, and no refund owed.",
+   "At least 6 credits at a community college or 12 credits at a four-year public institution.",
+   "Income figures on the page are estimates for a family of four and exclude assets."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "MA"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "The $1,200 figure is a books-and-supplies allowance, not a cap on the tuition grant, so amount_max is null. A separate Mass.gov planning page mentions a May 1 state-aid date; that date is not on the MASSGrant Plus page opened here.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "virginia-commonwealth-award",
+  "name": "Virginia Commonwealth Award",
+  "provider": "State Council of Higher Education for Virginia (SCHEV)",
+  "official_url": "https://www.schev.edu/financial-aid/financial-aid/federal-state-financial-aid/virginia-commonwealth-award",
+  "source_name": "State Council of Higher Education for Virginia",
+  "source_url": "https://www.schev.edu/financial-aid/financial-aid/federal-state-financial-aid/virginia-commonwealth-award",
+  "source_kind": "state-agency",
+  "state": "VA",
+  "amount_display": "Undergraduate awards vary by institution and available funding and may not exceed tuition and required fees. No dollar minimum or maximum is printed.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Undergraduate: The actual awards will vary by institution and are subject to available funding. The awards may not exceed tuition and required fees.",
+  "deadline_display": "No separate application and no statewide date. Students file the FAFSA or the Virginia Alternative State Aid (VASA) application by the college's published financial aid deadline.",
+  "deadline_quote": "Have applied for financial aid by completing the federal Free Application for Federal Student Aid (FAFSA) or the Virginia Alternative State Aid (VASA) application by the institution’s published financial aid application deadline.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based undergraduate grant at a Virginia public two-year or four-year college. Students must be admitted, enrolled at least half time in an approved program, be a Virginia student under the domicile, military-dependent, or tuition-equity rules cited on the page, and demonstrate financial need. Awards to undergraduates must be proportional to need.",
+  "eligibility_requirements": [
+   "Need-based undergraduate grant at a Virginia public two-year or four-year college.",
+   "Students must be admitted, enrolled at least half time in an approved program, be a Virginia student under the domicile, military-dependent, or tuition-equity rules cited on the page, and demonstrate financial need.",
+   "Awards to undergraduates must be proportional to need."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "VA"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "blocked",
+  "link_checked": "2026-12-08",
+  "notes": "The same page also describes graduate awards, which the institution sets. Renewal depends on satisfactory academic progress, continued eligibility, and available funds.",
+  "us_only": true,
+  "link_code": 403,
+  "link_error": "HTTP Error 403: Forbidden",
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "tennessee-student-assistance-award-tsaa",
+  "name": "Tennessee Student Assistance Award (TSAA)",
+  "provider": "Tennessee Student Assistance Corporation (College for TN)",
+  "official_url": "https://www.collegefortn.org/tennessee-financial-aid/tennessee-student-assistance-award/",
+  "source_name": "College for TN / Tennessee Student Assistance Corporation",
+  "source_url": "https://www.collegefortn.org/tennessee-financial-aid/tennessee-student-assistance-award/",
+  "source_kind": "state-agency",
+  "state": "TN",
+  "amount_display": "Maximum academic-year awards: $4,000 at four-year and two-year private institutions; $2,000 at four-year public institutions, two-year public institutions, private career schools, and the Tennessee College of Applied Technology.",
+  "amount_min": null,
+  "amount_max": 4000,
+  "amount_quote": "Maximum award amounts for an academic year are: Four-year/two-year private postsecondary institutions $4,000 ... Four-year public postsecondary institutions $2,000 ... Two-year public postsecondary institutions $2,000 ... Private career schools $2,000 ... TN College of Applied Technology $2,000",
+  "deadline_display": "File the FAFSA by April 1. Returning recipients who file on or before April 1 and remain eligible are awarded first; remaining funds go to the neediest new applicants who also filed by April 1. The page does not attach a year to April 1.",
+  "deadline_quote": "Apply by completing the Free Application for Federal Student Aid (FAFSA) by April 1.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "04-01",
+  "recurring_rule": null,
+  "eligibility_summary": "Tennessee resident undergraduates with a valid SAI of 5000 or less, enrolled at least half time at an eligible Tennessee institution, with that institution listed first on the FAFSA. Dependent students' parents must also be Tennessee residents. Must meet institutional satisfactory academic progress, not be in default or owe a grant refund, and not already hold a bachelor's degree. Awards depend on available funds.",
+  "eligibility_requirements": [
+   "Tennessee resident undergraduates with a valid SAI of 5000 or less, enrolled at least half time at an eligible Tennessee institution, with that institution listed first on the FAFSA.",
+   "Dependent students' parents must also be Tennessee residents.",
+   "Must meet institutional satisfactory academic progress, not be in default or owe a grant refund, and not already hold a bachelor's degree.",
+   "Awards depend on available funds."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "TN"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The $2,000 figures are sector maximums, not a guaranteed minimum, so amount_min is null. Term limits run from 8 semesters for a four-year program down to 1 semester for a six-month program.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-04-01",
+  "days_left": 122,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "oklahoma-tuition-aid-grant-otag",
+  "name": "Oklahoma Tuition Aid Grant (OTAG)",
+  "provider": "Oklahoma State Regents for Higher Education",
+  "official_url": "https://okhighered.org/wp-content/uploads/2026/07/otag-handbook.pdf",
+  "source_name": "Oklahoma State Regents for Higher Education, OTAG Handbook 2026-27",
+  "source_url": "https://okhighered.org/wp-content/uploads/2026/07/otag-handbook.pdf",
+  "source_kind": "state-agency",
+  "state": "OK",
+  "amount_display": "2026-27 maximum annual award is the lesser of 75 percent of enrollment costs or $1,500 at public community colleges, comparable private two-year colleges, and public technology centers; $2,000 at regional universities; or $3,000 at research universities. Minimum is $100 per payment period.",
+  "amount_min": 100,
+  "amount_max": 3000,
+  "amount_quote": "The maximum annual award is the lesser of 75 percent of enrollment costs or $1,500 at public community colleges, comparable private/independent two-year colleges and public technology centers; $2,000 at public and private/independent regional universities; $3,000 for students attending public and private/independent research universities. ... minimum award amount of $100 per payment period.",
+  "deadline_display": "No statewide calendar deadline. Students apply by filing the FAFSA as soon as it is available. Schools may use an initial eligibility date because funds are limited, and each school selects recipients.",
+  "deadline_quote": "It is recommended that the student file as soon as possible after the FAFSA becomes available. Since funds are limited, an initial eligibility date may be used by some schools as a part of their selection criteria.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for Oklahoma residents who are undergraduates in a degree or certificate program at an approved Oklahoma institution and who are receiving a Pell Grant for the payment period, with enough unmet need for at least the $100 minimum. Out-of-state students who only have a tuition waiver are not eligible. Handbook revised July 20, 2026.",
+  "eligibility_requirements": [
+   "Need-based grant for Oklahoma residents who are undergraduates in a degree or certificate program at an approved Oklahoma institution and who are receiving a Pell Grant for the payment period, with enough unmet need for at least the $100 minimum.",
+   "Out-of-state students who only have a tuition waiver are not eligible.",
+   "Handbook revised July 20, 2026."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "OK"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "amount_min is the per-payment-period minimum, not an annual minimum. The handbook is written for campus aid offices because OTAG is awarded by the institution.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "wisconsin-grant",
+  "name": "Wisconsin Grant",
+  "provider": "Wisconsin Higher Educational Aids Board (HEAB)",
+  "official_url": "https://heab.state.wi.us/programs.html",
+  "source_name": "Wisconsin Higher Educational Aids Board, 2026-27 Grant Formulas",
+  "source_url": "https://heab.state.wi.us/grantformulas.html",
+  "source_kind": "state-agency",
+  "state": "WI",
+  "amount_display": "2026-27 maximums: $3,700 for the UW formula, $1,752 for technical colleges, $2,450 for tribal colleges, and $4,850 for private nonprofit colleges. Awards are prorated by enrollment. The program page says minimum and maximum awards are set annually and does not print a single minimum for the Wisconsin Grant.",
+  "amount_min": null,
+  "amount_max": 4850,
+  "amount_quote": "Wisconsin Grant - UW ... Maximum Award: $3,700 ... Wisconsin Grant - TC ... Maximum Award: $1,752 ... Wisconsin Grant - Tribal ... Maximum Award: $2,450 ... Wisconsin Grant - PNP ... Maximum award: $4,850",
+  "deadline_display": "The program page does not publish a calendar application date. Students apply with the FAFSA. Minimum and maximum awards are set annually by HEAB.",
+  "deadline_quote": "Application: FAFSA ... Award Amount: Minimum and maximum awards set annually by HEAB.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Undergraduate Wisconsin residents in a degree or certificate program. The UW, technical-college, and tribal grant requires at least part-time enrollment, including less than half time, and eligibility cannot exceed ten semesters. The private nonprofit grant is for Wisconsin independent colleges and is also based on need and enrollment.",
+  "eligibility_requirements": [
+   "Undergraduate Wisconsin residents in a degree or certificate program.",
+   "The UW, technical-college, and tribal grant requires at least part-time enrollment, including less than half time, and eligibility cannot exceed ten semesters.",
+   "The private nonprofit grant is for Wisconsin independent colleges and is also based on need and enrollment."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "WI"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Formulas page is headed 2026-27. Tier-2 awards ($500 or $1,000) are listed only if funds are available. HEAB administrative rule HEA 5.02 describes a priority date with a rolling deadline, but that rule page was not the page used for the deadline fields.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "frank-o-bannon-grant",
+  "name": "Frank O'Bannon Grant",
+  "provider": "Indiana Commission for Higher Education",
+  "official_url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/frank-obannon-grant/",
+  "source_name": "Indiana Commission for Higher Education, 2026-2027 Frank O'Bannon Grant award schedule",
+  "source_url": "https://www.in.gov/che/files/2026-2027-Frank-OBannon-Grant-Approved.pdf",
+  "source_kind": "state-agency",
+  "state": "IN",
+  "amount_display": "2026-27 on-time maximum is $10,600 at a private institution and $5,300 at a public institution. Proprietary and Ivy Tech on-time awards on the schedule run from $1,050 to $4,050. The lowest positive full-time amount printed is $400. Award amounts step down as SAI rises, and some higher-SAI cells are $0.",
+  "amount_min": 400,
+  "amount_max": 10600,
+  "amount_quote": "Private $10,600 ... On-Time ... Public $5,300 ... On-Time ... Proprietary or Ivy Tech ... $400 ... Full-Time",
+  "deadline_display": "File the FAFSA by April 15 each year. The program page does not attach a year to that date.",
+  "deadline_quote": "File the FAFSA by the April 15th deadline each year.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "04-15",
+  "recurring_rule": null,
+  "eligibility_summary": "Indiana residents who are U.S. citizens or eligible non-citizens, high school graduates or GED holders, enrolled full time in an associate or first bachelor's program at an eligible Indiana institution, or in a certificate at Ivy Tech Community College or Vincennes University. Need is based on the FAFSA SAI. Renewal distinguishes an on-time award (30 or more credit hours) from a full-time award (24-29 credit hours).",
+  "eligibility_requirements": [
+   "Indiana residents who are U.S.",
+   "citizens or eligible non-citizens, high school graduates or GED holders, enrolled full time in an associate or first bachelor's program at an eligible Indiana institution, or in a certificate at Ivy Tech Community College or Vincennes University.",
+   "Need is based on the FAFSA SAI.",
+   "Renewal distinguishes an on-time award (30 or more credit hours) from a full-time award (24-29 credit hours)."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "IN"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The $0 cells on the schedule are not awards. amount_min is the lowest positive dollar amount printed on the approved 2026-27 schedule. A 2027-28 schedule on the same site is marked proposed.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-04-15",
+  "days_left": 136,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "howard-p-rawlings-educational-assistance-ea-grant",
+  "name": "Howard P. Rawlings Educational Assistance (EA) Grant",
+  "provider": "Maryland Higher Education Commission (MHEC)",
+  "official_url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/ProgramDescriptions/prog_ea.aspx",
+  "source_name": "Maryland Higher Education Commission",
+  "source_url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/ProgramDescriptions/prog_ea.aspx",
+  "source_kind": "state-agency",
+  "state": "MD",
+  "amount_display": "Maximum annual award $3,000 and minimum annual award $400, for up to four years. Students whose calculated need is below $400 do not receive the grant.",
+  "amount_min": 400,
+  "amount_max": 3000,
+  "amount_quote": "Maximum annual award amount: $3,000 | Minimum annual award amount: $400",
+  "deadline_display": "For 2026-27, file the FAFSA or MHEC One-App by March 1, 2026, with a Maryland college listed. Any requested documentation is due August 1, 2026. The page says a missed deadline means the student will not be considered.",
+  "deadline_quote": "Consideration Deadline: Students must submit their 2026-2027 FAFSA or MHEC One-App by March 1, 2026 in order to be considered for the Educational Assistance Grant",
+  "deadline_type": "fixed",
+  "deadline_date": "2026-03-01",
+  "deadline_dates": [],
+  "recurring_month_day": "03-01",
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for students eligible for in-state tuition who are high school seniors or full-time degree-seeking undergraduates at an eligible Maryland institution and who have not already earned a bachelor's degree. There is no separate EA application. MDCAPS considers students who meet the basic requirements.",
+  "eligibility_requirements": [
+   "Need-based grant for students eligible for in-state tuition who are high school seniors or full-time degree-seeking undergraduates at an eligible Maryland institution and who have not already earned a bachelor's degree.",
+   "There is no separate EA application.",
+   "MDCAPS considers students who meet the basic requirements."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "MD"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The same page states MHEC will not award new Educational Assistance Grant recipients for 2026-27 because of a state awarding-priority mandate and budget constraints. Renewal rules for students who already have the grant remain on the page. March 1 also appears as the state deadline for selected programs on MHEC's deadlines page.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": "2026-03-01"
+ },
+ {
+  "id": "oregon-opportunity-grant",
+  "name": "Oregon Opportunity Grant",
+  "provider": "Oregon Higher Education Coordinating Commission, Office of Student Access and Completion (OSAC)",
+  "official_url": "https://www.oregonstudentaid.gov/grants/oregon-opportunity-grant/",
+  "source_name": "Oregon Student Aid",
+  "source_url": "https://www.oregonstudentaid.gov/grants/oregon-opportunity-grant/",
+  "source_kind": "state-agency",
+  "state": "OR",
+  "amount_display": "2026-27 full-time, full-year awards by SAI and sector. The highest published amount is $8,352 at a four-year institution for SAI -1500 to 0. Community-college awards on the summary line are $1,224 to $4,320. Awards are prorated below 12 credits. The current SAI limit is 8,000.",
+  "amount_min": 1224,
+  "amount_max": 8352,
+  "amount_quote": "Community College $1,224 - $4,320 ... 4-Year College or University $1,800 - $8,352",
+  "deadline_display": "For 2026-27, the final FAFSA or ORSAA submit date is May 15, 2026. Awards are first-come, first-served until funds are depleted. The page says the cutoff and SAI limit are set annually.",
+  "deadline_quote": "Cut-Off Date The final FAFSA/ORSAA submit date for 2026-27 academic year is May 15, 2026.",
+  "deadline_type": "cycle",
+  "deadline_date": "2026-05-15",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Oregon residents for at least 12 months before attendance who are pursuing a first associate or bachelor's degree at a participating Oregon institution and who have financial need. Undocumented students, including DACA students, may file the ORSAA. No federal student loan default and no refund owed on a federal grant. Grants are not awarded for summer or for theology, divinity, or religious education programs.",
+  "eligibility_requirements": [
+   "Oregon residents for at least 12 months before attendance who are pursuing a first associate or bachelor's degree at a participating Oregon institution and who have financial need.",
+   "Undocumented students, including DACA students, may file the ORSAA.",
+   "No federal student loan default and no refund owed on a federal grant.",
+   "Grants are not awarded for summer or for theology, divinity, or religious education programs."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "OR"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page says eligible students who submitted a 2026-27 FAFSA or ORSAA by May 15, 2026 and meet the SAI limit have been authorized. May 15 is a cycle cutoff, not a published every-year month and day.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": "2026-05-15"
+ },
+ {
+  "id": "arizona-promise-program",
+  "name": "Arizona Promise Program",
+  "provider": "Arizona Board of Regents",
+  "official_url": "https://www.azregents.edu/news-releases/arizona-promise-program-receives-college-promises-national-impact-award",
+  "source_name": "Arizona Board of Regents",
+  "source_url": "https://www.azregents.edu/news-releases/arizona-promise-program-receives-college-promises-national-impact-award",
+  "source_kind": "state-agency",
+  "state": "AZ",
+  "amount_display": "The Board of Regents describes a guaranteed scholarship that covers all tuition and fees at Arizona's public universities after all other aid, scholarships, and grants. No dollar minimum or maximum is stated.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "The Arizona Promise Program is a guaranteed scholarship program for eligible Arizona residents that ensures all tuition and fees are covered at Arizona's public universities. ... The promise scholarship is applied after all other aid, scholarships and grants are used.",
+  "deadline_display": "This official description does not state an application deadline or a FAFSA date.",
+  "deadline_quote": "The promise scholarship is applied after all other aid, scholarships and grants are used.",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Eligible Arizona residents at Arizona public universities. The scholarship is applied after other aid. The page does not list income, GPA, or credit-hour rules.",
+  "eligibility_requirements": [
+   "Eligible Arizona residents at Arizona public universities.",
+   "The scholarship is applied after other aid.",
+   "The page does not list income, GPA, or credit-hour rules."
+  ],
+  "grade_levels": [
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "AZ"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Opened page is a November 3, 2025 Board of Regents release, which is the official program description that loaded. It reports a $54 million state allocation and does not set a student filing date. A student how-to-apply page with a deadline was not opened, so no deadline date is recorded.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "See the provider page"
+ },
+ {
+  "id": "roberta-b-willis-scholarship-need-based-grant",
+  "name": "Roberta B. Willis Scholarship – Need-Based Grant",
+  "provider": "Connecticut Office of Higher Education",
+  "official_url": "https://portal.ct.gov/ohe/knowledge-base/articles/for-students/connecticut-student-aid-programs",
+  "source_name": "Connecticut Office of Higher Education",
+  "source_url": "https://portal.ct.gov/ohe/knowledge-base/articles/for-students/connecticut-student-aid-programs",
+  "source_kind": "state-agency",
+  "state": "CT",
+  "amount_display": "Up to $4,500 for full-time study in a two-year or four-year program.",
+  "amount_min": null,
+  "amount_max": 4500,
+  "amount_quote": "Up to $4,500 for full-time study in a two or four-year program of study.",
+  "deadline_display": "There is no separate application. Students submit the FAFSA and must contact the college financial aid office for filing deadlines.",
+  "deadline_quote": "Submit a FAFSA®. Contact your college financial aid office for filing deadlines.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for Connecticut students who attend a four-year Connecticut public or nonprofit private college. The award uses the student's allowable Student Aid Index. The page says there is no application for this program.",
+  "eligibility_requirements": [
+   "Need-based grant for Connecticut students who attend a four-year Connecticut public or nonprofit private college.",
+   "The award uses the student's allowable Student Aid Index.",
+   "The page says there is no application for this program."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "CT"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The same Office of Higher Education page lists a separate Roberta B. Willis need-and-merit scholarship of up to $5,250 a year for a four-year program, with a February 15 counselor-application deadline. The need-based grant is the record here.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "south-carolina-need-based-grant",
+  "name": "South Carolina Need-based Grant",
+  "provider": "South Carolina Commission on Higher Education",
+  "official_url": "https://www.che.sc.gov/students-families-and-military/scholarships-and-grants-sc-residents",
+  "source_name": "South Carolina Commission on Higher Education",
+  "source_url": "https://www.che.sc.gov/students-families-and-military/scholarships-and-grants-sc-residents",
+  "source_kind": "state-agency",
+  "state": "SC",
+  "amount_display": "Up to $3,500 a year for full-time enrollment or up to $1,750 a year for part-time enrollment at an eligible public institution. The campus sets the exact amount after other gift aid. No dollar minimum is stated.",
+  "amount_min": null,
+  "amount_max": 3500,
+  "amount_quote": "A student may receive up to $3,500 annually if enrolled full-time or up to $1,750 annually if enrolled part-time as a degree-seeking student at an eligible public institution.",
+  "deadline_display": "Students apply by completing the FAFSA. The page does not print a statewide calendar deadline. Each public college's financial aid office determines eligibility and the amount.",
+  "deadline_quote": "To apply, students must complete the Free Application for Federal Student Aid (FAFSA). The financial aid office on each eligible state public college campus administers the South Carolina Need-Based Grant program, determines the students’ eligibility to receive grant funding, and the exact amount.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "South Carolina residents with the greatest financial need who are degree-seeking at an eligible public institution, in a first undergraduate program. All other gift aid is applied first. The grant goes to the cost of attendance. Students may receive up to eight full-time-equivalent terms. The grant can be used in fall, spring, or summer if the student stays eligible.",
+  "eligibility_requirements": [
+   "South Carolina residents with the greatest financial need who are degree-seeking at an eligible public institution, in a first undergraduate program.",
+   "All other gift aid is applied first.",
+   "The grant goes to the cost of attendance.",
+   "Students may receive up to eight full-time-equivalent terms.",
+   "The grant can be used in fall, spring, or summer if the student stays eligible."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "SC"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Lottery-funded. A 2026-27 counselor quick reference on the same agency site repeats the $3,500 and $1,750 caps and says to complete the FAFSA; it was not used to add a date the student page does not print.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "alabama-student-assistance-program-asap",
+  "name": "Alabama Student Assistance Program (ASAP)",
+  "provider": "Alabama Commission on Higher Education",
+  "official_url": "https://sp.ache.edu/asap/",
+  "source_name": "Alabama Commission on Higher Education",
+  "source_url": "https://sp.ache.edu/asap/",
+  "source_kind": "state-agency",
+  "state": "AL",
+  "amount_display": "$300 to $5,000 per academic year. Institutions award the grant using the FAFSA.",
+  "amount_min": 300,
+  "amount_max": 5000,
+  "amount_quote": "Students may receive $300 to $5,000 per academic year.",
+  "deadline_display": "The student page does not state a filing deadline. Eligibility questions are directed to the college financial aid office. Students file the FAFSA.",
+  "deadline_quote": "Institutions use the Free Application for Federal Student Aid (FAFSA) to determine eligibility. ... For question regarding your eligibility for ASAP, please contact your institution’s Financial Aid Office.",
+  "deadline_type": "institutional",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Need-based grant for Alabama residents who are working on a first undergraduate degree. Participating institutions award the funds.",
+  "eligibility_requirements": [
+   "Need-based grant for Alabama residents who are working on a first undergraduate degree.",
+   "Participating institutions award the funds."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "AL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "ACHE's students-and-parents page is the official program description that loaded. It does not print a year for the $300 to $5,000 range.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "school",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Deadline set by the college or agency"
+ },
+ {
+  "id": "college-access-program-cap-grant",
+  "name": "College Access Program (CAP) Grant",
+  "provider": "Kentucky Higher Education Assistance Authority (KHEAA)",
+  "official_url": "https://www.kheaa.com/web/scholarships-grants.faces",
+  "source_name": "Kentucky Higher Education Assistance Authority",
+  "source_url": "https://www.kheaa.com/web/scholarships-grants.faces",
+  "source_kind": "state-agency",
+  "state": "KY",
+  "amount_display": "2026-2027 maximum is up to $2,500 at a two-year institution and up to $5,300 at a four-year institution. No minimum award is stated.",
+  "amount_min": null,
+  "amount_max": 5300,
+  "amount_quote": "The 2026-2027 CAP maximum award is as follows: Up to $2,500 at a two-year institution. Up to $5,300 at a four-year institution.",
+  "deadline_display": "No fixed deadline. The FAFSA opens October 1 each year, and CAP funds are awarded first-come, first-served by FAFSA completion date. Students are told to apply as soon as the FAFSA is available.",
+  "deadline_quote": "CAP grant funds are awarded on a first-come, first-served basis by FAFSA completion date.",
+  "deadline_type": "rolling",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Kentucky residents with financial need, enrolled at least half time in a program of at least two years at an eligible college. No past-due obligation to KHEAA or a Title IV program. Eligibility is limited to the equivalent of four full-time terms in a two-year program or eight full-time terms in a four-year program.",
+  "eligibility_requirements": [
+   "Kentucky residents with financial need, enrolled at least half time in a program of at least two years at an eligible college.",
+   "No past-due obligation to KHEAA or a Title IV program.",
+   "Eligibility is limited to the equivalent of four full-time terms in a two-year program or eight full-time terms in a four-year program."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "KY"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "no-essay"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": false,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "KHEAA is the state student-aid agency. The same page lists the separate Kentucky Educational Excellence Scholarship, which is merit-based and was not used as the primary record.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "rolling",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Rolling — no fixed deadline"
+ },
+ {
+  "id": "the-gates-scholarship",
+  "name": "The Gates Scholarship",
+  "provider": "The Gates Scholarship",
+  "official_url": "https://www.thegatesscholarship.org/scholarship",
+  "source_name": "The Gates Scholarship",
+  "source_url": "https://www.thegatesscholarship.org/scholarship",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Last-dollar funding for the full cost of attendance not already covered by other financial aid and the Student Aid Index",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Scholars will receive funding for the full cost of attendance* that is not already covered by other financial aid and the Student Aid Index, as determined by the Free Application for Federal Student Aid (FAFSA), or the methodology used by a Scholar’s college or university.",
+  "deadline_display": "Deadline Sept 15 2026 (listed cycle). The page does not list a future deadline.",
+  "deadline_quote": "Status: Open. Available July 15 2026. Deadline Sept 15 2026. Semifinalist Phase Dec - Jan 2027. Finalist Interviews March 2027. Selection April 2027. Awards July-Sept 2027.",
+  "deadline_type": "fixed",
+  "deadline_date": "2026-09-15",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Highly selective last-dollar scholarship for high school seniors who are Pell-eligible, are US citizens or permanent residents, have a minimum cumulative weighted GPA of 3.3, and plan to enroll full-time in a four-year degree at a US accredited not-for-profit college or university.",
+  "eligibility_requirements": [
+   "Highly selective last-dollar scholarship for high school seniors who are Pell-eligible, are US citizens or permanent residents, have a minimum cumulative weighted GPA of 3.3, and plan to enroll full-time in a four-year degree at a US accredited not-for-profit college or university."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.3,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The listed application deadline of Sept 15 2026 is before the verification date, and the page does not list a future deadline. The page still shows Status: Open and later cycle milestones through Awards July-Sept 2027. Cost of attendance is defined on the page as including tuition, fees, books, housing and food, and it may include additional personal costs. The page does not state a dollar cap and does not mention an application fee or whether an essay is required.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": "2026-09-15"
+ },
+ {
+  "id": "coca-cola-scholars-program",
+  "name": "Coca-Cola Scholars Program",
+  "provider": "Coca-Cola Scholars Foundation",
+  "official_url": "https://www.coca-colascholarsfoundation.org/apply/",
+  "source_name": "Coca-Cola Scholars Foundation",
+  "source_url": "https://www.coca-colascholarsfoundation.org/apply/",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "$20,000",
+  "amount_min": 20000,
+  "amount_max": 20000,
+  "amount_quote": "150 Coca-Cola Scholars are selected each year to receive this $20,000 scholarship.",
+  "deadline_display": "2027 application closed. Phase 1 is August 3–September 30 each year. The page does not list a future cycle date after September 30, 2026.",
+  "deadline_quote": "The 2027 Coca-Cola Scholars application is now closed. The Phase 1 application is open August 3 - September 30 each year. The deadline for the 2027 Coke Scholars application is 5pm Eastern on September 30, 2026.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "09-30",
+  "recurring_rule": null,
+  "eligibility_summary": "Achievement-based scholarship for current high school or home-schooled students in the 50 states, the District of Columbia, Puerto Rico, or select DoD schools who will graduate during the 2026-2027 academic year, meet listed US federal-aid citizenship or immigration statuses, plan to pursue a degree at an accredited US post-secondary institution, and can verify a minimum B/3.0 GPA.",
+  "eligibility_requirements": [
+   "Achievement-based scholarship for current high school or home-schooled students in the 50 states, the District of Columbia, Puerto Rico, or select DoD schools who will graduate during the 2026-2027 academic year, meet listed US federal-aid citizenship or immigration statuses, plan to pursue a degree at an accredited US post-secondary institution, and can verify a minimum B/3.0 GPA."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The posted September 30, 2026 deadline has passed. The page says the window is August 3–September 30 each year but does not list a future cycle deadline. Phase 1 requires no essays; Phase 2 requires essays, a transcript, and a recommendation. The page says the scholarship is achievement-based and applicants are evaluated on leadership, academics, and service. It does not list an application fee. Students graduating from an American or expat school abroad are not eligible, except select DoD schools.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-09-30",
+  "days_left": 304,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "cooke-college-scholarship-program",
+  "name": "Cooke College Scholarship Program",
+  "provider": "Jack Kent Cooke Foundation",
+  "official_url": "https://www.jkcf.org/our-scholarships/college-scholarship-program/how-to-apply/",
+  "source_name": "Jack Kent Cooke Foundation",
+  "source_url": "https://www.jkcf.org/our-scholarships/college-scholarship-program/how-to-apply/",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "As much as $55,000 per year",
+  "amount_min": null,
+  "amount_max": 55000,
+  "amount_quote": "The award, which is last dollar funding after all institutional aid, can provide as much as $55,000 per year to pursue a bachelor’s degree at any accredited undergraduate institution.",
+  "deadline_display": "November 11, 2026 application submission deadline. The application is currently closed. The page does not list a future deadline.",
+  "deadline_quote": "November 11, 2026 Application submission deadline. The Cooke College Scholarship Program application is currently closed.",
+  "deadline_type": "fixed",
+  "deadline_date": "2026-11-11",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "High-achieving high school seniors with financial need who complete four years of high school in the US, a US territory, or on a US military base, plan to graduate in spring 2027, intend to enroll in an accredited four-year college in fall 2027, have a minimum cumulative unweighted GPA of 3.75, and submit an SAT, ACT, AP, or IB score. The page says applicants with family income up to $95,000 will be considered.",
+  "eligibility_requirements": [
+   "High-achieving high school seniors with financial need who complete four years of high school in the US, a US territory, or on a US military base, plan to graduate in spring 2027, intend to enroll in an accredited four-year college in fall 2027, have a minimum cumulative unweighted GPA of 3.75, and submit an SAT, ACT, AP, or IB score.",
+   "The page says applicants with family income up to $95,000 will be considered."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.75,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The November 11, 2026 deadline is before the verification date, and the page does not list a future deadline. The same page also says the Foundation will consider applicants with a family adjusted gross income up to $95,000 and, in another section, a maximum annual gross income of $95,000. Apply online in the Common App. The page lists recommendations, a school report, transcripts, and test scores. It does not say whether an essay is required and does not list an application fee. It does not state a US citizenship requirement in the sections quoted.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": "2026-11-11"
+ },
+ {
+  "id": "most-valuable-student-scholarship",
+  "name": "Most Valuable Student Scholarship",
+  "provider": "Elks National Foundation",
+  "official_url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
+  "source_name": "Elks National Foundation",
+  "source_url": "https://www.elks.org/scholars/scholarships/mvs.cfm",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Four-year totals of $30,000 (top 20) or $4,000 (480 runners-up)",
+  "amount_min": 4000,
+  "amount_max": 30000,
+  "amount_quote": "The Top 20 scholars, selected from the 500 national semi-finalists, receive an invitation to the weekend and scholarships of $30,000. The 480 runners-up receive scholarships of $4,000. Four-Year Total Award: First Place $30,000; Runners Up $4,000.",
+  "deadline_display": "The 2027 MVS application has closed. The page does not list a future deadline.",
+  "deadline_quote": "The 2027 MVS application has closed.",
+  "deadline_type": "fixed",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Current high school seniors, or the equivalent, who are US citizens. Applicants do not need to be related to an Elk. High school graduates are not eligible. Permanent legal resident status does not qualify. Scholarships are only for students who enroll in four-year undergraduate degree programs at accredited US colleges or universities. Applicants are judged on scholarship, leadership, and financial need.",
+  "eligibility_requirements": [
+   "Current high school seniors, or the equivalent, who are US citizens.",
+   "Applicants do not need to be related to an Elk.",
+   "High school graduates are not eligible.",
+   "Permanent legal resident status does not qualify.",
+   "Scholarships are only for students who enroll in four-year undergraduate degree programs at accredited US colleges or universities.",
+   "Applicants are judged on scholarship, leadership, and financial need."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit"
+  ],
+  "gpa_policy": "not_mentioned",
+  "gpa_minimum": null,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page says the 2027 application has closed and does not list the date it closed or a future deadline. The award table is labeled Four-Year Total Award. Attendance at Leadership Weekend is required to be part of the Top 20 cohort and receive $30,000. The page does not mention an application fee or an essay.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": null
+ },
+ {
+  "id": "hsf-scholar-program",
+  "name": "HSF Scholar Program",
+  "provider": "Hispanic Scholarship Fund",
+  "official_url": "https://www.hsf.net/scholarship",
+  "source_name": "Hispanic Scholarship Fund",
+  "source_url": "https://www.hsf.net/scholarship",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "$500–$5,000",
+  "amount_min": 500,
+  "amount_max": 5000,
+  "amount_quote": "Award amounts range from $500 - $5,000, based on relative need.",
+  "deadline_display": "Status: Closed. Deadline February 15 2026. The page does not list a future deadline.",
+  "deadline_quote": "Status: Closed. Available January 5 2026. Deadline February 15 2026.",
+  "deadline_type": "fixed",
+  "deadline_date": "2026-02-15",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Students of all races who identify as being of Hispanic heritage and who are US citizens, permanent legal residents, or DACA. High school students need a minimum 3.0 GPA; college and graduate students need a minimum 2.5 GPA. Applicants must plan to enroll full-time in an accredited public or not-for-profit four-year university or graduate school in the US for the 2026-2027 academic year and complete the 2026-2027 FAFSA.",
+  "eligibility_requirements": [
+   "Students of all races who identify as being of Hispanic heritage and who are US citizens, permanent legal residents, or DACA.",
+   "High school students need a minimum 3.0 GPA; college and graduate students need a minimum 2.5 GPA.",
+   "Applicants must plan to enroll full-time in an accredited public or not-for-profit four-year university or graduate school in the US for the 2026-2027 academic year and complete the 2026-2027 FAFSA."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit",
+   "minority"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.5,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The February 15 2026 deadline has passed and the page does not list a future deadline. The page also says HSF Scholars may be eligible to receive a scholarship which ranges from $500-$5,000, depending on available funds. Scholars are selected based on merit. The page does not mention an application fee or an essay. High school eligibility is not limited to seniors in the quoted text; the GPA line covers high school students.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": "2026-02-15"
+ },
+ {
+  "id": "dell-scholars-program",
+  "name": "Dell Scholars Program",
+  "provider": "Michael & Susan Dell Foundation",
+  "official_url": "https://www.dellscholars.org/scholarship/",
+  "source_name": "Dell Scholars",
+  "source_url": "https://www.dellscholars.org/scholarship/",
+  "source_kind": "foundation",
+  "state": "TX",
+  "amount_display": "$20,000 flexible scholarship",
+  "amount_min": 20000,
+  "amount_max": 20000,
+  "amount_quote": "A $20,000 flexible scholarship covers tuition and housing—plus a laptop, book credits, and emergency funds—so you can focus on learning, not expenses.",
+  "deadline_display": "January 12, 2027",
+  "deadline_quote": "Important Dates. 2026 OCT 1 Application Opens. 2027 JAN 12 Application Deadline.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-01-12",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "For the 2027 cycle, a high school senior graduating from a Texas high school who participated in an approved college readiness program in grades 11 and 12, plans to enroll in an accredited four-year public college or university in Texas, is Pell Grant eligible, and has at least a 2.4 GPA.",
+  "eligibility_requirements": [
+   "For the 2027 cycle, a high school senior graduating from a Texas high school who participated in an approved college readiness program in grades 11 and 12, plans to enroll in an accredited four-year public college or university in Texas, is Pell Grant eligible, and has at least a 2.4 GPA."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "TX"
+  ],
+  "eligibility_tags": [
+   "need-based"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.4,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The 2027 cycle on this page is limited to Texas high school seniors who will attend a Texas public four-year college. The page says 500 students become Dell Scholars each year. Finalists submit a transcript, a FAFSA Submission Summary, and other required information. The page does not say an essay is required and does not list an application fee. It does not state a citizenship rule beyond Pell Grant eligibility.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-12",
+  "days_left": 43,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "horatio-alger-national-scholarship",
+  "name": "Horatio Alger National Scholarship",
+  "provider": "Horatio Alger Association",
+  "official_url": "https://horatioalger.org/scholarships-and-services/undergraduate-scholarships/",
+  "source_name": "Horatio Alger Association",
+  "source_url": "https://horatioalger.org/scholarship-toolkit/",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "$25,000",
+  "amount_min": 25000,
+  "amount_max": 25000,
+  "amount_quote": "National Scholarship. Award Amount: 105 scholarships at $25,000 each.",
+  "deadline_display": "Junior application closes March 1, 2027. Application opens December 1, 2026.",
+  "deadline_quote": "For Juniors, the application is open from December 1, 2026 to March 1, 2027. March 1st, 2027 – Junior Application Closes.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-03-01",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "National Scholarship for full-time high school juniors in the United States who are US citizens, have a minimum GPA of 2.5, demonstrate financial need with adjusted gross family income of $100,000 or lower, are involved in co-curricular and community service activities, display integrity and perseverance in overcoming adversity, and plan to pursue a bachelor’s degree at an accredited nonprofit public or private institution in the United States.",
+  "eligibility_requirements": [
+   "National Scholarship for full-time high school juniors in the United States who are US citizens, have a minimum GPA of 2.5, demonstrate financial need with adjusted gross family income of $100,000 or lower, are involved in co-curricular and community service activities, display integrity and perseverance in overcoming adversity, and plan to pursue a bachelor’s degree at an accredited nonprofit public or private institution in the United States."
+  ],
+  "grade_levels": [
+   "high-school-junior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.5,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Amount and eligibility are quoted from the undergraduate scholarships page, which labels this award High School Junior, All 50 States & D.C. The deadline quote is from the Association scholarship toolkit. grade_levels is empty because the National Scholarship is for high school juniors, which is outside the allowed grade_levels list. The undergraduate page says applicants craft essay responses, including describing their Horatio Alger story. The pages do not list an application fee. This entry is only the National Scholarship, not the many institution-specific awards on the same page.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-03-01",
+  "days_left": 91,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "american-indian-college-fund-full-circle-and-tcu-scholarships",
+  "name": "American Indian College Fund Full Circle and TCU Scholarships",
+  "provider": "American Indian College Fund",
+  "official_url": "https://collegefund.org/students/scholarships/",
+  "source_name": "American Indian College Fund",
+  "source_url": "https://collegefund.org/students/scholarships/",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Amounts vary; average between $2,000 and $3,000",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Applicants only need to submit one application every year to be considered for the College Fund’s portfolio of scholarships. Award amounts vary but average between $2,000 to $3,000.",
+  "deadline_display": "The College Fund page says the application closes January 25 each year. It also prints May 31 as an earlier review date and says applications after that review date are still accepted. No calendar year is printed on the page.",
+  "deadline_quote": "Our application is available every year starting on February 1st in anticipation of the upcoming fall term. Priority Review Deadline May 31. We welcome applications after the May 31st priority review deadline. Scholarship Application Closes January 25. Newly enrolled spring students should submit their application by January 25th to be considered for scholarship opportunities for the spring term.",
+  "deadline_type": "recurring",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": "01-25",
+  "recurring_rule": null,
+  "eligibility_summary": "One annual application covers the Full Circle and Tribal College and University scholarship portfolio. High school seniors and students at tribal colleges or other accredited nonprofit US colleges may apply. Applicants must be an enrolled member of a federally or state-recognized tribe, or a descendant of an enrolled member. High school and non-tribal-college applicants need a minimum cumulative GPA of 2.00 and full-time enrollment.",
+  "eligibility_requirements": [
+   "One annual application covers the Full Circle and Tribal College and University scholarship portfolio.",
+   "High school seniors and students at tribal colleges or other accredited nonprofit US colleges may apply.",
+   "Applicants must be an enrolled member of a federally or state-recognized tribe, or a descendant of an enrolled member.",
+   "High school and non-tribal-college applicants need a minimum cumulative GPA of 2.00 and full-time enrollment."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "minority"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.0,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page states an average range, not a guaranteed award for each student, so amount_min and amount_max are null. It names Full Circle and Tribal College & University (TCU) scholarship programs as the portfolio covered by one application. January 25 and May 31 are printed without a year, so deadline_date is null. The page does not say the awards are need-based, does not mention an essay, and does not list an application fee. TCU students are described as eligible for all of the College Fund’s opportunities.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "recurring",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-25",
+  "days_left": 56,
+  "deadline_label": "Recurring deadline"
+ },
+ {
+  "id": "point-foundation-flagship-scholarship",
+  "name": "Point Foundation Flagship Scholarship",
+  "provider": "Point Foundation",
+  "official_url": "https://pointfoundation.org/scholarships/flagship",
+  "source_name": "Point Foundation",
+  "source_url": "https://pointfoundation.org/scholarships/flagship",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Up to $15,000",
+  "amount_min": null,
+  "amount_max": 15000,
+  "amount_quote": "Amount: Awards up to $15,000.",
+  "deadline_display": "Application Closed: November 19, 5:00 p.m. PST. The page does not list a year or a future deadline.",
+  "deadline_quote": "Application Opened: September 9, 9:00 a.m. PST. Application Closed: November 19, 5:00 p.m. PST. The Flagship Scholarship application is open from September through late November.",
+  "deadline_type": "fixed",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "LGBTQ+ students and allies with a minimum cumulative GPA of 3.3 who are at least high school seniors and will enroll full-time in a degree-seeking undergraduate, graduate, or professional program at an accredited not-for-profit college or university in the United States. Students in 100 percent online degree programs are ineligible.",
+  "eligibility_requirements": [
+   "LGBTQ+ students and allies with a minimum cumulative GPA of 3.3 who are at least high school seniors and will enroll full-time in a degree-seeking undergraduate, graduate, or professional program at an accredited not-for-profit college or university in the United States.",
+   "Students in 100 percent online degree programs are ineligible."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.3,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The page says the application is closed and does not print a calendar year for November 19 or a future deadline, so deadline_date is null. Awarded scholars start in the fall 2027 term, with a maximum of four years of support. The page does not say whether up to $15,000 is an annual amount or a total. It does not state a citizenship requirement, an essay requirement, or an application fee. None of the allowed eligibility_tags match the LGBTQ+ and ally criterion.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "expired",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "Passed deadline — removed from the open list",
+  "expired_on": null
+ },
+ {
+  "id": "ge-reagan-foundation-scholarship-program",
+  "name": "GE-Reagan Foundation Scholarship Program",
+  "provider": "Ronald Reagan Presidential Foundation & Institute",
+  "official_url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+  "source_name": "Ronald Reagan Presidential Foundation & Institute",
+  "source_url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Up to $40,000",
+  "amount_min": null,
+  "amount_max": 40000,
+  "amount_quote": "The GE-Reagan Foundation Scholarship Program offers college scholarships of up to $40,000 for high school seniors nationwide who showcase leadership, drive, integrity, and citizenship.",
+  "deadline_display": "January 7, 2027 at 3:00 p.m. EST",
+  "deadline_quote": "The 2027 GE-Reagan Foundation Scholarship Program Application is now open. Application Deadline is January 7, 2027 at 3:00 p.m. EST.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-01-07",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Current US high school seniors, including students in territories and commonwealths, home-schooled students, and students on US Armed Forces bases abroad, graduating in winter 2026 or spring 2027. Candidates must be US citizens, have at least a 3.0 GPA, and plan to enroll full-time in an undergraduate course at an accredited four-year college or university in the US for the entire 2027-2028 academic year.",
+  "eligibility_requirements": [
+   "Current US high school seniors, including students in territories and commonwealths, home-schooled students, and students on US Armed Forces bases abroad, graduating in winter 2026 or spring 2027.",
+   "Candidates must be US citizens, have at least a 3.0 GPA, and plan to enroll full-time in an undergraduate course at an accredited four-year college or university in the US for the entire 2027-2028 academic year."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": true,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Application requirements include an essay on leadership and service and a statement about goals. The page says applicants are first considered on the basis of merit and that financial information is one component. It does not list an application fee. The page says the Foundation reserves the right to change or terminate the program.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-07",
+  "days_left": 38,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "amazon-future-engineer-scholarship",
+  "name": "Amazon Future Engineer Scholarship",
+  "provider": "Amazon Future Engineer",
+  "official_url": "https://www.amazonfutureengineer.com/scholarships",
+  "source_name": "Amazon Future Engineer",
+  "source_url": "https://www.amazonfutureengineer.com/scholarships",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Up to $10,000 per year for 4 years, up to $40,000 total",
+  "amount_min": null,
+  "amount_max": 40000,
+  "amount_quote": "Amazon will award up to $10,000 each year of your 4-year degree program (up to $40,000 total).",
+  "deadline_display": "January 5, 2027, 3pm CT",
+  "deadline_quote": "Application Deadline January 5, 2027. On the official 2026–2027 timeline: Jan 5 Application Deadline 3pm CT.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-01-05",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "US high school seniors who are authorized to work in the US, such as an Employment Authorization Document holder, permanent resident, or US citizen; who demonstrate financial need; who have a minimum cumulative GPA of 2.3; and who have taken, or can assess out of, a high school or college dual-enrollment course in computer science, engineering, or robotics. Two tracks: Software Development Engineering and Automation Engineering.",
+  "eligibility_requirements": [
+   "US high school seniors who are authorized to work in the US, such as an Employment Authorization Document holder, permanent resident, or US citizen; who demonstrate financial need; who have a minimum cumulative GPA of 2.3; and who have taken, or can assess out of, a high school or college dual-enrollment course in computer science, engineering, or robotics.",
+   "Two tracks: Software Development Engineering and Automation Engineering."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "stem"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.3,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The scholarships page lists Application Opens November 3, 2026 and Application Deadline January 5, 2027. The official timeline PDF at https://www.amazonfutureengineer.com/document-afe-scholarship-timeline-2026 states Jan 5 Application Deadline 3pm CT and a teacher recommendation deadline of Jan 8 at 3pm CT. If the funding gap is under $10,000 a year, the page says the scholarship covers that smaller gap. The page does not mention an application fee. It does not use the word essay. Finalists take a track assessment.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-01-05",
+  "days_left": 36,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "chick-fil-a-remarkable-futures-scholarships",
+  "name": "Chick-fil-A Remarkable Futures Scholarships",
+  "provider": "Chick-fil-A, Inc.",
+  "official_url": "https://www.chick-fil-a.com/remarkable-futures-scholarships",
+  "source_name": "Chick-fil-A",
+  "source_url": "https://www.chick-fil-a.com/press-room/2027-chick-fil-a-scholarship-applications-open",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "$1,500 and $25,000",
+  "amount_min": 1500,
+  "amount_max": 25000,
+  "amount_quote": "The Remarkable Futures Scholarship program awards $1,500 and $25,000 scholarships to Team Members who work at a franchised, company-owned and/or affiliated restaurant.",
+  "deadline_display": "2026 fall applications were open until October 27. A spring 2027 window is mentioned without a date. The page does not list a future deadline.",
+  "deadline_quote": "The 2026 fall Chick-fil-A Remarkable Futures Scholarship applications will be open until October 27. $1,500 Scholarships (Applications open fall 2026 and spring 2027). $25,000 Scholarship (Applications open fall 2026 only).",
+  "deadline_type": "cycle",
+  "deadline_date": null,
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "Restaurant Team Members in the US, Canada, and Puerto Rico employed at an eligible Chick-fil-A or affiliated restaurant. The $1,500 award requires at least a 2.5 GPA, demonstrated care and community service, and an operator recommendation. The $25,000 award requires at least a 3.0 GPA for US candidates, demonstrated care and community service, financial need, and an operator recommendation. Awards can be used at an accredited college, university, or vocational school.",
+  "eligibility_requirements": [
+   "Restaurant Team Members in the US, Canada, and Puerto Rico employed at an eligible Chick-fil-A or affiliated restaurant.",
+   "The $1,500 award requires at least a 2.5 GPA, demonstrated care and community service, and an operator recommendation.",
+   "The $25,000 award requires at least a 3.0 GPA for US candidates, demonstrated care and community service, financial need, and an operator recommendation.",
+   "Awards can be used at an accredited college, university, or vocational school."
+  ],
+  "grade_levels": [
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.5,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "Amount quote is from https://www.chick-fil-a.com/remarkable-futures-scholarships. Deadline quote is from the October 1, 2026 Chick-fil-A press-room page. October 27 of the 2026 fall window is before the verification date, and neither that page nor the types page lists a spring 2027 calendar date. The types page says applications for 2027 Team Member scholarships will go live this fall and that applicants must be a postsecondary undergraduate or graduate student or planning to enroll. The $25,000 tier is the one that says demonstrate financial need. The pages do not use the word essay and do not list an application fee. Canada team members are also eligible. This entry is Remarkable Futures, not the separate Community Scholars program.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": null,
+  "days_left": null,
+  "deadline_label": "See the provider page"
+ },
+ {
+  "id": "burger-king-scholars-program",
+  "name": "Burger King Scholars Program",
+  "provider": "Burger King Foundation",
+  "official_url": "https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars",
+  "source_name": "Burger King Foundation",
+  "source_url": "https://burgerking.scholarsapply.org/",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "$1,000–$60,000",
+  "amount_min": 1000,
+  "amount_max": 60000,
+  "amount_quote": "Scholarships range from $1,000 to $60,000 and are intended to offset the cost of attending college or post-secondary vocational/technical school.",
+  "deadline_display": "December 15, 2026, 11:59 PM CT",
+  "deadline_quote": "The application period for the 2027-2028 cycle opens on October 15th, 2026 and will be open until December 15th, 2026. Deadline December 15, 2026 11:59 PM CT.",
+  "deadline_type": "cycle",
+  "deadline_date": "2026-12-15",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "General Track: high school seniors, or past recipients who are current college undergraduates, living in the United States, Puerto Rico, Guam, or Canada, with at least a 2.0 GPA, planning to enroll for the 2027-28 year at an accredited college, university, or vocational school in those places. Employee-Based Track also covers employees, spouses or domestic partners, and dependent children, including some graduate students. Selection weighs academics, activities and work, and financial need.",
+  "eligibility_requirements": [
+   "General Track: high school seniors, or past recipients who are current college undergraduates, living in the United States, Puerto Rico, Guam, or Canada, with at least a 2.0 GPA, planning to enroll for the 2027-28 year at an accredited college, university, or vocational school in those places.",
+   "Employee-Based Track also covers employees, spouses or domestic partners, and dependent children, including some graduate students.",
+   "Selection weighs academics, activities and work, and financial need."
+  ],
+  "grade_levels": [
+   "high-school-senior",
+   "undergrad",
+   "graduate"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "need-based",
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 2.0,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "The amount sentence is on the Burger King Foundation program page. The 11:59 PM CT time, track rules, and award list are on the Scholarship America application site linked from that page. Scholarship America will review only the first 30,000 community applications, plus all employee applicants. Named awards on that site include up to three $60,000 James W. McLamore WHOPPER scholarships, two $20,000 Nancy McLamore scholarships, and other stated amounts. Canada is also eligible. The pages do not mention an essay or an application fee. The WHOPPER award requires US or Canadian citizenship and a US or Canadian four-year college; that citizenship line is not the rule for every general-track award.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2026-12-15",
+  "days_left": 15,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "bigfuture-scholarships",
+  "name": "BigFuture Scholarships",
+  "provider": "College Board",
+  "official_url": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships",
+  "source_name": "College Board",
+  "source_url": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2027",
+  "source_kind": "foundation",
+  "state": null,
+  "amount_display": "Drawing entries for $500 and $40,000 scholarships",
+  "amount_min": 500,
+  "amount_max": 40000,
+  "amount_quote": "Complete each step by the following deadlines to earn your entries for $500 and $40,000 scholarships.",
+  "deadline_display": "Class of 2027 step deadlines include November 30, 2026. Later class years have later dates, including June 30, 2027 and November 30, 2028.",
+  "deadline_quote": "There’s no essay. No minimum GPA. Complete each step by the following deadlines to earn your entries for $500 and $40,000 scholarships. Start Your College List Deadline to Complete: June 30, 2026. Start Your Career List Deadline to Complete: November 30, 2026. Start a Scholarship List Deadline: November 30, 2026. Strengthen My College List Deadline: October 31, 2026. Complete the FAFSA Deadline: November 30, 2026. Apply to College Deadline: November 30, 2026.",
+  "deadline_type": "cycle",
+  "deadline_date": "2026-11-30",
+  "deadline_dates": [
+   "2026-11-30",
+   "2027-06-30",
+   "2027-11-30"
+  ],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "College Board’s own BigFuture Scholarships program, not the scholarship search index. Students earn drawing entries by completing listed planning steps. The Class of 2027 page is for seniors. Class of 2028 and Class of 2029 pages are also open. The pages say there is no essay and no minimum GPA. Family income under $60,000 increases chances; it is not stated as a requirement.",
+  "eligibility_requirements": [
+   "College Board’s own BigFuture Scholarships program, not the scholarship search index.",
+   "Students earn drawing entries by completing listed planning steps.",
+   "The Class of 2027 page is for seniors.",
+   "Class of 2028 and Class of 2029 pages are also open.",
+   "The pages say there is no essay and no minimum GPA.",
+   "Family income under $60,000 increases chances; it is not stated as a requirement."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "ALL"
+  ],
+  "eligibility_tags": [
+   "no-essay",
+   "no-gpa"
+  ],
+  "gpa_policy": "none",
+  "gpa_minimum": null,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "deadline_date is the latest Class of 2027 step date printed on the senior page, which is the verification date. Some Class of 2027 steps already list June 30, 2026 and October 31, 2026. The Class of 2028 page says Start Your College List Deadline to Complete: June 30, 2027 and Start Your Career List Deadline to Complete: November 30, 2027. The Class of 2029 page lists several steps with Deadline: November 30, 2028. Those pages are https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2028 and https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2029. Juniors and sophomores are outside the grade_levels list, so only high-school-senior is tagged. The class pages do not state a citizenship rule or an application fee. The BigFuture scholarship search database was not copied.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [
+   "2027-06-30",
+   "2027-11-30"
+  ],
+  "status": "active",
+  "next_deadline": "2026-11-30",
+  "days_left": 0,
+  "deadline_label": "Deadline"
+ },
+ {
+  "id": "florida-bright-futures-scholarship",
+  "name": "Florida Bright Futures Scholarship",
+  "provider": "Florida Department of Education, Office of Student Financial Assistance",
+  "official_url": "https://www.floridastudentfinancialaidsg.org/PDF/BFHandbookChapter1.pdf",
+  "source_name": "Florida Bright Futures Student Handbook, 2026-27, Chapters 1 and 2",
+  "source_url": "https://www.floridastudentfinancialaidsg.org/PDF/BFHandbookChapter2.pdf",
+  "source_kind": "state-agency",
+  "state": "FL",
+  "amount_display": "Florida Academic Scholars receive 100% of tuition and applicable fees at a public Florida institution. Florida Medallion Scholars receive 75% of tuition and applicable fees, or 100% for an associate-degree program at a Florida College System institution. Private-college amounts are on the state's private award chart.",
+  "amount_min": null,
+  "amount_max": null,
+  "amount_quote": "Florida Academic Scholars (FAS) will receive an award to cover 100% of tuition and applicable fees listed below when attending a public postsecondary institution. Florida Medallion Scholars (FMS) will receive an award to cover 75% of tuition and applicable fees listed below when attending a public postsecondary institution. Students enrolled in an associate degree program at a Florida College System institution will receive an award to cover 100% of tuition and applicable fees.",
+  "deadline_display": "Students submit the Florida Financial Aid Application during the senior year, from October 1, 2026, through August 31, 2027. The handbook says a student who misses August 31, 2027, cannot receive the scholarship for that class.",
+  "deadline_quote": "Students must APPLY for the scholarship by submitting the Florida Financial Aid Application (FFAA) no later than August 31, 2027.",
+  "deadline_type": "fixed",
+  "deadline_date": "2027-08-31",
+  "deadline_dates": [],
+  "recurring_month_day": null,
+  "recurring_rule": null,
+  "eligibility_summary": "For 2027 high school graduates, the student must be a Florida resident and a U.S. citizen or eligible noncitizen, as determined by the postsecondary institution, and must enroll in a degree or certificate program at an eligible Florida public or independent institution. Initial Florida Academic Scholars rules in the handbook include a 3.50 Bright Futures GPA. Initial Florida Medallion Scholars rules include a 3.00 Bright Futures GPA. Test-score minimums for 2026-27 graduates are ACT 29, CLT 95, or SAT 1330 for Academic Scholars, and the Medallion table lists a lower test-score row. Service or work hours are also required. There is no separate scholarship essay on the application steps in Chapter 1.",
+  "eligibility_requirements": [
+   "For 2027 high school graduates, the student must be a Florida resident and a U.S.",
+   "citizen or eligible noncitizen, as determined by the postsecondary institution, and must enroll in a degree or certificate program at an eligible Florida public or independent institution.",
+   "Initial Florida Academic Scholars rules in the handbook include a 3.50 Bright Futures GPA.",
+   "Initial Florida Medallion Scholars rules include a 3.00 Bright Futures GPA.",
+   "Test-score minimums for 2026-27 graduates are ACT 29, CLT 95, or SAT 1330 for Academic Scholars, and the Medallion table lists a lower test-score row.",
+   "Service or work hours are also required.",
+   "There is no separate scholarship essay on the application steps in Chapter 1."
+  ],
+  "grade_levels": [
+   "high-school-senior"
+  ],
+  "fields": [
+   "any"
+  ],
+  "states": [
+   "FL"
+  ],
+  "eligibility_tags": [
+   "merit"
+  ],
+  "gpa_policy": "minimum",
+  "gpa_minimum": 3.0,
+  "essay_required": null,
+  "application_fee": "none",
+  "last_verified": "2026-11-30",
+  "link_status": "live",
+  "link_checked": "2026-12-08",
+  "notes": "GPA figures are the weighted Bright Futures GPA values printed in Chapter 1 for FAS (3.50) and FMS (3.00). Award percentages are from Chapter 2, August 2026 handbook edition. This record is limited to the Florida Academic Scholars and Florida Medallion Scholars awards described in those chapters.",
+  "us_only": true,
+  "link_code": 200,
+  "link_error": null,
+  "countdown_kind": "deadline",
+  "also_dates": [],
+  "status": "active",
+  "next_deadline": "2027-08-31",
+  "days_left": 274,
+  "deadline_label": "Deadline"
+ }
+]
