@@ -24,6 +24,7 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      - run: pip install --quiet openpyxl
       - name: Download the published snapshots
         run: |
           mkdir -p zips

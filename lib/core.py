@@ -383,3 +383,67 @@ def rehost_html(site: Site, page: str, snippets: dict | None = None, og_url: boo
     if sn["ga"] and "googletagmanager.com/gtag" not in page:
         page = page.replace("</head>", sn["ga"] + "</head>", 1)
     return page
+
+
+# ---------------------------------------------------------------- polite link checks
+_ROBOTS: dict = {}
+
+
+def robots_allowed(url: str) -> bool:
+    import urllib.robotparser
+    from urllib.parse import urlsplit
+    parts = urlsplit(url)
+    base = f"{parts.scheme}://{parts.netloc}"
+    rp = _ROBOTS.get(base)
+    if rp is None:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            rp.parse(fetch(base + "/robots.txt", timeout=20, retries=0).decode("utf-8", "replace").splitlines())
+        except Exception as e:
+            m = re.search(r"HTTP Error (\d+)", str(e))
+            if m and m.group(1) in ("401", "403"):
+                rp.disallow_all = True
+            else:
+                rp.allow_all = True
+        _ROBOTS[base] = rp
+    return rp.can_fetch(UA, url)
+
+
+def check_url(url: str) -> dict:
+    """One polite GET. status: ok | gone (404/410) | blocked (401/403/429/robots) | error. Never raises."""
+    if not robots_allowed(url):
+        return {"status": "robots_blocked", "code": None}
+    try:
+        body = fetch(url, timeout=30, retries=0, headers={"Accept": "text/html,*/*"})
+        text = re.sub(rb"<script.*?</script>|<style.*?</style>|<[^>]+>|\s+", b" ", body, flags=re.S)
+        return {"status": "ok", "code": 200, "hash": hashlib.sha1(text).hexdigest()[:12]}
+    except Exception as e:
+        m = re.search(r"HTTP Error (\d+)", str(e))
+        code = int(m.group(1)) if m else None
+        if code in (404, 410):
+            return {"status": "gone", "code": code}
+        if code in (401, 403, 429):
+            return {"status": "blocked", "code": code}
+        return {"status": "error", "code": code, "error": str(e)[-100:]}
+
+
+def check_urls(urls, state: "State", name: str = "links.json", pause: float = 0.5) -> dict:
+    """Check each URL once a day, keep history (first_seen_gone, last hash). Two failed days in a row
+    are needed before a link counts as gone, so one bad fetch never flags a page."""
+    import time as _t
+    hist = state.load(name, {})
+    today = today_et().isoformat()
+    for u in sorted(set(urls)):
+        r = check_url(u)
+        h = hist.get(u, {})
+        prev_hash = h.get("hash")
+        h.update(checked=today, status=r["status"], code=r.get("code"))
+        if r.get("hash"):
+            if prev_hash and prev_hash != r["hash"]:
+                h["changed"] = today
+            h["hash"] = r["hash"]
+        h["gone_days"] = h.get("gone_days", 0) + 1 if r["status"] == "gone" else 0
+        hist[u] = h
+        _t.sleep(pause)
+    state.save(name, hist)
+    return hist
