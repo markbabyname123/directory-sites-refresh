@@ -1,9 +1,19 @@
 {
- "built_at": "2026-12-08T18:52:06.067022+00:00",
+ "built_at": "2026-12-08T19:15:39.195603+00:00",
  "by_city": [
   {
+   "city": "Chicago",
+   "count": 2850,
+   "state": "IL"
+  },
+  {
+   "city": "Washington",
+   "count": 481,
+   "state": "DC"
+  },
+  {
    "city": "Austin",
-   "count": 228,
+   "count": 229,
    "state": "TX"
   },
   {
@@ -32,30 +42,37 @@
    "state": "NY"
   },
   {
+   "city": "Culpeper",
+   "count": 8,
+   "state": "VA"
+  },
+  {
    "city": "Staten Island",
    "count": 3,
    "state": "NY"
   }
  ],
  "by_source": {
-  "austin-public-library": 228,
+  "austin-public-library": 229,
+  "chicago-public-library": 2850,
+  "library-of-congress": 489,
   "nyc-parks": 63
  },
  "country": "US",
  "editorial_date": "2026-12-08",
- "event_count": 291,
+ "event_count": 3631,
  "rejected": {
   "cancelled": 6,
   "duplicate": 6,
-  "past": 1
+  "past": 15
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "HTTPError: HTTP Error 503: Service Unavailable Kept the previous upcoming rows from this source.",
+   "detail": "Read 2891 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 0,
-   "status": "error"
+   "parsed": 2864,
+   "status": "live"
   },
   {
    "detail": "Read 599 rows. Kept those whose text says the event is free.",
@@ -64,16 +81,16 @@
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (240 items).",
+   "detail": "Read the public RSS feed (241 items).",
    "id": "austin-public-library",
-   "parsed": 240,
+   "parsed": 241,
    "status": "live"
   },
   {
-   "detail": "HTTPError: HTTP Error 503: Service Unavailable Kept the previous upcoming rows from this source.",
+   "detail": "Read 511 event records across 15 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 0,
-   "status": "error"
+   "parsed": 489,
+   "status": "live"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",
