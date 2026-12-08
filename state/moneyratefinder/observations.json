@@ -1,0 +1,345 @@
+{
+ "alliant-high-rate-savings": {
+  "2026-12-08": {
+   "apy": "3.01%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "ally-money-market": {
+  "2026-12-08": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "ally-online-savings": {
+  "2026-12-08": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "bankunited-cd-12": {
+  "2026-12-08": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "bask-interest-checking": {
+  "2026-12-08": {
+   "apy": "1.00%",
+   "page": "robots_blocked",
+   "seen": false
+  }
+ },
+ "climatefirst-impact-checking": {
+  "2026-12-08": {
+   "apy": "3.26%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "consumers-liquid-savings": {
+  "2026-12-08": {
+   "apy": "0.50%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "customers-yield-shield": {
+  "2026-12-08": {
+   "apy": "3.63%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "dcu-primary-savings": {
+  "2026-12-08": {
+   "apy": "5.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "everbank-performance-cd-13": {
+  "2026-12-08": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "everbank-performance-savings": {
+  "2026-12-08": {
+   "apy": "4.20%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "flagstar-cd-12": {
+  "2026-12-08": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "happen-savings-levelup": {
+  "2026-12-08": {
+   "apy": "4.20%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "happen-savings-standard": {
+  "2026-12-08": {
+   "apy": "3.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-12": {
+  "2026-12-08": {
+   "apy": "4.50%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "marcus-cd-18": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-24": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-36": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-48": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-6": {
+  "2026-12-08": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-60": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-72": {
+  "2026-12-08": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-cd-9": {
+  "2026-12-08": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-no-penalty-cd-11": {
+  "2026-12-08": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-no-penalty-cd-13": {
+  "2026-12-08": {
+   "apy": "3.80%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-no-penalty-cd-7": {
+  "2026-12-08": {
+   "apy": "3.75%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-online-savings": {
+  "2026-12-08": {
+   "apy": "3.50%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-rate-bump-cd-20": {
+  "2026-12-08": {
+   "apy": "4.35%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "marcus-referral-apy-boost": {
+  "2026-12-08": {
+   "apy": "1.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "navy-basic-savings": {
+  "2026-12-08": {
+   "apy": "0.25%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-11": {
+  "2026-12-08": {
+   "apy": "4.50%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sallie-cd-12": {
+  "2026-12-08": {
+   "apy": "4.65%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-13": {
+  "2026-12-08": {
+   "apy": "4.65%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-15": {
+  "2026-12-08": {
+   "apy": "4.85%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-18": {
+  "2026-12-08": {
+   "apy": "4.85%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-24": {
+  "2026-12-08": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sallie-cd-30": {
+  "2026-12-08": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sallie-cd-36": {
+  "2026-12-08": {
+   "apy": "4.75%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sallie-cd-6": {
+  "2026-12-08": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-60": {
+  "2026-12-08": {
+   "apy": "5.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-cd-9": {
+  "2026-12-08": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-hysa": {
+  "2026-12-08": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sallie-money-market": {
+  "2026-12-08": {
+   "apy": "3.60%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sofi-apy-boost-promo": {
+  "2026-12-08": {
+   "apy": "4.40%",
+   "page": "ok",
+   "seen": true
+  }
+ },
+ "sofi-checking": {
+  "2026-12-08": {
+   "apy": "0.50%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sofi-plus-savings": {
+  "2026-12-08": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sofi-savings-direct-deposit": {
+  "2026-12-08": {
+   "apy": "3.30%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "sofi-savings-standard": {
+  "2026-12-08": {
+   "apy": "0.80%",
+   "page": "ok",
+   "seen": false
+  }
+ },
+ "wells-platinum-new-customer": {
+  "2026-12-08": {
+   "apy": "3.50%",
+   "page": "ok",
+   "seen": false
+  }
+ }
+}

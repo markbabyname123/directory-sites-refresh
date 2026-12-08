@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-08T18:33:42+00:00",
+ "new": 334,
+ "rss_failed": {
+  "arb": "https://ecf.arb.uscourts.gov/cgi-bin/rss_outside.pl: <urlopen error [Errno -2] Name or service not known>",
+  "nceb": "no element found: line 1, column 0",
+  "nebraskab": "https://ecf.nebraskab.uscourts.gov/cgi-bin/rss_outside.pl: <urlopen error [Errno -2] Name or service not known>",
+  "nyeb": "no element found: line 1, column 0",
+  "txsb": "https://ecf.txsb.uscourts.gov/cgi-bin/rss_outside.pl: HTTP Error 404: Not Found"
+ },
+ "rss_ok": 78,
+ "sec": 2
+}
