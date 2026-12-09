@@ -21,6 +21,7 @@ from freeevents import build as fe_build  # noqa: E402
 from freeevents.model import Event  # noqa: E402
 from freeevents.render import render_site, time_label  # noqa: E402
 from freeevents.rules import select_public  # noqa: E402
+from freeevents import eventschema  # noqa: E402
 
 SITE_URL = "https://freeeventsusa.com"
 
@@ -128,6 +129,7 @@ def render(site: core.Site):
     arch = site.state.load("archive.json", None) or _seed_archive()
     _render_archive(site, arch)
     _mark_passed(site, arch, current)
+    _fix_event_schema(site)
 
 
 def _render_archive(site: core.Site, arch: dict):
@@ -188,3 +190,22 @@ def _mark_passed(site: core.Site, arch: dict, current: set):
         page2 = core.insert_after_h1(page, core.notice_banner(msg), "status")
         if page2 != page:
             site.write(rel, page2)
+
+
+def _fix_event_schema(site: core.Site):
+    """Google event rich results: correct or drop the Event JSON-LD on every event page, including past
+    events whose pages were carried over from earlier snapshots (see vendor/freeevents/eventschema.py)."""
+    ev_dir = site.out / "event"
+    if not ev_dir.is_dir():
+        return
+    counts = Counter()
+    for d in sorted(ev_dir.iterdir()):
+        rel = f"event/{d.name}/index.html"
+        if not (site.out / rel).exists():
+            continue
+        page = site.read(rel)
+        fixed, outcome = eventschema.fix_page(page, site.today, d.name)
+        counts[outcome] += 1
+        if fixed != page:
+            site.write(rel, fixed)
+    core.log(f"   event JSON-LD: {dict(counts)}")
