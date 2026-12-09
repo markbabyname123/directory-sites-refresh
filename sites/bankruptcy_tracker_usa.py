@@ -178,6 +178,8 @@ def render(site: core.Site):
     have = {r["id"] for r in index}
     new = [r for r in added if r["id"] not in have]
     if not new and not status:
+        p2 = _dataset_jsonld(site.read("index.html"), site, index, status)
+        site.write("index.html", p2)
         return
     tpl_rss = site.read("filings/rss-akb-26-00190/index.html")
     tpl_sec = site.read("filings/sec-0001171843-26-007728/index.html")
@@ -312,7 +314,71 @@ def _home(site, index, status):
             top = sorted(index, key=lambda r: r.get("sort_date") or "", reverse=True)[:n]
             new_rows = "".join(_row(tpl_row, r) for r in top)
             p2 = p2[: m.start(2)] + new_rows + p2[m.end(2):]
+    p2 = _dataset_jsonld(p2, site, index, status)
     site.write("index.html", p2)
+
+
+# ------------------------------------------------------------------ Dataset JSON-LD (homepage)
+# Google Dataset Search: name and a 50 to 5000 character description are required; license and
+# spatialCoverage as Text or Place are recommended (Search Console warned about both on Dec 9, 2026).
+LD_SCRIPT = re.compile(r'(<script[^>]*application/ld\+json[^>]*>)(.*?)(</script>)', re.S)
+LICENSE_URL = "https://businessbankruptcytracker.com/terms/"  # the site's terms page: "Court and SEC records are U.S. government works."
+DATASET_DESCRIPTION = (
+    "Free compilation of newly public United States business bankruptcy records from SEC EDGAR "
+    "(8-K filings that list Item 1.03, Bankruptcy or Receivership) and the free CM/ECF public RSS feeds "
+    "of U.S. bankruptcy courts. Each record names the debtor, the chapter when the source states it, "
+    "the court and district, the state, the case number and a date, and links back to the public source. "
+    "The full record list is published as JSON and the latest records as an RSS feed."
+)
+
+
+def _dataset_jsonld(page, site, index, status):
+    origin = site.origin
+    dates = sorted(r["sort_date"] for r in index if r.get("sort_date"))
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Business Bankruptcy Tracker",
+        "description": DATASET_DESCRIPTION,
+        "url": origin + "/",
+        "spatialCoverage": {"@type": "Place", "name": "United States"},
+        "isAccessibleForFree": True,
+        "creator": {"@type": "Organization", "name": "Business Bankruptcy Tracker", "url": origin + "/"},
+        "keywords": ["Chapter 11", "Subchapter V", "Chapter 7", "Chapter 15", "Chapter 9", "business bankruptcy"],
+        "distribution": [
+            {"@type": "DataDownload", "name": "All records (JSON)", "encodingFormat": "application/json",
+             "contentUrl": origin + "/filings-index.json"},
+            {"@type": "DataDownload", "name": "Latest records (RSS)", "encodingFormat": "application/rss+xml",
+             "contentUrl": origin + "/feed.xml"},
+        ],
+    }
+    if dates:
+        ld["temporalCoverage"] = f"{dates[0]}/.."
+    checked = status.get("checked")
+    if checked:
+        ld["dateModified"] = datetime.fromisoformat(checked).astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    if LICENSE_URL:
+        ld["license"] = LICENSE_URL
+    new_ld = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    hits = [0]
+
+    def repl(m):
+        try:
+            obj = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        types = obj.get("@type") if isinstance(obj, dict) else None
+        if types == "Dataset" or (isinstance(types, list) and "Dataset" in types):
+            hits[0] += 1
+            if hits[0] > 1:
+                return ""  # drop duplicate Dataset blocks
+            return m.group(1) + new_ld + m.group(3)
+        return m.group(0)
+
+    out = LD_SCRIPT.sub(repl, page)
+    if hits[0] == 0:
+        out = out.replace("</head>", f'<script type="application/ld+json">{new_ld}</script></head>', 1)
+    return out
 
 
 def _row(tpl, r):
