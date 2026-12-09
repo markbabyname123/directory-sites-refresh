@@ -9,6 +9,7 @@ snapshot supplies those. Records are never removed.
 from __future__ import annotations
 
 import glob
+import json
 import re
 from datetime import date, datetime, timedelta
 
@@ -68,3 +69,94 @@ def render(site: core.Site):
             f"<h2>Moved from Upcoming to Past (still listed as Upcoming in the monthly snapshot: {len(flipped)})</h2><ul>{rows(flipped)}</ul>")
     core.status_page(site, "status", "Daily status · Notice Desk", body,
                      f"Which workforce notices are effective soon and which have passed, re-evaluated {core.fmt_long(today)}.")
+    fix_dataset_jsonld(site)
+    data_reuse_page(site)
+
+
+# ------------------------------------------------------------------ Dataset JSON-LD (homepage)
+# Search Console (Dec 9, 2026) warned "Missing field license" on the homepage Dataset. name and a 50 to 5000
+# character description are required; license, creator, keywords, isAccessibleForFree are recommended.
+# The license points at /data-reuse/, which states only what the site itself says about reuse: the records are
+# public records reprinted from state WARN lists, Georgia Governor's Office releases and SEC EDGAR filings, and
+# the site publishes no separate license. No download file of the dataset is published, so no distribution.
+LD_SCRIPT = re.compile(r'(<script[^>]*application/ld\+json[^>]*>)(.*?)(</script>)', re.S)
+DATA_REUSE_PATH = "/data-reuse/"
+DATASET_DESCRIPTION = (
+    "Notice Desk collects United States workforce notices from public records: state WARN notices for layoffs "
+    "and closures published by state labor and commerce agencies, hiring and expansion announcements from the "
+    "Georgia Governor's Office, and SEC Form 8-K filings that list Item 2.05 (costs associated with exit or "
+    "disposal activities). Each record gives the company, place, notice date, effective date and number of "
+    "workers listed, as the source printed them, and links to the source page it was read from. The index "
+    "covers records dated November 30, 2024 onward. Nothing is estimated: blank source values stay blank."
+)
+
+
+def _is_dataset(obj) -> bool:
+    t = obj.get("@type") if isinstance(obj, dict) else None
+    return t == "Dataset" or (isinstance(t, list) and "Dataset" in t)
+
+
+def fix_dataset_jsonld(site: core.Site) -> None:
+    origin = site.origin
+    page = site.read("index.html")
+    blocks = [b for _, b, _ in LD_SCRIPT.findall(page)]
+    existing = {}
+    for b in blocks:
+        try:
+            obj = json.loads(b)
+        except ValueError:
+            continue
+        if _is_dataset(obj):
+            existing = obj
+            break
+    ld = dict(existing)
+    ld["@context"] = "https://schema.org"
+    ld["@type"] = "Dataset"
+    ld.setdefault("name", "Notice Desk U.S. workforce notices")
+    ld["description"] = DATASET_DESCRIPTION
+    ld["url"] = origin + "/"
+    ld["license"] = origin + DATA_REUSE_PATH
+    ld["isAccessibleForFree"] = True
+    ld.setdefault("creator", {"@type": "Organization", "name": "Notice Desk", "url": origin + "/"})
+    if isinstance(ld.get("spatialCoverage"), str):
+        ld["spatialCoverage"] = {"@type": "Place", "name": ld["spatialCoverage"]}
+    ld["keywords"] = ["WARN notices", "layoffs", "plant closures", "mass layoffs", "hiring announcements",
+                      "business expansions", "United States"]
+    new_ld = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    hits = [0]
+
+    def repl(m):
+        try:
+            obj = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        if _is_dataset(obj):
+            hits[0] += 1
+            if hits[0] > 1:
+                return ""  # drop duplicate Dataset blocks
+            return m.group(1) + new_ld + m.group(3)
+        return m.group(0)
+
+    out = LD_SCRIPT.sub(repl, page)
+    if hits[0] == 0:
+        out = out.replace("</head>", f'<script type="application/ld+json">{new_ld}</script></head>', 1)
+    # Drop the Next.js runtime so React hydration cannot swap the Dataset block back to the build-time payload.
+    out = core.strip_next_runtime(out)
+    site.write("index.html", out)
+
+
+def data_reuse_page(site: core.Site) -> None:
+    body = (
+        "<h1>Data reuse</h1>"
+        "<p>Notice Desk reprints U.S. public records. Each record on this site is one row copied from a state WARN "
+        "list, one Georgia Governor&rsquo;s Office jobs announcement, or one SEC Form 8-K filing that lists Item 2.05. "
+        "Each record links to the page it was read from, and the <a href=\"/sources/\">sources page</a> lists every "
+        "agency and filing source.</p>"
+        "<p>This site does not publish a separate license for this dataset, and it does not relicense the underlying "
+        "notices. The agencies and filers that published the original notices remain the source of those records. "
+        "Any terms those sources state continue to apply to the original notices.</p>"
+        "<p>You may link to these pages. For the original records, use the source links on each row. See the "
+        "<a href=\"/methodology/\">methodology</a> for how records are read, and the <a href=\"/terms/\">draft terms</a>.</p>"
+    )
+    core.status_page(site, DATA_REUSE_PATH, "Data reuse · Notice Desk", body,
+                     "How the public WARN, hiring and SEC records collected by Notice Desk may be reused, and where the original records are published.")
