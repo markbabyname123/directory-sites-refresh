@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-08T19:29:04.924856+00:00",
+ "built_at": "2026-12-09T10:50:48.657348+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 2850,
+   "count": 2773,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 481,
+   "count": 475,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 229,
+   "count": 213,
    "state": "TX"
   },
   {
@@ -28,17 +28,17 @@
   },
   {
    "city": "New York",
-   "count": 11,
-   "state": "NY"
-  },
-  {
-   "city": "Brooklyn",
    "count": 10,
    "state": "NY"
   },
   {
    "city": "Bronx",
    "count": 10,
+   "state": "NY"
+  },
+  {
+   "city": "Brooklyn",
+   "count": 9,
    "state": "NY"
   },
   {
@@ -53,25 +53,25 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 229,
-  "chicago-public-library": 2850,
-  "library-of-congress": 489,
-  "nyc-parks": 63
+  "austin-public-library": 213,
+  "chicago-public-library": 2773,
+  "library-of-congress": 483,
+  "nyc-parks": 61
  },
  "country": "US",
- "editorial_date": "2026-12-08",
- "event_count": 3631,
+ "editorial_date": "2026-12-09",
+ "event_count": 3530,
  "rejected": {
   "cancelled": 6,
-  "duplicate": 6,
-  "past": 15
+  "duplicate": 4,
+  "past": 20
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 2891 upcoming rows from the open-data API.",
+   "detail": "Read 2799 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 2864,
+   "parsed": 2773,
    "status": "live"
   },
   {
@@ -81,15 +81,15 @@
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (241 items).",
+   "detail": "Read the public RSS feed (240 items).",
    "id": "austin-public-library",
-   "parsed": 241,
+   "parsed": 240,
    "status": "live"
   },
   {
-   "detail": "Read 511 event records across 15 requests, waiting 5 seconds between them.",
+   "detail": "Read 505 event records across 15 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 489,
+   "parsed": 483,
    "status": "live"
   },
   {
