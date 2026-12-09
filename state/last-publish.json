@@ -1,12 +1,6 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "sites": [
-  "bankruptcy-tracker-usa",
-  "employment-docket",
-  "free-events-usa",
-  "investors-writing-checks",
-  "moneyratefinder",
-  "notice-desk",
-  "run-for-office"
+  "notice-desk"
  ]
 }
