@@ -45,6 +45,16 @@ def _fix_domain(page: str, origin: str) -> str:
     return page.replace("https://everyusrebate.com/", origin + "/")
 
 
+# Cloudflare Pages answers GET /x/index.html with a 308 to /x/. The original build linked every page with
+# "…/index.html", so Google found ~4,000 redirecting internal links and Search Console reported
+# "Page with redirect". Point internal links at the clean (canonical) URLs instead. Idempotent.
+_IDX_LINK_RE = re.compile(r'(\b(?:href|action)=")((?![a-zA-Z][a-zA-Z0-9+.-]*:|//)[^"#?]*?)index\.html((?:[#?][^"]*)?")')
+
+
+def _clean_links(text: str) -> str:
+    return _IDX_LINK_RE.sub(lambda m: m.group(1) + (m.group(2) or "./") + m.group(3), text)
+
+
 def render(site: core.Site):
     hist = site.state.load("links.json", {})
     today = site.today.isoformat()
@@ -52,9 +62,15 @@ def render(site: core.Site):
     for f in glob.glob(str(site.out / "**" / "*.html"), recursive=True):
         rel = f[len(str(site.out)) + 1:]
         t = site.read(rel)
-        t2 = _fix_domain(t, site.origin)
+        t2 = _clean_links(_fix_domain(t, site.origin))
         if t2 != t:
             site.write(rel, t2)
+    # the quiz script builds program-card links client-side
+    if site.exists("assets/quiz.js"):
+        q = site.read("assets/quiz.js")
+        q2 = q.replace('program.slug + "/index.html"', 'program.slug + "/"')
+        if q2 != q:
+            site.write("assets/quiz.js", q2)
     if not hist:
         return
     links = {}
