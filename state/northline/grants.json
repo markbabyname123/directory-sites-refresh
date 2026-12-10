@@ -1422,6 +1422,70 @@
   "summary": "The Office of Early Childhood Development (ECD) within the Administration for Children and Families (ACF) will be soliciting applications for the Fiscal Year 2027 Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants. Funds will support 5-year cooperative agreements between ACF and federally recognized Indian tribes (or a consortium of Indian tribes), tribal organizations, or urban Indian organizations interested in developing and implementing an evidence-based home visiting program serving expectant families and families with young children aged birth to kindergarten. Awards will support development and implementation of high-quality, culturally grounded, evidence-based home visiting services to American Indian and Alaska Native (AI/AN) children and families; implementation of performance measurement and continuous quality improvement systems; and development of early childhood systems. Home visiting programs are intended to promote outcomes such as improved maternal and prenatal health, infant health, and child health and development; reduced child maltreatment; improved parenting practices related to child development outcomes; improved school readiness; improved family socio-economic status; improved coordination of referrals to community resources and supports; and reduced incidence of injuries, crime, and domestic violence.",
   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants"
  },
+ "grants-363421": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.224"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "15,335,500",
+  "closeDate": "2027-01-08",
+  "eligibility": [
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Special district governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "estimatedFunding": "288,945,000",
+  "floor": "567,000",
+  "id": "grants-363421",
+  "instrument": "Grant",
+  "number": "HRSA-27-008",
+  "numberOfAwards": "80",
+  "postedDate": "2026-12-09",
+  "sourceId": "363421",
+  "summary": "The FY 2027 Health Center Program Service Area Competition (SAC) funding improves the health of medically underserved communities and populations by providing grants to support the delivery of comprehensive, high-quality preventive and primary health care services in the United States and its territories. For each SAC Notice of Funding Opportunity (NOFO), service areas available for competition are announced in the Service Area Announcement Table (SAAT). Throughout the year, we may announce additional service areas in a Service Area Competition-Additional Area (SAC-AA) if an awarded health center cannot continue to provide services in the funded service area.",
+  "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)"
+ },
+ "grants-363777": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.224"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "650,000",
+  "closeDate": "2027-01-08",
+  "eligibility": [
+   "Special district governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Native American tribal governments (Federally recognized)",
+   "Public housing authorities/Indian housing authorities",
+   "State governments"
+  ],
+  "estimatedFunding": "48,100,000",
+  "floor": "650,000",
+  "id": "grants-363777",
+  "instrument": "Grant",
+  "number": "HRSA-27-009",
+  "numberOfAwards": "74",
+  "postedDate": "2026-12-09",
+  "sourceId": "363777",
+  "summary": "The FY 2027 Health Center Program Service Area Competition (SAC) funding improves the health of medically underserved communities and populations by providing grants to support the delivery of comprehensive, high-quality preventive and primary health care services in the United States and its territories. For each SAC Notice of Funding Opportunity (NOFO), service areas available for competition are announced in the Service Area Announcement Table (SAAT). Throughout the year, we may announce additional service areas in a Service Area Competition-Additional Area (SAC-AA) if an awarded health center cannot continue to provide services in the funded service area.",
+  "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)"
+ },
  "grants-363861": {
   "agency": "National Institutes of Health",
   "alns": [
@@ -1925,5 +1989,89 @@
   "sourceId": "364352",
   "summary": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2026 Children's Advocacy Centers National Subgrants Program. This opportunity provides support to children’s advocacy centers (CACs), multidisciplinary teams, and state chapters of CACs through a variety of subgrant assistance designed to enhance effective interventions in child abuse cases. CACs provide a coordinated response to child abuse victims through multidisciplinary teams composed of representatives from agencies involved in the intervention, prevention, prosecution, and investigation systems that respond to child abuse.",
   "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program"
+ },
+ "grants-364358": {
+  "agency": "Office of Juvenile Justice Delinquency Prevention",
+  "alns": [
+   "16.540"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "126,964",
+  "closeDate": "2027-01-15",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "450,925",
+  "floor": "0",
+  "id": "grants-364358",
+  "instrument": "Grant",
+  "number": "O-OJJDP-2025-172837",
+  "numberOfAwards": "17",
+  "postedDate": "2026-12-09",
+  "sourceId": "364358",
+  "summary": "This is a notice of funding opportunity (NOFO) for the OJJDP FY 2024 & FY 2025 Prison Rape Elimination Act (PREA) Reallocation Program–Invited to Apply. This opportunity seeks to support state efforts to adopt and achieve full compliance with the National PREA Standards to prevent, detect, and respond to sexual abuse and sexual harassment, to ensure that the state will be able to submit a certification of full compliance in future years (see 34 U.S.C. § 30307(e)(2)(B)).",
+  "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program"
+ },
+ "grants-364360": {
+  "agency": "Hans Posey\nProgram Specialist",
+  "alns": [
+   "19.415"
+  ],
+  "categories": [
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": "2,500,000",
+  "closeDate": "2027-03-09",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "4,000,000",
+  "floor": "1,500,000",
+  "id": "grants-364360",
+  "instrument": "Cooperative Agreement",
+  "number": "DFOP0020063",
+  "numberOfAwards": "2",
+  "postedDate": "2026-12-09",
+  "sourceId": "364360",
+  "summary": "The Office of Sports Diplomacy of the U.S. Department of State’s Bureau of Educational and Cultural Affairs (ECA) invites proposals for two cooperative agreements to design, administer, and implement the FY 2027 Sports Visitor Program (SVP). SVP uses sports to advance the Administration’s foreign policy priorities, promote American leadership, and support the U.S. sports economy. SVP includes countries from all six regions of the world, as determined in consultation with the Department’s regional bureaus. The program is authorized under the Mutual Educational and Cultural Exchange Act of 1961 (Fulbright-Hays Act). SVP brings together American and international youth, American college student athletes, and their adult coaches/chaperones for thematic, sports-based exchanges. Participants develop leadership skills, build lasting bilateral relationships, and explore the positive impact of landmark federal legislation such as Title IX and the Americans with Disabilities Act (ADA) on sports and society. ECA plans to fund two awards: SVP: Youth Exchange, approximately $2,500,000, serves youth ages 14-18 and their coaches/chaperones. · There will be approximately five U.S.-based exchanges for approximately 108 foreign and 30 American participants (cohorts of five youth and one coach/chaperone). · There will also be approximately two international-based exchanges for approximately 24 American participants (cohorts of 10 youth and two coaches/chaperones). · Each exchange lasts approxim",
+  "title": "FY 2027 Sports Visitor Program"
+ },
+ "grants-364361": {
+  "agency": "National Park Service",
+  "alns": [
+   "15.931"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "ceiling": "0",
+  "closeDate": "2031-12-09",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Native American tribal governments (Federally recognized)",
+   "Private institutions of higher education",
+   "County governments",
+   "Special district governments",
+   "Independent school districts",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": "0",
+  "floor": "0",
+  "id": "grants-364361",
+  "instrument": "Cooperative Agreement",
+  "number": "P27AS00106",
+  "numberOfAwards": "80",
+  "postedDate": "2026-12-09",
+  "sourceId": "364361",
+  "summary": "The 21 st Century Conservation Service Corps (21CSC) is a collaborative effort between the National Park Service (NPS) and youth conservation organizations to put America's youth and veterans to work protecting, restoring and enhancing America's great outdoors. Through the 21CSC, young people and veterans will accomplish meaningful work and gain important personal and professional skills while contributing to the public benefit. The 21CSC aims to engage young Americans and veterans in cost-effective service projects that protect public lands, promote natural and cultural resource stewardship, and build a skilled workforce. It offers training, living allowances, and pathways to employment through partnerships and hands-on experience.",
+  "title": "21st Century Conservation Service Corps &ndash; National Youth and Veteran Cooperative Agreements"
  }
 }

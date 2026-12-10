@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-09T10:50:48.657348+00:00",
+ "built_at": "2026-12-10T10:50:11.803559+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 2773,
+   "count": 2975,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 475,
+   "count": 469,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 213,
+   "count": 188,
    "state": "TX"
   },
   {
@@ -27,13 +27,8 @@
    "state": "NY"
   },
   {
-   "city": "New York",
-   "count": 10,
-   "state": "NY"
-  },
-  {
    "city": "Bronx",
-   "count": 10,
+   "count": 9,
    "state": "NY"
   },
   {
@@ -47,50 +42,55 @@
    "state": "VA"
   },
   {
+   "city": "New York",
+   "count": 7,
+   "state": "NY"
+  },
+  {
    "city": "Staten Island",
    "count": 3,
    "state": "NY"
   }
  ],
  "by_source": {
-  "austin-public-library": 213,
-  "chicago-public-library": 2773,
-  "library-of-congress": 483,
-  "nyc-parks": 61
+  "austin-public-library": 188,
+  "chicago-public-library": 2975,
+  "library-of-congress": 477,
+  "nyc-parks": 57
  },
  "country": "US",
- "editorial_date": "2026-12-09",
- "event_count": 3530,
+ "editorial_date": "2026-12-10",
+ "event_count": 3697,
  "rejected": {
-  "cancelled": 6,
-  "duplicate": 4,
-  "past": 20
+  "cancelled": 5,
+  "duplicate": 6,
+  "past": 40
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 2799 upcoming rows from the open-data API.",
+   "detail": "Read 3000 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 2773,
+   "parsed": 2975,
    "status": "live"
   },
   {
-   "detail": "Read 599 rows. Kept those whose text says the event is free.",
+   "detail": "Read 591 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 64,
+   "parsed": 61,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (240 items).",
+   "detail": "Read the public RSS feed (229 items).",
    "id": "austin-public-library",
-   "parsed": 240,
+   "parsed": 229,
    "status": "live"
   },
   {
-   "detail": "Read 505 event records across 15 requests, waiting 5 seconds between them.",
+   "detail": "HTTPError: HTTP Error 520: <none> Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
-   "parsed": 483,
-   "status": "live"
+   "parsed": 0,
+   "status": "error"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",

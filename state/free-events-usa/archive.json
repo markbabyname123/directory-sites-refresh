@@ -62,6 +62,15 @@
   "title": "AniManga Club - Teen Anime/Manga Fans age 13-18 welcome!",
   "venue": "Austin Public Library"
  },
+ "apl-animanga-club-7785980": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "AniManga Club - Teen Anime/Manga Fans age 13-18 welcome!",
+  "venue": "Austin Public Library"
+ },
  "apl-art-smart-season-special-7790070": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -503,6 +512,15 @@
   "title": "Computer Help - One on One computer assistance",
   "venue": "Pleasant Hill Branch"
  },
+ "apl-computer-help-7791082": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Computer Help - One on One computer assistance",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-craft-social-7783579": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -926,6 +944,15 @@
   "title": "Kids Crafternoon: Water Color Painting - for ages 6 and up!",
   "venue": "Twin Oaks Branch"
  },
+ "apl-kids-create-holiday-cards-7791066": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-17T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Kids Create: Holiday Cards",
+  "venue": "St. John Branch"
+ },
  "apl-kids-create-stuffie-sleepover-7789888": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1313,6 +1340,15 @@
   "title": "Practiquemos Español",
   "venue": "Windsor Park Branch"
  },
+ "apl-practiquemos-espanol-7786813": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Practiquemos Español",
+  "venue": "Windsor Park Branch"
+ },
  "apl-practiquemos-espanol-spicewood-springs-7782896": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1326,6 +1362,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-15T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Practiquemos Español at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-practiquemos-espanol-spicewood-springs-7782899": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T18:00:00-06:00",
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Practiquemos Español at Spicewood Springs",
@@ -1515,6 +1560,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-15T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Steeped In Books",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-steeped-books-7775982": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T14:00:00-06:00",
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Steeped In Books",
@@ -4346,7 +4400,7 @@
   "start": "2027-01-14T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "I Can Make That",
+  "title": "I Can Make That: Clay Creations",
   "venue": "Avalon"
  },
  "cpl-6a5a46f3daaaf4f51a201061": {
@@ -26047,7 +26101,7 @@
  "cpl-6b0f209b6aa6bd003a31b28d": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-02-23T09:00:00-06:00",
+  "start": "2027-02-22T09:00:00-06:00",
   "state": "IL",
   "time": "9 a.m.–5 p.m.",
   "title": "Best of the Best: A Special Day Showcasing the Best Books for Youth from 2026",
@@ -32613,6 +32667,2913 @@
   "time": "4 p.m.–5:30 p.m.",
   "title": "Meet Geraldine Lane Mardis: A Hands-on Beauty Workshop",
   "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b1813ae6aa6bd003a3377b0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T14:30:00-06:00",
+  "state": "IL",
+  "time": "2:30 p.m.–4 p.m.",
+  "title": "Dungeons & Dragons Club: Wandering in the World",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b1813fd14ad16002cb946ab": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–6 p.m.",
+  "title": "High School Maker Drop In",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b1813fd14ad16002cb946ac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–6 p.m.",
+  "title": "High School Maker Drop In",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b18144d14ad16002cb946ae": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Monday Night Open Mic",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b1814652c76170041d1ef07": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Any Book Book Club",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b1814652c76170041d1ef08": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Any Book Book Club",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b183ced14ad16002cb95080": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95081": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95082": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95083": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95084": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95085": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95086": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95087": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95088": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95089": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb9508f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b183ced14ad16002cb95090": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ESL/ELL) Course / Curso de Inglés",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b186f1d2c76170041d20e57": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e58": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e59": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e5f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e60": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-09T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e61": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e62": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e63": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e64": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-06T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e65": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e66": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e67": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e68": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-04T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e69": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-11T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-01T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-08T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e6f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-22T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e70": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-29T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e71": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-06T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e72": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e73": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e74": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e75": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-03T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e76": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-10T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e77": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e78": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-24T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e79": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-31T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-07T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-14T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-05T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e7f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-12T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e80": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e81": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e82": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-02T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e83": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-09T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e84": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-16T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e85": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-23T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e86": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-30T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e87": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-07T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e88": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-14T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e89": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f1d2c76170041d20e8a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-28T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL Practice: English Conversation Group",
+  "venue": "Albany Park"
+ },
+ "cpl-6b186f3014ad16002cb96487": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Ferment This! Sauerkraut Edition",
+  "venue": "Albany Park"
+ },
+ "cpl-6b188328f73c4c0284f5e853": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Special Baby Story Time with the Merit School of Music",
+  "venue": "Lincoln Park"
+ },
+ "cpl-6b18846c2c76170041d21626": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Bilingual Story Time",
+  "venue": "Clearing"
+ },
+ "cpl-6b1884a014ad16002cb96d5d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d5e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d5f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d60": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d61": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d62": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d63": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d64": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d65": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d66": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d67": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d68": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d69": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d6a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1884a014ad16002cb96d6b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1888992c76170041d216ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Open Play Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1888992c76170041d216cf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-19T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Open Play Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1888992c76170041d216d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-19T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Open Play Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1888992c76170041d216d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-16T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Open Play Time",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1888e76aa6bd003a339e50": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-31T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Noon Year's Eve Party",
+  "venue": "Near North"
+ },
+ "cpl-6b18891bf73c4c0284f5e9a8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Compassionate Children's Programming with Cruelty Free You + Me",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b18891bf73c4c0284f5e9a9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Compassionate Children's Programming with Cruelty Free You + Me",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b18891bf73c4c0284f5e9aa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Compassionate Children's Programming with Cruelty Free You + Me",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b18891bf73c4c0284f5e9ab": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Compassionate Children's Programming with Cruelty Free You + Me",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b18891bf73c4c0284f5e9ac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Compassionate Children's Programming with Cruelty Free You + Me",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b18893c2c76170041d2172a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12 p.m.",
+  "title": "Special Toddler Story Time with the Merit School of Music",
+  "venue": "Lincoln Park"
+ },
+ "cpl-6b1889c52c76170041d2176c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Wonder Wednesday: Family Puzzling Competition",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b1889c52c76170041d2176d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Wonder Wednesday: A Missing Mitten Mystery",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b1889c52c76170041d2176e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Wonder Wednesday: Cards and Cocoa",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b188a9214ad16002cb96e08": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Magic Monday: Mitten Make-Believe",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b188af06aa6bd003a339f72": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Family Craft / Manualidades en familia",
+  "venue": "West Lawn"
+ },
+ "cpl-6b188b1214ad16002cb96e27": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "LEGO® Night",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b188b532c76170041d21893": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puzzle Swap",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b188bc02c76170041d218ac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-13T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4:30 p.m.",
+  "title": "Who Got Next? Tween Game Time",
+  "venue": "Obama Presidential Center"
+ },
+ "cpl-6b188bc02c76170041d218ad": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-20T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4:30 p.m.",
+  "title": "Who Got Next? Tween Game Time",
+  "venue": "Obama Presidential Center"
+ },
+ "cpl-6b188c1f14ad16002cb96ea5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-17T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Tabletop Games",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b188c692c76170041d218d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-19T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Young Readers Book Club: Nancy Drew",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b188c9b14ad16002cb96ecc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Kings and Queens Game Night",
+  "venue": "Altgeld"
+ },
+ "cpl-6b188cf1f73c4c0284f5eb87": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Coding Club / Club de programación",
+  "venue": "West Lawn"
+ },
+ "cpl-6b188cf1f73c4c0284f5eb88": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Coding Club / Club de programación",
+  "venue": "West Lawn"
+ },
+ "cpl-6b188cf1f73c4c0284f5eb89": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Coding Club / Club de programación",
+  "venue": "West Lawn"
+ },
+ "cpl-6b188cf1f73c4c0284f5eb8a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Coding Club / Club de programación",
+  "venue": "West Lawn"
+ },
+ "cpl-6b1892826aa6bd003a33a195": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-14T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2:30 p.m.",
+  "title": "Lash & Lacquer: A Beauty Workshop",
+  "venue": "Kelly"
+ },
+ "cpl-6b1969f7a2185f20a198efaf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Teen Resume Workshop",
+  "venue": "Gage Park"
+ },
+ "cpl-6b1969fb5e20ef220fd1d40a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–3 p.m.",
+  "title": "Teen Volunteer Club",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196a4b46eae020a0a3093f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Teen DIY: Learn to Emboss",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196a648c670c22398eba74": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Teen Game Hangout",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196ac25e20ef220fd1d40d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Real Ones Read: Teen Book Club",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196add8c670c22398eba7a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Game On: Video and Board Games",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196ae581a48c1d779a3cb0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Sewing Hour",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196ae581a48c1d779a3cb1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Sewing Hour",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196ae581a48c1d779a3cb2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Sewing Hour",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196b7645a1e71d79595041": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Volunteer Hours",
+  "venue": "West Englewood"
+ },
+ "cpl-6b196b7645a1e71d79595042": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Volunteer Hours",
+  "venue": "West Englewood"
+ },
+ "cpl-6b196b7645a1e71d79595043": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Volunteer Hours",
+  "venue": "West Englewood"
+ },
+ "cpl-6b196b90a2185f20a198f035": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Teen Art Workshop",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b196ba45e20ef220fd1d417": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196ba45e20ef220fd1d418": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196ba45e20ef220fd1d419": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196ba45e20ef220fd1d41a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "venue": "West Lawn"
+ },
+ "cpl-6b196bb3ef9084223853f4e8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Pokemon 3D Figure Painting",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b196bc45e20ef220fd1d451": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Teen Game Night",
+  "venue": "Clearing"
+ },
+ "cpl-6b196bc45e20ef220fd1d452": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Teen Game Night",
+  "venue": "Clearing"
+ },
+ "cpl-6b196bc45e20ef220fd1d453": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Teen Game Night",
+  "venue": "Clearing"
+ },
+ "cpl-6b196bd346eae020a0a3095b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-12T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–3 p.m.",
+  "title": "Teen Volunteer Club",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196c35ef9084223853f506": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-28T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Real Ones Read: Teen Book Club",
+  "venue": "Gage Park"
+ },
+ "cpl-6b196cd081a48c1d779a3cbc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "YA Fantasy Book Club: Raybearer and Redemptor",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b196cd081a48c1d779a3cbd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "YA Fantasy Book Club: Raybearer and Redemptor",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b196cd081a48c1d779a3cbe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "YA Fantasy Book Club: Raybearer and Redemptor",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b196cd081a48c1d779a3cbf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "YA Fantasy Book Club: Raybearer and Redemptor",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b197d55574fc429af344bfd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T10:45:00-06:00",
+  "state": "IL",
+  "time": "10:45 a.m.–11:45 a.m.",
+  "title": "Story Time",
+  "venue": "West Belmont"
+ },
+ "cpl-6b197d55574fc429af344bfe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T10:45:00-06:00",
+  "state": "IL",
+  "time": "10:45 a.m.–11:45 a.m.",
+  "title": "Story Time",
+  "venue": "West Belmont"
+ },
+ "cpl-6b197d55574fc429af344bff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T10:45:00-06:00",
+  "state": "IL",
+  "time": "10:45 a.m.–11:45 a.m.",
+  "title": "Story Time",
+  "venue": "West Belmont"
+ },
+ "cpl-6b197d6653adde29c84c47bd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Mother Goose on the Loose Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197d6653adde29c84c47be": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Mother Goose on the Loose Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197d7553adde29c84c47c7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Baby Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197d7553adde29c84c47c8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Baby Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197d7553adde29c84c47c9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Baby Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197d8145a1e71d7959532b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Music and Movement Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b197f47574fc429af344c3a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Winter Story Time with Brookfield Zoo",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19808916790829eb8b39e1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "1, 2, 3 Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1980a3574fc429af344cba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Second Friday LEGO® Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1981a281a48c1d779a3ea5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Milk and Cookies: Kids Book Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b1981a281a48c1d779a3ea6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Milk and Cookies: Kids Book Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b1981a281a48c1d779a3ea7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Milk and Cookies: Kids Book Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b1981c616790829eb8b39f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Family Music and Movement Story Time with Ms. My",
+  "venue": "Uptown"
+ },
+ "cpl-6b1981e3a84e8629f79815b2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Hands-on STEAM",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1981e3a84e8629f79815b3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Hands-on STEAM",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1981e3a84e8629f79815b4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Hands-on STEAM",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1981e3a84e8629f79815b5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Hands-on STEAM",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1981e3a84e8629f79815b6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Hands-on STEAM",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1981ef53adde29c84c4817": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "STEAM Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1981ef53adde29c84c4818": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "STEAM Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1981ef53adde29c84c4819": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-19T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "STEAM Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1981ef53adde29c84c481a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-26T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "STEAM Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b19821153adde29c84c481d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Kids Snacktivity: Cinnamon Sugar Snowflakes",
+  "venue": "Avalon"
+ },
+ "cpl-6b198224ef9084223853f748": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f749": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f74a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f74b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f74c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f74d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-06T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b198224ef9084223853f74e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b19823b45a1e71d795953a7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Robot Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b198259a84e8629f79815d3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "LEGO® in the Library",
+  "venue": "Northtown"
+ },
+ "cpl-6b198259a84e8629f79815d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "LEGO® in the Library",
+  "venue": "Northtown"
+ },
+ "cpl-6b198259a84e8629f79815d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "LEGO® in the Library",
+  "venue": "Northtown"
+ },
+ "cpl-6b198259a84e8629f79815d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "LEGO® in the Library",
+  "venue": "Northtown"
+ },
+ "cpl-6b198259a84e8629f79815d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-20T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "LEGO® in the Library",
+  "venue": "Northtown"
+ },
+ "cpl-6b198282574fc429af344d1d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Cursive Club",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b19829281a48c1d779a3f12": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-05T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Second Friday LEGO® Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b1982a949bff129dfdd93f0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-06T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Kids Graphic Novel Book Club: Tasty",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b1982d1a84e8629f79815f6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Making Art with Bernadette",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b199a02f73c4c0284f618da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film: Gremlins (1984)",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a126aa6bd003a33cbf6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film: E.T. The Extra-Terrestrial (1982)",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a2214ad16002cb99c2c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Navigating the Job Jungle/Proven Search Strategies",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a2214ad16002cb99c2d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Navigating the Job Jungle/Proven Search Strategies",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a2e14ad16002cb99c2f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: ChatGPT for Change/Navigating AI with OpenAI",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a2e14ad16002cb99c30": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: ChatGPT for Change/Navigating AI with OpenAI",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a3a2c76170041d2480d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film: Selma (2014)",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a482c76170041d2480f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Crafting Your Story/Resume Writing Essentials",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a482c76170041d24810": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-13T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Crafting Your Story/Resume Writing Essentials",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a5b2c76170041d24813": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film: Home Alone (1990)",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a962c76170041d24818": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Drive to Thrive/Getting Started with Google Drive",
+  "venue": "Kelly"
+ },
+ "cpl-6b199a962c76170041d24819": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Drive to Thrive/Getting Started with Google Drive",
+  "venue": "Kelly"
+ },
+ "cpl-6b199fcdc8ad462b0d4ffbf7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–5 p.m.",
+  "title": "Teen Movie Club",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b199fcdc8ad462b0d4ffbf8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Teen Movie Club",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b199ff0574fc429af34567b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34567c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34567d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34567e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34567f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345680": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345681": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345682": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345683": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345684": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345685": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345686": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345687": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345688": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345689": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-09T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34568f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345690": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345691": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345692": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345693": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345694": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345695": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-06T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345696": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345697": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-13T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345698": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af345699": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-22T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-29T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-04T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-06T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af34569f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-11T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-13T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-20T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-27T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-01T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-03T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-08T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b199ff0574fc429af3456a8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-10T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Teen Zone",
+  "venue": "Near North"
+ },
+ "cpl-6b19a077b934482c609acbb6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–5 p.m.",
+  "title": "Teen Gamer's Choice",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b19a077b934482c609acbb7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–5 p.m.",
+  "title": "Teen Gamer's Choice",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b19a08349bff129dfdd9d54": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d55": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d56": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d57": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d58": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d59": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a08349bff129dfdd9d5a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Power Up Thursdays",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-14T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ce9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-12T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595cea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-09T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ceb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-13T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595cec": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-11T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595ced": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-08T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a09645a1e71d79595cee": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-13T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7 p.m.",
+  "title": "Cozy Crafting",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a0a816790829eb8b419d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Open Art Studio",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a0e1f73c4c0284f619f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film: Soul (2020)",
+  "venue": "Kelly"
+ },
+ "cpl-6b19a0ebb934482c609acbea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Book Binding and Zine Making for Teens",
+  "venue": "West Loop"
+ },
+ "cpl-6b19a0f314ad16002cb99d9a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Docs that Deliver/Mastering Google Docs Essentials",
+  "venue": "Kelly"
+ },
+ "cpl-6b19a0f314ad16002cb99d9b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Docs that Deliver/Mastering Google Docs Essentials",
+  "venue": "Kelly"
+ },
+ "cpl-6b19a10ac8ad462b0d4ffc09": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11:30 a.m.",
+  "title": "Seed Library Volunteer Day",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a10ac8ad462b0d4ffc0a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11:30 a.m.",
+  "title": "Seed Library Volunteer Day",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a10ac8ad462b0d4ffc0b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11:30 a.m.",
+  "title": "Seed Library Volunteer Day",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a118574fc429af3456b7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Intro to Music Production",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a126574fc429af3456b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "YOUmedia Advisory Board",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a126574fc429af3456ba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-14T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "YOUmedia Advisory Board",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a126574fc429af3456bb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-14T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "YOUmedia Advisory Board",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19a14b574fc429af3456cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Craft Supply Swap",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a162c8ad462b0d4ffc1b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Anime and Manga Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a162c8ad462b0d4ffc1c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Anime and Manga Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a16dc6bedf2beeee7e60": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Recording Studio Certification for Teens",
+  "venue": "Merlo"
+ },
+ "cpl-6b19a184574fc429af3456cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Sew a Mini-Moon Pillow",
+  "venue": "Merlo"
+ },
+ "cpl-6b19acedffe8fd2fe92c9907": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9908": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9909": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c990f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9910": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9911": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9912": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b19acedffe8fd2fe92c9913": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Let's Play Magic: The Gathering",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067314ad16002cb9c1b7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Chess for Beginners",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a067a6aa6bd003a33f14f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club: The Sympathizer",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a0682f73c4c0284f63dac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club: Citrus Illustrated",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a068914ad16002cb9c1b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club: Bad Girls",
+  "venue": "Jefferson Park"
+ },
+ "cpl-6b1a06a96aa6bd003a33f160": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Smart Sheets/Unlocking the Power of Google Sheets",
+  "venue": "Kelly"
+ },
+ "cpl-6b1a06a96aa6bd003a33f161": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-04T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Smart Sheets/Unlocking the Power of Google Sheets",
+  "venue": "Kelly"
+ },
+ "cpl-6b1a06b014ad16002cb9c1be": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Smart Sheets ll/Advanced Skills for Smarter Data",
+  "venue": "Kelly"
+ },
+ "cpl-6b1a06b014ad16002cb9c1bf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-11T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: Smart Sheets ll/Advanced Skills for Smarter Data",
+  "venue": "Kelly"
+ },
+ "cpl-6b1a06b787ef2025680639d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: AI Advantage/Navigating ChatGPT for Everyday Productivity",
+  "venue": "Kelly"
+ },
+ "cpl-6b1a06b787ef2025680639d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Digital Learning Lab: AI Advantage/Navigating ChatGPT for Everyday Productivity",
+  "venue": "Kelly"
  },
  "loc-421542-202612031000": {
   "city": "Washington",

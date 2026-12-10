@@ -1,362 +1,365 @@
 {
  "https://auditor.ar.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "79e4986674bc",
   "status": "ok"
  },
  "https://azdor.gov/unclaimed-property/owners-file-claim/search-for-property": {
-  "checked": "2026-12-09",
+  "changed": "2026-12-10",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
-  "hash": "09f9705f5b47",
+  "hash": "6f76d37b36c2",
   "status": "ok"
  },
  "https://budget.hawaii.gov/finance/unclaimedproperty/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "a34465ae29e4",
   "status": "ok"
  },
  "https://claimit.ca.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "991c836896bb",
   "status": "ok"
  },
  "https://claimyourcashfl.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "5381d19c7e73",
   "status": "ok"
  },
  "https://ctbiglist.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "9b580bfe8a2f",
   "status": "ok"
  },
  "https://doa.guam.gov/treasurer-of-guam/unclaimed-property-escheat/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "a81835c1901f",
   "status": "ok"
  },
  "https://dor.georgia.gov/unclaimed-property": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "d4ba8b5e01bd",
   "status": "ok"
  },
  "https://icash.illinoistreasurer.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "a65641ab9cf2",
   "status": "ok"
  },
  "https://indianaunclaimed.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "7e40f59e2d15",
   "status": "ok"
  },
  "https://kansascash.ks.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "22d8dc4ee682",
   "status": "ok"
  },
  "https://lacashclaim.org/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "388330489145",
   "status": "ok"
  },
  "https://mn.gov/commerce/consumers/your-money/find-missing-money/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "ac1e7473ba86",
   "status": "ok"
  },
  "https://mtrevenue.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "c75747b18767",
   "status": "ok"
  },
  "https://mycash.utah.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "9a358498acf5",
   "status": "ok"
  },
  "https://ouf.osc.ny.gov/app/claim-search": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "80cbaf443d83",
   "status": "ok"
  },
  "https://southdakota.findyourunclaimedproperty.com/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "5d10d18e369e",
   "status": "ok"
  },
  "https://tap.revenue.wi.gov/UCPSearch/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "bbc5acab7320",
   "status": "ok"
  },
  "https://treasurer.mo.gov/UnclaimedProperty/en/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "7dcaf4e0647b",
   "status": "ok"
  },
  "https://treasurer.nebraska.gov/up/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "b50bfad34e51",
   "status": "ok"
  },
  "https://treasurer.sc.gov/what-we-do/for-citizens/unclaimed-property-program/": {
-  "checked": "2026-12-09",
+  "changed": "2026-12-10",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
-  "hash": "7b48ae026e89",
+  "hash": "4650e40f452c",
   "status": "ok"
  },
  "https://treasury.ky.gov/Pages/index.aspx": {
-  "checked": "2026-12-09",
+  "changed": "2026-12-10",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
-  "hash": "78b6fdf9d7a7",
+  "hash": "7db623549311",
   "status": "ok"
  },
  "https://treasury.ms.gov/for-citizens/unclaimed-property/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "43e28dec89df",
   "status": "ok"
  },
  "https://treasury.tn.gov/Unclaimed-Property/Claim-Unclaimed-Property/Find-Your-Missing-Money": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "28e756142499",
   "status": "ok"
  },
  "https://ucp.dor.wa.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "d301aa171aa7",
   "status": "ok"
  },
  "https://unclaimed.alabama.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "19c915aa897f",
   "status": "ok"
  },
  "https://unclaimed.nccash.com/app/claim-search": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "35c6a8225f27",
   "status": "ok"
  },
  "https://unclaimed.oregon.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "6e16ac88faff",
   "status": "ok"
  },
  "https://unclaimedproperty.alaska.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "ff64851c2a1d",
   "status": "ok"
  },
  "https://unclaimedproperty.colorado.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "f7324bbd2612",
   "status": "ok"
  },
  "https://unclaimedproperty.dc.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "9eadbcf3c384",
   "status": "ok"
  },
  "https://unclaimedproperty.delaware.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "0e04c8385f6c",
   "status": "ok"
  },
  "https://unclaimedproperty.michigan.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "3c2584b44762",
   "status": "ok"
  },
  "https://unclaimedproperty.nd.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "e2cc08b51467",
   "status": "ok"
  },
  "https://usviclaims.unclaimedproperty.com/en/Property/SearchIndex": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "669521464347",
   "status": "ok"
  },
  "https://wvtreasury.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "c9b04cd3d298",
   "status": "ok"
  },
  "https://www.claimitmd.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "db80bcee4cc6",
   "status": "ok"
  },
  "https://www.claimittexas.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "196abe3f5d5e",
   "status": "ok"
  },
  "https://www.findmassmoney.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "60dfea64cfec",
   "status": "ok"
  },
  "https://www.findnhmoney.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "8be135e6d635",
   "status": "ok"
  },
  "https://www.findrimoney.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "f6352a6c6d02",
   "status": "ok"
  },
  "https://www.iowatreasurer.gov/for-citizens/great-iowa-treasure-hunt": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "5bb64eeaed44",
   "status": "ok"
  },
  "https://www.maineunclaimedproperty.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "29ed5efe3da2",
   "status": "ok"
  },
  "https://www.nevadatreasurer.nv.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.nj.gov/treasury/unclaimed-property/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "26754bfd10fc",
   "status": "ok"
  },
  "https://www.patreasury.gov/unclaimed-property/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "aa2b85603a6e",
   "status": "ok"
  },
  "https://www.prb.uscourts.gov/?q=unclaimed-funds": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "d8249ba622ec",
   "status": "ok"
  },
  "https://www.tax.newmexico.gov/individuals/what-is-unclaimed-property/search-unclaimed-property/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "67f3071bb518",
   "status": "ok"
  },
  "https://www.vamoneysearch.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "86d868d0aa73",
   "status": "ok"
  },
  "https://www.vermonttreasurer.gov/content/unclaimed-property": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "25c1c601902e",
   "status": "ok"
  },
  "https://wyoming.findyourunclaimedproperty.com/app/claim-search": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "302a20525a8b",
   "status": "ok"
  },
  "https://yourmoney.idaho.gov/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "code": 200,
   "gone_days": 0,
   "hash": "4f15356f3a99",
