@@ -198,6 +198,10 @@ def _fix_event_schema(site: core.Site):
     ev_dir = site.out / "event"
     if not ev_dir.is_dir():
         return
+    img = core.ROOT / "vendor" / "freeevents" / "assets" / "event-default.png"
+    if img.exists() and (not (site.out / "assets" / "event-default.png").exists()
+                         or (site.out / "assets" / "event-default.png").read_bytes() != img.read_bytes()):
+        site.write_bytes("assets/event-default.png", img.read_bytes())
     counts = Counter()
     for d in sorted(ev_dir.iterdir()):
         rel = f"event/{d.name}/index.html"

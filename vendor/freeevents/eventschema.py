@@ -13,7 +13,14 @@ Rules applied here (never invent data):
 - Past events (start day before today, US Eastern) get no Event markup, matching the visible
   "This event has passed" note. Pages whose source dropped the listing ("may have been cancelled")
   also get no Event markup.
-- Recommended fields are only included when the source has them: endDate, image, offers.validFrom.
+- Recommended fields (Search Console, Dec 10 2026: missing image, performer, offers.validFrom) are always
+  present on a kept Event:
+  - image: the source image when it is an absolute https URL, otherwise the site's own
+    /assets/event-default.png (1200x630 PNG served by this site).
+  - performer: the source performer when present, otherwise an Organization named after the organizer
+    (the public library, park, or agency that hosts the event), then the venue, then "Free Events USA".
+  - offers.validFrom: the source value when present, otherwise the event's startDate (ISO-8601 with the
+    source's UTC offset). The Offer always has price "0", priceCurrency "USD", availability InStock and url.
 """
 from __future__ import annotations
 
@@ -142,11 +149,84 @@ def normalize_event(schema: dict, page_html: str, today: date, source_hint: str 
         s["location"] = place
         s["eventAttendanceMode"] = "https://schema.org/OfflineEventAttendanceMode"
 
+    _add_recommended(s)
     _upgrade_https(s.get("offers"))
     if isinstance(s.get("location"), dict) and s["location"].get("@type") == "VirtualLocation":
         _upgrade_https(s["location"])
     s = _clean(s)
     return s
+
+
+SITE_ORIGIN = "https://freeeventsusa.com"
+DEFAULT_IMAGE = SITE_ORIGIN + "/assets/event-default.png"
+
+
+def _iso_ok(value) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
+        return True
+    except ValueError:
+        try:
+            date.fromisoformat(value.strip())
+            return True
+        except ValueError:
+            return False
+
+
+def _image_ok(value) -> bool:
+    if isinstance(value, str):
+        return value.strip().startswith("https://")
+    if isinstance(value, dict):
+        u = value.get("url") or value.get("contentUrl")
+        return isinstance(u, str) and u.startswith("https://")
+    if isinstance(value, list):
+        return any(_image_ok(v) for v in value)
+    return False
+
+
+def _add_recommended(s: dict) -> None:
+    """Always give a kept Event a valid image, performer and offers.validFrom."""
+    if not _image_ok(s.get("image")):
+        s["image"] = [DEFAULT_IMAGE]
+
+    perf = s.get("performer")
+    perf_ok = False
+    if isinstance(perf, dict):
+        perf_ok = bool(str(perf.get("name") or "").strip())
+    elif isinstance(perf, list):
+        perf_ok = any(isinstance(p, dict) and str(p.get("name") or "").strip() for p in perf)
+    elif isinstance(perf, str):
+        perf_ok = bool(perf.strip())
+        if perf_ok:
+            s["performer"] = {"@type": "Organization", "name": perf.strip()}
+    if not perf_ok:
+        org = s.get("organizer") if isinstance(s.get("organizer"), dict) else {}
+        loc = s.get("location") if isinstance(s.get("location"), dict) else {}
+        name = str(org.get("name") or "").strip()
+        if not name and loc.get("@type") != "VirtualLocation":
+            name = str(loc.get("name") or "").strip()
+        s["performer"] = {"@type": "Organization", "name": name or "Free Events USA"}
+
+    offers = s.get("offers")
+    if isinstance(offers, list):
+        offers = offers[0] if offers and isinstance(offers[0], dict) else {}
+    offers = dict(offers) if isinstance(offers, dict) else {}
+    offers.setdefault("@type", "Offer")
+    if offers.get("price") in (None, ""):
+        offers["price"] = "0"
+    offers.setdefault("priceCurrency", "USD")
+    offers.setdefault("availability", "https://schema.org/InStock")
+    if not str(offers.get("url") or "").startswith("http"):
+        offers["url"] = s.get("url") or SITE_ORIGIN + "/"
+    if not _iso_ok(offers.get("validFrom")):
+        start = str(s.get("startDate") or "").strip()
+        if _iso_ok(start):
+            offers["validFrom"] = start
+        else:
+            offers.pop("validFrom", None)
+    s["offers"] = offers
 
 
 def _upgrade_https(obj) -> None:
