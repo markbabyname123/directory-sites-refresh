@@ -1,73 +1,73 @@
 {
  "https://acf.gov/ocs/fact-sheet/liheap": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "b2be7adbbf86",
   "status": "ok"
  },
  "https://acf.gov/ocs/programs-services/liheap": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "b2be7adbbf86",
   "status": "ok"
  },
  "https://liheapch.acf.gov/delivery/eligibility-houseincome.htm": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": null,
   "gone_days": 0,
   "status": "error"
  },
  "https://www.duke-energy.com/home/products/smart-saver": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program": {
-  "changed": "2026-12-09",
-  "checked": "2026-12-10",
+  "changed": "2026-12-11",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
-  "hash": "c41a09d606e2",
+  "hash": "0022b76d3183",
   "status": "ok"
  },
  "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance": {
-  "changed": "2026-12-09",
-  "checked": "2026-12-10",
+  "changed": "2026-12-11",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
-  "hash": "0ce87686c85f",
+  "hash": "08f01b934e4d",
   "status": "ok"
  },
  "https://www.fdacs.gov/Energy": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.floridajobs.org/LIHEAP": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.floridajobs.org/community-planning-and-development/community-services/low-income-home-energy-assistance-program": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.fpl.com/save/programs/heat-pump.html": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "031419228e81",
   "status": "ok"
  },
  "https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "9cc1e1b3c4f3",
@@ -75,39 +75,39 @@
  },
  "https://www.irs.gov/credits-deductions/credit-for-builders-of-energy-efficient-homes": {
   "changed": "2026-12-10",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "841fd610189e",
   "status": "ok"
  },
  "https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "932d54447346",
   "status": "ok"
  },
  "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "ce325e362cd3",
   "status": "ok"
  },
  "https://www.irs.gov/credits-deductions/residential-clean-energy-credit": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
   "hash": "91d5192ccf69",
   "status": "ok"
  },
  "https://www.irs.gov/credits-deductions/used-clean-vehicle-credit": {
-  "changed": "2026-12-09",
-  "checked": "2026-12-10",
+  "changed": "2026-12-11",
+  "checked": "2026-12-11",
   "code": 200,
   "gone_days": 0,
-  "hash": "79adf7fb8840",
+  "hash": "7d0b3307f317",
   "status": "ok"
  }
 }

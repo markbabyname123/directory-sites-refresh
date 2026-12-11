@@ -290,6 +290,46 @@
   "summary": "This Notice of Funding Opportunity (NOFO) solicits cooperative agreement applications for multi-site clinical trials testing the comparative effectiveness of existing medications, nonpharmacologic, and/or multimodal therapies for pain prevention or management. Trials must align with the NIH HEAL Initiative's mission and research interests and may evaluate preventive or treatment strategies for specific or co-occurring pain conditions. High-priority areas include research testing existing medications, devices, and repurposed therapeutics. This NOFO may NOT be used for trials proposing interventions to establish initial efficacy of drugs, devices, or biologics for approval by the Food and Drug Administration (FDA).",
   "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)"
  },
+ "grants-360546": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.678",
+   "93.DA1",
+   "93.HL2"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2028-02-11",
+  "eligibility": [
+   "Native American tribal governments (Federally recognized)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "County governments",
+   "Public and State controlled institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "City or township governments",
+   "Special district governments",
+   "Independent school districts",
+   "Small businesses",
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses"
+  ],
+  "estimatedFunding": "7,000,000",
+  "floor": null,
+  "id": "grants-360546",
+  "instrument": "Grant",
+  "number": "RFA-OD-27-007",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-10",
+  "sourceId": "360546",
+  "summary": "The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the United States Food and Drug Administration (FDA) Center for Tobacco Products (CTP) are issuing a Notice of Funding Opportunity (NOFO) soliciting R01 applications for High-Priority Research Projects in Tobacco Regulatory Science (Clinical Trial Optional). The FDA and NIH share an interest in supporting research that could inform FDA's tobacco regulatory authorities. High-priority research encouraged by this NOFO is expected to provide additional scientific data to the research base to inform the regulation of tobacco products to protect public health. Although a vast and sound science base exists related to the Family Smoking Prevention and Tobacco Control Act (FSPTCA), Public Law 111-31, the NOFO will seek high-priority research that will provide additional science for the FDA to consider as it implements the FSPTCA. Awards will be administered by NIH using funds made available through FDA CTP and the FSPTCA .",
+  "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)"
+ },
  "grants-360621": {
   "agency": "National Institutes of Health",
   "alns": [
@@ -1396,6 +1436,57 @@
   "summary": "This Notice of Funding Opportunity (NOFO) invites applications for NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional). These Core Centers are part of an integrated program of biomedical and translational research supporting our cystic fibrosis, diabetes, nutrition, obesity, liver and digestive diseases research. They enhance multidisciplinary collaboration, rigor, reproducibility, replication and research cost efficiencies at institutions that already have a large established research base in one of the above focused areas within NIDDK's mission. They should also provide a rich mentoring environment for trainees and early-stage investigators. The P30 Centers accomplish their purpose by providing a Pilot and Feasibility Grant Program, a Scientific Catalyst Program, and importantly shared access to the services of Cores. Within a given P30 Center, the Scientific Catalyst Program, which works within the Administrative Core, supports activities that strengthen the Center's scientific community and advance its research mission. Activities may include research team building, investigator mentoring, seminars, workshops, visiting scientists, and scientific research series. The program is intended to foster multidisciplinary collaboration, attract new investigators, and engage investigators with expertise relevant to the Center's chronic disease research focus. The Core Services reflect the research needs of the Center and may include research consulta",
   "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)"
  },
+ "grants-363159": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.917"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "10,000,000",
+  "closeDate": "2027-01-25",
+  "eligibility": [
+   "State governments",
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": "75,000,000",
+  "floor": "0",
+  "id": "grants-363159",
+  "instrument": "Grant",
+  "number": "HRSA-27-077",
+  "numberOfAwards": "30",
+  "postedDate": "2026-12-10",
+  "sourceId": "363159",
+  "summary": "The purpose of this program is to provide funding to states/territories to prevent, reduce, or eliminate ADAP waiting lists or to address other ADAP shortfalls.",
+  "title": "AIDS Drug Assistance Program (ADAP) Emergency Relief Funds (ERF)"
+ },
+ "grants-363160": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.917"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "0",
+  "closeDate": "2027-02-08",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Special district governments"
+  ],
+  "estimatedFunding": "1,172,700,000",
+  "floor": "0",
+  "id": "grants-363160",
+  "instrument": "Grant",
+  "number": "HRSA-27-063",
+  "numberOfAwards": "54",
+  "postedDate": "2026-12-10",
+  "sourceId": "363160",
+  "summary": "The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.",
+  "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards"
+ },
  "grants-363222": {
   "agency": "Administration for Children and Families",
   "alns": [
@@ -1421,6 +1512,30 @@
   "sourceId": "363222",
   "summary": "The Office of Early Childhood Development (ECD) within the Administration for Children and Families (ACF) will be soliciting applications for the Fiscal Year 2027 Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants. Funds will support 5-year cooperative agreements between ACF and federally recognized Indian tribes (or a consortium of Indian tribes), tribal organizations, or urban Indian organizations interested in developing and implementing an evidence-based home visiting program serving expectant families and families with young children aged birth to kindergarten. Awards will support development and implementation of high-quality, culturally grounded, evidence-based home visiting services to American Indian and Alaska Native (AI/AN) children and families; implementation of performance measurement and continuous quality improvement systems; and development of early childhood systems. Home visiting programs are intended to promote outcomes such as improved maternal and prenatal health, infant health, and child health and development; reduced child maltreatment; improved parenting practices related to child development outcomes; improved school readiness; improved family socio-economic status; improved coordination of referrals to community resources and supports; and reduced incidence of injuries, crime, and domestic violence.",
   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants"
+ },
+ "grants-363275": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.917"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "0",
+  "closeDate": "2027-02-08",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "300,000",
+  "floor": "0",
+  "id": "grants-363275",
+  "instrument": "Grant",
+  "number": "HRSA-27-064",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-10",
+  "sourceId": "363275",
+  "summary": "The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.",
+  "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions"
  },
  "grants-363421": {
   "agency": "Health Resources and Services Administration",
@@ -1527,6 +1642,76 @@
   "sourceId": "363861",
   "summary": "The purpose of this NOFO is to support mechanistic research to understand how exposure to metals, metal-containing compounds, and their mixtures alters biological processes relevant to human health. Of particular interest are studies that elucidate the absorption, distribution, transport, cellular trafficking, biological interactions, and mechanisms of action of metals, including mechanisms through which metals may alter immune homeostasis, cross the placental barrier, or gain access to and affect the central nervous system. Studies may employ experimental models, new approach methodologies, computational approaches, or leverage human biospecimens where these approaches are used to address defined mechanistic hypotheses. In an effort to streamline the application process and sustain momentum in this critical research area, this NOFO supports both exploratory/developmental and standard research projects through a grant award instrument.",
   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)"
+ },
+ "grants-363971": {
+  "agency": "Administration for Community Living",
+  "alns": [
+   "93.433"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "250,000",
+  "closeDate": "2027-02-08",
+  "eligibility": [
+   "State governments",
+   "Special district governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Small businesses",
+   "City or township governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "For profit organizations other than small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "County governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": "245,000",
+  "id": "grants-363971",
+  "instrument": "Grant",
+  "number": "HHS-2027-ACL-NIDILRR-IFDV-0304",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-10",
+  "sourceId": "363971",
+  "summary": "The purpose of the Field Initiated Projects program is to generate new knowledge through research or to develop methods, products, procedures, or technologies -- to maximize the full inclusion and integration into society, employment, independent living, family/caregiver support, and economic and self-sufficiency of people with disabilities, especially people with disabilities who have the greatest support needs. In carrying out a development project under a Field Initiated Projects development grant, a grantee must use knowledge and understanding gained from research to create materials, devices, systems, methods, measures, techniques, tools, prototypes, processes, or intervention protocols that are beneficial to the target population of people with disabilities. Please note that this will be the funding opportunity for Field Initiated Projects development proposals. We will invite Field Initiated Projects research proposals under a separate announcement. NIDILRR plans to make 16 Field Initiated Projects awards. NIDILRR's Field Initiated Projects will include a combination of research applications and development applications, depending on the combined ranking of individual research and development applications by the peer review panel. Grants will have a 36-month project period, with three 12-month budget periods.",
+  "title": "Field Initiated Projects Program (Development)"
+ },
+ "grants-363972": {
+  "agency": "Administration for Community Living",
+  "alns": [
+   "93.433"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "250,000",
+  "closeDate": "2027-02-08",
+  "eligibility": [
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public and State controlled institutions of higher education",
+   "Small businesses",
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "Private institutions of higher education",
+   "County governments",
+   "State governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": "245,000",
+  "id": "grants-363972",
+  "instrument": "Grant",
+  "number": "HHS-2027-ACL-NIDILRR-IFRE-0303",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-10",
+  "sourceId": "363972",
+  "summary": "The purpose of the Field Initiated Projects program is to generate new knowledge through research or to develop methods, products, procedures, or technologies -- to maximize the full inclusion and integration into society, employment, independent living, family/caregiver support, and economic and self sufficiency of people with disabilities, especially people with disabilities who have the greatest support needs. In carrying out a research project under a Field Initiated Projects research grant, a grantee must identify one or more hypotheses or research questions and, based on the hypotheses or research questions identified, perform an intensive, systematic study directed toward producing (1) new scientific knowledge, or (2) better understanding of the subject, problem studied, or body of knowledge. Please note that this will be the funding opportunity for Field Initiated Projects Research proposals. We will invite Field Initiated Projects Development proposals under a separate announcement. NIDILRR plans to make 16 Field Initiated Projects awards. NIDILRR's Field Initiated Projects will include a combination of research applications and development applications, depending on the combined ranking of individual research and development applications by the peer review panel. Grants will have a 36-month project period, with three 12-month budget periods.",
+  "title": "Field Initiated Projects Program (Research)"
  },
  "grants-364241": {
   "agency": "Angela  Mellerson\nGrantor",
@@ -2073,5 +2258,149 @@
   "sourceId": "364361",
   "summary": "The 21 st Century Conservation Service Corps (21CSC) is a collaborative effort between the National Park Service (NPS) and youth conservation organizations to put America's youth and veterans to work protecting, restoring and enhancing America's great outdoors. Through the 21CSC, young people and veterans will accomplish meaningful work and gain important personal and professional skills while contributing to the public benefit. The 21CSC aims to engage young Americans and veterans in cost-effective service projects that protect public lands, promote natural and cultural resource stewardship, and build a skilled workforce. It offers training, living allowances, and pathways to employment through partnerships and hands-on experience.",
   "title": "21st Century Conservation Service Corps &ndash; National Youth and Veteran Cooperative Agreements"
+ },
+ "grants-364363": {
+  "agency": "National Endowment for the Arts",
+  "alns": [
+   "45.024"
+  ],
+  "categories": [
+   "Arts"
+  ],
+  "ceiling": "150,000",
+  "closeDate": "2027-02-11",
+  "eligibility": [
+   "Independent school districts",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "State governments",
+   "Special district governments",
+   "County governments",
+   "Private institutions of higher education",
+   "City or township governments"
+  ],
+  "estimatedFunding": "65,000,000",
+  "floor": "10,000",
+  "id": "grants-364363",
+  "instrument": "Grant",
+  "number": "2027NEA01GAP1",
+  "numberOfAwards": "2000",
+  "postedDate": "2026-12-10",
+  "sourceId": "364363",
+  "summary": "Grants for Arts Projects (GAP) provides project-based funding for organizations in the areas of Arts Education, Challenge America, Dance, Design & Our Town, Folk & Traditional Arts, Literary Arts, Local Arts Agencies, Museums, Music, Opera, Presenting & Multidisciplinary Works, Theater & Musical Theater, and Visual and Media Arts. Funded activities may include a wide range of arts projects described in the application guidelines. Awards require a 1:1 cost share. We welcome applications from first-time and returning applicants; from organizations serving rural, urban, suburban, and tribal communities of all sizes; and from organizations with a range of operating budgets. Eligible applicants include: nonprofit, tax-exempt 501(c)(3), U.S. organizations; units of state or local government; and federally recognized tribal communities or tribes. Funding in this category is not available for individuals, fiscally sponsored entities, commercial/for-profit enterprises, State Arts Agencies (SAA), or Regional Arts Organizations (RAO).",
+  "title": "NEA Grants for Arts Projects 1, FY 2028"
+ },
+ "grants-364364": {
+  "agency": "National Endowment for the Arts",
+  "alns": [
+   "45.024"
+  ],
+  "categories": [
+   "Arts"
+  ],
+  "ceiling": "100,000",
+  "closeDate": "2027-03-29",
+  "eligibility": [
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "State governments",
+   "Independent school districts",
+   "Special district governments",
+   "Private institutions of higher education"
+  ],
+  "estimatedFunding": "1,025,000",
+  "floor": "20,000",
+  "id": "grants-364364",
+  "instrument": "Grant",
+  "number": "2027NEA01RESEARCHGRANTS",
+  "numberOfAwards": "15",
+  "postedDate": "2026-12-10",
+  "sourceId": "364364",
+  "summary": "Research Grants in the Arts (RGA) support research studies that investigate the value and/or impact of the arts in American life. Applicants are encouraged to focus their project on one of three priority areas: Arts and Health, Arts and the Economy, or Arts and Education.",
+  "title": "NEA Research Grants in the Arts, FY 2028"
+ },
+ "grants-364365": {
+  "agency": "National Endowment for the Arts",
+  "alns": [
+   "45.024"
+  ],
+  "categories": [
+   "Arts"
+  ],
+  "ceiling": "300,000",
+  "closeDate": "2027-03-29",
+  "eligibility": [
+   "Independent school districts",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "State governments",
+   "Public and State controlled institutions of higher education",
+   "City or township governments",
+   "County governments",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": "1,200,000",
+  "floor": "100,000",
+  "id": "grants-364365",
+  "instrument": "Grant",
+  "number": "2027NEA01RESEARCHLABS",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-10",
+  "sourceId": "364365",
+  "summary": "The NEA Research Labs program funds long-term research agendas that include multiple empirical studies and the dissemination of various products or services for promoting public knowledge about the arts and their contributions to American life. Each Lab must include an interdisciplinary team of researchers, a technical working group, and an arts partner.",
+  "title": "NEA Research Labs, FY 2028"
+ },
+ "grants-364368": {
+  "agency": "SMART",
+  "alns": [
+   "16.750"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "1,000,000",
+  "closeDate": "2026-12-14",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "965,000",
+  "floor": "1",
+  "id": "grants-364368",
+  "instrument": "Cooperative Agreement",
+  "number": "O-SMART-2026-172841",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-10",
+  "sourceId": "364368",
+  "summary": "This is a notice of funding opportunity (NOFO) for the SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply. Through this funding opportunity, the SMART Office seeks to continue assisting jurisdictions in making their sex offender registration information available on NSOPW.gov and provide related technology tools to assist jurisdictions with registering and tracking sex offenders, share information about registered sex offenders with other jurisdictions, and provide community notification and information about registered sex offenders to the public.",
+  "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply"
+ },
+ "grants-364370": {
+  "agency": "SMART",
+  "alns": [
+   "16.840"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "2,187,462",
+  "closeDate": "2026-12-14",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "2,187,462",
+  "floor": "1",
+  "id": "grants-364370",
+  "instrument": "Grant",
+  "number": "O-SMART-2026-172840",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-10",
+  "sourceId": "364370",
+  "summary": "This is a notice of funding opportunity (NOFO) for the Office of Sex Offender Sentencing, Monitoring, Apprehending, Registering, and Tracking (SMART) fiscal year 2026 Invitation to Apply – Keep Young Athletes Safe Continuation. With this funding opportunity, the U.S Center for SafeSport (SafeSport) will continue to design and implement a program that aims to safeguard amateur athletes through the prevention of sexual, physical and emotional abuse in the athletic programs of the United States Olympic and Paralympic Committee (USOPC) and national governing bodies (NGB). Under the Keep Young Athletes Safe (KYAS) program, SafeSport will design and implement measures to protect young athletes through the development of educational materials, training programs and policies, and necessary tools to help prevent and address identified abuse. Additionally, SafeSport will continue to develop background screening policies for new and existing USOPC and NGB organizational staff, including coaches, instructors and volunteers, and oversee regular and random audits to ensure that, once implemented, the policies and procedures to prevent and identify amateur athlete abuse are followed correctly. The KYAS program requires reporting of any allegations of sexual and physical abuse, following applicable state and federal reporting requirements.",
+  "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation"
  }
 }

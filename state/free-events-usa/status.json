@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-10T10:50:11.803559+00:00",
+ "built_at": "2026-12-11T10:43:45.100188+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 2975,
+   "count": 2966,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 469,
+   "count": 327,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 188,
+   "count": 176,
    "state": "TX"
   },
   {
@@ -38,12 +38,12 @@
   },
   {
    "city": "Culpeper",
-   "count": 8,
+   "count": 7,
    "state": "VA"
   },
   {
    "city": "New York",
-   "count": 7,
+   "count": 5,
    "state": "NY"
   },
   {
@@ -53,44 +53,44 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 188,
-  "chicago-public-library": 2975,
-  "library-of-congress": 477,
-  "nyc-parks": 57
+  "austin-public-library": 176,
+  "chicago-public-library": 2966,
+  "library-of-congress": 334,
+  "nyc-parks": 55
  },
  "country": "US",
- "editorial_date": "2026-12-10",
- "event_count": 3697,
+ "editorial_date": "2026-12-11",
+ "event_count": 3531,
  "rejected": {
-  "cancelled": 5,
-  "duplicate": 6,
-  "past": 40
+  "cancelled": 7,
+  "duplicate": 5,
+  "past": 28
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 3000 upcoming rows from the open-data API.",
+   "detail": "Read 2991 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 2975,
+   "parsed": 2966,
    "status": "live"
   },
   {
-   "detail": "Read 591 rows. Kept those whose text says the event is free.",
+   "detail": "Read 580 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
    "parsed": 61,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (229 items).",
+   "detail": "Read the public RSS feed (205 items).",
    "id": "austin-public-library",
-   "parsed": 229,
+   "parsed": 205,
    "status": "live"
   },
   {
-   "detail": "HTTPError: HTTP Error 520: <none> Kept the previous upcoming rows from this source.",
+   "detail": "Read 354 event records across 11 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 0,
-   "status": "error"
+   "parsed": 339,
+   "status": "live"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",
