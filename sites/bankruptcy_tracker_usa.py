@@ -27,6 +27,12 @@ PETITION = re.compile(r"(voluntary petition|involuntary petition|petition for re
 STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming", "PR": "Puerto Rico", "GU": "Guam", "VI": "U.S. Virgin Islands", "MP": "Northern Mariana Islands"}
 
 
+# Courts whose CM/ECF host differs from the court id stored in the published index (the old id does not resolve),
+# and courts that publish no public RSS feed at all (404). Case ids keep the stored court id.
+HOST_ALIAS = {"arb": "areb", "nebraskab": "neb"}
+NO_FEED = {"txsb"}
+
+
 def _snapshot_index():
     with zipfile.ZipFile(core.ROOT / "zips" / "bankruptcy-tracker-usa.zip") as zf:
         return json.loads(zf.read("filings-index.json"))
@@ -52,9 +58,14 @@ def fetch(state: core.State):
     report = {"rss_ok": 0, "rss_failed": {}, "sec": 0, "new": 0}
     # ---- court RSS
     for cid, c in sorted(courts.items()):
-        url = f"https://ecf.{cid}.uscourts.gov/cgi-bin/rss_outside.pl"
+        if cid in NO_FEED:
+            continue
+        url = f"https://ecf.{HOST_ALIAS.get(cid, cid)}.uscourts.gov/cgi-bin/rss_outside.pl"
         try:
             raw = core.fetch(url, timeout=45, retries=1)
+            if not raw.strip():  # some courts return an empty body when they have no new entries
+                report["rss_ok"] += 1
+                continue
             root = ET.fromstring(raw)
         except Exception as e:
             report["rss_failed"][cid] = str(e)[-120:]

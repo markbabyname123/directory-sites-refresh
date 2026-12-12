@@ -4,7 +4,9 @@ name: Daily refresh (directory sites)
 # Pages runs from markbabyname123/civic-sites (directory-deploy.yml), which holds the Cloudflare token.
 on:
   schedule:
-    - cron: "5 9 * * *"     # 4:05 AM ET (EST) every day
+    - cron: "5 9 * * *"     # 4:05 AM ET (EST) every day: all 16 sites
+    # Business Bankruptcy Tracker only, every 3 hours (court RSS + SEC EDGAR are free and update all day)
+    - cron: "5 0,3,6,12,15,18,21 * * *"
   workflow_dispatch:
     inputs:
       sites:
@@ -16,6 +18,8 @@ permissions:
 concurrency: { group: directory-refresh, cancel-in-progress: false }
 env:
   GH_TOKEN: ${{ github.token }}
+  # manual runs use the input (blank = all 16); the extra 3-hourly schedule refreshes only the bankruptcy site
+  SITES_SEL: ${{ inputs.sites || ((github.event_name == 'schedule' && github.event.schedule != '5 9 * * *') && 'bankruptcy-tracker-usa' || '') }}
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -28,15 +32,15 @@ jobs:
       - name: Download the published snapshots
         run: |
           mkdir -p zips
-          SITES="${{ inputs.sites }}"; [ -z "$SITES" ] && SITES=$(python -c "import json;print(' '.join(json.load(open('sites.json'))))")
+          SITES="$SITES_SEL"; [ -z "$SITES" ] && SITES=$(python -c "import json;print(' '.join(json.load(open('sites.json'))))")
           for p in $SITES; do gh release download current -p "$p.zip" -D zips --clobber; done
           ls -la zips
       - name: Fetch public sources
         id: fetch
         continue-on-error: true
-        run: python run.py fetch ${{ inputs.sites }} --keep-going
+        run: python run.py fetch $SITES_SEL --keep-going
       - name: Rebuild sites
-        run: python run.py build ${{ inputs.sites }} --keep-going --package dist
+        run: python run.py build $SITES_SEL --keep-going --package dist
       - name: Publish new snapshots
         run: |
           LIST=""
