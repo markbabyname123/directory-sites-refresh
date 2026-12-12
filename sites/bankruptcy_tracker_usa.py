@@ -325,8 +325,17 @@ def _home(site, index, status):
             top = sorted(index, key=lambda r: r.get("sort_date") or "", reverse=True)[:n]
             new_rows = "".join(_row(tpl_row, r) for r in top)
             p2 = p2[: m.start(2)] + new_rows + p2[m.end(2):]
+    # the phone layout of the same table is a separate <ul class="space-y-3 md:hidden">: rebuild it too
+    # (it used to keep the Nov 30 rows while the desktop table was fresh)
+    m = re.search(r'(<ul class="space-y-3 md:hidden">)(.*?)(</ul>)', p2, re.S)
+    if m:
+        n = len(re.findall(r"<li\b", m.group(2)))
+        if n:
+            top = sorted(index, key=lambda r: r.get("sort_date") or "", reverse=True)[:n]
+            p2 = p2[: m.start(2)] + "".join(_li(r) for r in top) + p2[m.end(2):]
     p2 = _dataset_jsonld(p2, site, index, status)
     site.write("index.html", p2)
+    _feed_page(site, index, when)
 
 
 # ------------------------------------------------------------------ Dataset JSON-LD (homepage)
@@ -390,6 +399,55 @@ def _dataset_jsonld(page, site, index, status):
     if hits[0] == 0:
         out = out.replace("</head>", f'<script type="application/ld+json">{new_ld}</script></head>', 1)
     return out
+
+
+def _ch(r):
+    return f"Chapter {r['chapter']}" if r.get("chapter") else ("Receivership" if r.get("receivership") else "Not in source")
+
+
+def _li(r):
+    court = (f'{core.esc(r["district_name"])}<!-- --> · {core.esc(r["state"])}' if r.get("district_name")
+             else core.esc(r.get("state_name") or "Not in source"))
+    return ('<li class="rounded-md border border-border bg-card p-3">'
+            f'<a class="font-heading text-lg leading-tight text-primary" href="/filings/{r["id"]}/">{core.esc(r["debtor"])}</a>'
+            f'<p class="mt-1 text-sm">{core.esc(_ch(r))}</p><p class="text-sm text-muted-foreground">{court}</p>'
+            f'<p class="mt-1 text-sm"><span class="num">{core.esc(_fmt(r["sort_date"]))}</span><span class="text-muted-foreground"> · <!-- -->{core.esc(r["date_label"])}</span>'
+            f'<span class="num"> · <!-- -->{core.esc(r.get("case_number") or "—")}</span></p>'
+            f'<p class="text-xs text-muted-foreground">{core.esc(r["source_label"])}</p></li>')
+
+
+def _feed_page(site, index, when):
+    """Rebuild /feed/ (records grouped by day, newest first). It was a Nov 30 snapshot that nothing refreshed."""
+    if not site.exists("feed/index.html"):
+        return
+    page = core.strip_next_runtime(site.read("feed/index.html"))
+    first = page.find('<section class="mt-8">')
+    last = page.rfind("</section>")
+    if first < 0 or last < first:
+        return
+    old = page[first:last + len("</section>")]
+    days_old = re.findall(r"<h2[^>]*>([A-Z][a-z]{2} \d{1,2}, \d{4})</h2>", old)
+    if not days_old:
+        return
+    cutoff = min(datetime.strptime(d, "%b %d, %Y").date().isoformat() for d in days_old)
+    by_day = {}
+    for r in index:
+        if r.get("sort_date") and r["sort_date"] >= cutoff:
+            by_day.setdefault(r["sort_date"], []).append(r)
+    head = ('<thead class="bg-muted text-xs tracking-wide text-muted-foreground uppercase"><tr>' + "".join(
+        f'<th class="px-3 py-2 font-medium">{h}</th>' for h in ("Debtor", "Chapter", "Court", "Date", "Case", "Source")) + "</tr></thead>")
+    out = []
+    for d in sorted(by_day, reverse=True):
+        allrows = by_day[d]
+        rows = allrows[:40]  # same 40-per-day cap the page always had; the heading shows the full day count
+        out.append(f'<section class="mt-8"><h2 class="font-heading text-2xl">{core.esc(_fmt(d))}</h2>'
+                   f'<p class="mb-3 text-sm text-muted-foreground">{len(allrows):,}<!-- --> records</p>'
+                   '<div class="hidden overflow-x-auto rounded-md border border-border md:block"><table class="w-full border-collapse text-left text-sm">'
+                   f'<caption class="sr-only">Bankruptcy records</caption>{head}<tbody>' + "".join(_row("", r) for r in rows)
+                   + '</tbody></table></div><ul class="space-y-3 md:hidden">' + "".join(_li(r) for r in rows) + "</ul></section>")
+    new_page = page[:first] + "".join(out) + page[last + len("</section>"):]
+    new_page = re.sub(r"refreshed \d{4}-\d\d-\d\dT[0-9:.+-]+", "refreshed " + when.replace(microsecond=0).isoformat(), new_page, count=1)
+    site.write("feed/index.html", new_page)
 
 
 def _row(tpl, r):

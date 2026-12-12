@@ -5,8 +5,6 @@ name: Daily refresh (directory sites)
 on:
   schedule:
     - cron: "5 9 * * *"     # 4:05 AM ET (EST) every day: all 16 sites
-    # Business Bankruptcy Tracker only, every 3 hours (court RSS + SEC EDGAR are free and update all day)
-    - cron: "5 0,3,6,12,15,18,21 * * *"
   workflow_dispatch:
     inputs:
       sites:
