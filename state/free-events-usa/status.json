@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-11T10:43:45.100188+00:00",
+ "built_at": "2026-12-12T10:22:41.071997+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 2966,
+   "count": 3080,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 327,
+   "count": 321,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 176,
+   "count": 165,
    "state": "TX"
   },
   {
@@ -27,18 +27,18 @@
    "state": "NY"
   },
   {
-   "city": "Bronx",
-   "count": 9,
-   "state": "NY"
-  },
-  {
    "city": "Brooklyn",
    "count": 9,
    "state": "NY"
   },
   {
-   "city": "Culpeper",
+   "city": "Bronx",
    "count": 7,
+   "state": "NY"
+  },
+  {
+   "city": "Culpeper",
+   "count": 6,
    "state": "VA"
   },
   {
@@ -53,25 +53,25 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 176,
-  "chicago-public-library": 2966,
-  "library-of-congress": 334,
-  "nyc-parks": 55
+  "austin-public-library": 165,
+  "chicago-public-library": 3080,
+  "library-of-congress": 327,
+  "nyc-parks": 53
  },
  "country": "US",
- "editorial_date": "2026-12-11",
- "event_count": 3531,
+ "editorial_date": "2026-12-12",
+ "event_count": 3625,
  "rejected": {
-  "cancelled": 7,
+  "cancelled": 5,
   "duplicate": 5,
-  "past": 28
+  "past": 14
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 2991 upcoming rows from the open-data API.",
+   "detail": "Read 3105 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 2966,
+   "parsed": 3080,
    "status": "live"
   },
   {
@@ -81,16 +81,16 @@
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (205 items).",
+   "detail": "Read the public RSS feed (174 items).",
    "id": "austin-public-library",
-   "parsed": 205,
+   "parsed": 174,
    "status": "live"
   },
   {
-   "detail": "Read 354 event records across 11 requests, waiting 5 seconds between them.",
+   "detail": "HTTPError: HTTP Error 525: <none> Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
-   "parsed": 339,
-   "status": "live"
+   "parsed": 0,
+   "status": "error"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",

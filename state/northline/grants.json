@@ -330,6 +330,44 @@
   "summary": "The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the United States Food and Drug Administration (FDA) Center for Tobacco Products (CTP) are issuing a Notice of Funding Opportunity (NOFO) soliciting R01 applications for High-Priority Research Projects in Tobacco Regulatory Science (Clinical Trial Optional). The FDA and NIH share an interest in supporting research that could inform FDA's tobacco regulatory authorities. High-priority research encouraged by this NOFO is expected to provide additional scientific data to the research base to inform the regulation of tobacco products to protect public health. Although a vast and sound science base exists related to the Family Smoking Prevention and Tobacco Control Act (FSPTCA), Public Law 111-31, the NOFO will seek high-priority research that will provide additional science for the FDA to consider as it implements the FSPTCA. Awards will be administered by NIH using funds made available through FDA CTP and the FSPTCA .",
   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)"
  },
+ "grants-360582": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.HDT"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-06-01",
+  "eligibility": [
+   "State governments",
+   "Small businesses",
+   "Special district governments",
+   "Public housing authorities/Indian housing authorities",
+   "Independent school districts",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Public and State controlled institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal governments (Federally recognized)",
+   "Private institutions of higher education",
+   "For profit organizations other than small businesses",
+   "County governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "600,000",
+  "floor": null,
+  "id": "grants-360582",
+  "instrument": "Grant",
+  "number": "RFA-HD-28-007",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-11",
+  "sourceId": "360582",
+  "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support a repository for datasets produced through support from the Population Dynamics Branch (PDB) and, as resources allow, other NICHD extramural components. This repository will provide archiving, curation, and dissemination services that are not available through other repositories used by NICHD-funded researchers, such as the NICHD Data and Specimen Hub (DASH), and it will offer data archiving and dissemination services to facilitate best practices in data management and sharing (DMS) as well as compliance with NIH DMS policies. This repository houses unique data from qualitative studies, unstructured data sources, and studies of sensitive topics.",
+  "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)"
+ },
  "grants-360621": {
   "agency": "National Institutes of Health",
   "alns": [
@@ -543,6 +581,120 @@
   "sourceId": "361205",
   "summary": "The NIH BRAIN Initiative's Brain Behavior Quantification and Synchronization (BBQS) Program is seeking applications proposing transdisciplinary whole-organism research that will lead to a more sophisticated understanding of how the brain functions to guide complex behavior in natural settings. The purpose of this funding opportunity is to support the development and validation of: (1) new approaches for synchronized, real-time collection of high-resolution behavioral, physiological (including brain activity), and environmental data from subjects behaving freely in naturalistic settings; and (2) new computational and theoretical models revealing how cognitive, physiological (including neural), and biomechanical processes interact as a system to produce behavior that is responsive to the organism's environment. This opportunity is intended to fund basic research involving human participants and/or non-human animals. Research including participants with psychiatric, neurological, or other diagnoses, or using disease-relevant animal models, will be supported when the goal is to understand fundamental behavioral processes across a range of biological contexts.",
   "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)"
+ },
+ "grants-361281": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.LM2"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "750,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Private institutions of higher education",
+   "County governments",
+   "Small businesses",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public housing authorities/Indian housing authorities",
+   "Independent school districts",
+   "Special district governments",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": "750,000",
+  "floor": null,
+  "id": "grants-361281",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-LM-28-004",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-11",
+  "sourceId": "361281",
+  "summary": "The purpose of this funding opportunity is to solicit applications for the Network Training Center (NTC) of the Network of the National Library of Medicine (NNLM). The NTC will provide national leadership in training and professional development to advance the knowledge and skills of librarians, information specialists, researchers, and other members of the NNLM in effectively accessing, using, and promoting NLM and NIH resources. In coordination with the National Library of Medicine (NLM), the Network Coordinating Center (NCC), and the Regional Medical Libraries (RMLs), the NTC will design, deliver, and evaluate high-quality training programs that support the Network's strategic priorities, including strengthening the health information workforce, increasing awareness and engagement with NIH programs, and enhancing the capacity of NNLM members and partners to serve their communities. Through innovative, accessible, and responsive training initiatives, the NTC will help ensure that health professionals, researchers, and information specialists nationwide are equipped to meet evolving health information and data needs.",
+  "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)"
+ },
+ "grants-361282": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.LM2"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "1,500,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "Small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments",
+   "For profit organizations other than small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "State governments",
+   "County governments",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Independent school districts",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "City or township governments"
+  ],
+  "estimatedFunding": "1,500,000",
+  "floor": null,
+  "id": "grants-361282",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-LM-28-003",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-11",
+  "sourceId": "361282",
+  "summary": "The purpose of this funding opportunity is to solicit applications for the Network Coordinating Center (NCC) for the Network of the National Library of Medicine (NNLM). The NCC will provide national leadership, coordination, administration, communication, and evaluation for the NNLM, ensuring alignment with the strategic priorities of the National Library of Medicine (NLM) and the broader National Institutes of Health (NIH). As the central coordinating body, the NCC will design and implement transparent and efficient systems to oversee network operations; manage network-wide evaluation, and maintain internal and public-facing communication platforms. Working closely with the seven Regional Medical Libraries and the Network Training Center, the NCC will ensure that the goals of the NNLM are achieved through coordinated planning, oversight, and collaboration. In doing so, the NCC will promote alignment across network activities, strengthen engagement with NIH programs, and advance awareness and use of NLM resources.",
+  "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)"
+ },
+ "grants-361284": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.LM2"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "600,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "For profit organizations other than small businesses",
+   "City or township governments",
+   "Public and State controlled institutions of higher education",
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Special district governments",
+   "Public housing authorities/Indian housing authorities",
+   "Private institutions of higher education",
+   "Small businesses",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Independent school districts",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Native American tribal governments (Federally recognized)"
+  ],
+  "estimatedFunding": "4,200,000",
+  "floor": null,
+  "id": "grants-361284",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-LM-28-002",
+  "numberOfAwards": "7",
+  "postedDate": "2026-12-11",
+  "sourceId": "361284",
+  "summary": "The purpose of this funding opportunity is to solicit applications for Regional Medical Libraries (RMLs) of the Network of the National Library of Medicine (NNLM). Under a cooperative agreement, each RML will serve as a regional hub to advance the mission of the National Library of Medicine (NLM) and the National Institutes of Health (NIH) by promoting access to and effective use of biomedical and health information and data. In coordination with NLM, the Network Coordinating Center (NCC), and the Network Training Center (NTC), RMLs will build and sustain active membership; develop strategic partnerships with libraries, researchers, health and community organizations; and implement outreach and training activities responsive to regional needs. RMLs will promote awareness and use of NLM and NIH resources and NIH-funded research, including opportunities for participation in clinical studies. RMLs will also support health information and data literacy, contribute to network-wide evaluation through common metrics, and collaborate on projects that advance NNLM priorities, strengthening regional engagement with NLM- and NIH-supported resources and research opportunities.",
+  "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)"
  },
  "grants-361369": {
   "agency": "National Institutes of Health",
@@ -1360,6 +1512,72 @@
   "summary": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)"
  },
+ "grants-362731": {
+  "agency": "Centers for Disease Control - NCHHSTP",
+  "alns": [
+   "93.270"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "0",
+  "closeDate": "2027-02-16",
+  "eligibility": [
+   "City or township governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "County governments",
+   "Special district governments",
+   "State governments"
+  ],
+  "estimatedFunding": "450,000,000",
+  "floor": "0",
+  "id": "grants-362731",
+  "instrument": "Cooperative Agreement",
+  "number": "CDC-RFA-PS-27-0009",
+  "numberOfAwards": "60",
+  "postedDate": "2026-12-11",
+  "sourceId": "362731",
+  "summary": "This NOFO supports integrated viral hepatitis surveillance and prevention programs in states, territories, and large cities in the United States. Key strategies include viral hepatitis outbreak response and surveillance for hepatitis A, acute and chronic hepatitis B, and acute, chronic, and perinatal hepatitis C. Surveillance activities include developing and utilizing disease registries, conducting data matching, generating data summaries, utilizing data to monitor program progress and inform program activities and to enhance case investigations for data-to-care opportunities, and strengthening health department infrastructure to expand surveillance capacity. Prevention activities include supporting viral hepatitis elimination planning, partnerships, and coordination in high-impact and healthcare settings, increasing hepatitis B and hepatitis C testing, treatment, and service integration in high-impact settings, and developing perinatal hepatitis C programs. Expected outcomes include improved surveillance and reporting of viral hepatitis, improved strategic planning and partner collaboration in viral hepatitis elimination, and expanded access to viral hepatitis prevention, diagnosis, and treatment in high-impact settings. This multi-component NOFO includes two required components and two optional components: Component 1: Outbreak Response and Surveillance (Required) Component 2: Planning, Partnerships, and Promotion (Required) Component 3: Testing, Treatment, and Prevention ",
+  "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)"
+ },
+ "grants-362950": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.8RP"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-05-28",
+  "eligibility": [
+   "City or township governments",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Independent school districts",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Small businesses",
+   "County governments",
+   "Public and State controlled institutions of higher education",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "Special district governments",
+   "Public housing authorities/Indian housing authorities"
+  ],
+  "estimatedFunding": "8,010,000",
+  "floor": null,
+  "id": "grants-362950",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AI-28-007",
+  "numberOfAwards": "7",
+  "postedDate": "2026-12-11",
+  "sourceId": "362950",
+  "summary": "The purpose of this notice of funding opportunity (NOFO) is to support Centers as part of the Childhood Asthma in Urban Settings Clinical Research Network. This network designs and conducts multi-site clinical studies and trials aimed at developing effective interventions or asthma prevention strategies for children living in low-income urban settings who experience a disproportionately high asthma burden.",
+  "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)"
+ },
  "grants-362957": {
   "agency": "National Institutes of Health",
   "alns": [
@@ -1486,6 +1704,30 @@
   "sourceId": "363160",
   "summary": "The purpose of this program is to provide funding to states and territories to develop and/or enhance access to a comprehensive system of high-quality HIV care and treatment for low-income people with HIV.",
   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards"
+ },
+ "grants-363217": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.2NC"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2027-01-29",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "3,000,000",
+  "floor": null,
+  "id": "grants-363217",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-MD-27-001",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-11",
+  "sourceId": "363217",
+  "summary": "The purpose of this Notice of Funding Opportunity (NOFO) is to support research that addresses the prevention, diagnosis, and treatment of cancers among American Indians and Alaska Natives (AI/AN), particularly those living in rural communities. The research objectives target overall cancer incidence and mortality, with the goal of making findings applicable and impactful in improving cancer outcomes in AI/AN patients and their families.",
+  "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)"
  },
  "grants-363222": {
   "agency": "Administration for Children and Families",
@@ -2402,5 +2644,133 @@
   "sourceId": "364370",
   "summary": "This is a notice of funding opportunity (NOFO) for the Office of Sex Offender Sentencing, Monitoring, Apprehending, Registering, and Tracking (SMART) fiscal year 2026 Invitation to Apply – Keep Young Athletes Safe Continuation. With this funding opportunity, the U.S Center for SafeSport (SafeSport) will continue to design and implement a program that aims to safeguard amateur athletes through the prevention of sexual, physical and emotional abuse in the athletic programs of the United States Olympic and Paralympic Committee (USOPC) and national governing bodies (NGB). Under the Keep Young Athletes Safe (KYAS) program, SafeSport will design and implement measures to protect young athletes through the development of educational materials, training programs and policies, and necessary tools to help prevent and address identified abuse. Additionally, SafeSport will continue to develop background screening policies for new and existing USOPC and NGB organizational staff, including coaches, instructors and volunteers, and oversee regular and random audits to ensure that, once implemented, the policies and procedures to prevent and identify amateur athlete abuse are followed correctly. The KYAS program requires reporting of any allegations of sexual and physical abuse, following applicable state and federal reporting requirements.",
   "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation"
+ },
+ "grants-364375": {
+  "agency": "Bureau of Justice Assistance",
+  "alns": [
+   "16.076"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "3,000,000",
+  "closeDate": "2027-01-06",
+  "eligibility": [
+   "County governments",
+   "State governments",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364375",
+  "instrument": "Cooperative Agreement",
+  "number": "O-BJA-2026-172838",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-11",
+  "sourceId": "364375",
+  "summary": "This is a notice of funding opportunity (NOFO) for the OJP FY 2026 Special Attorneys Program. This program will support state, local, Tribal, and territorial prosecuting agencies to assign or hire qualified prosecutors to serve full-time or part-time (on a case-by-case basis) as Special Attorneys under the direction of the National Fraud Enforcement Division or the Criminal Division, or to serve as Special Assistant United States Attorneys (SAUSAs) within a United States Attorney’s Office. Funds under this program can also be used to hire criminal investigators, as well as analysts, forensic accountants, and other staff who help with collection or analysis of law enforcement investigative information, to provide further investigative support. These “cross-designated” prosecutors, criminal investigators, and other investigative support staff will remain employees of their home agencies but will investigate and prosecute assigned fraud and other crimes committed by aliens within the United States (hereafter referred to as “criminal aliens”) for the duration of their appointment under this program. Cross-designated prosecutors, criminal investigators, and other investigative support staff may also be assigned cases involving drug or human trafficking committed within the United States. The National Fraud Enforcement Division, Criminal Division, and United States Attorney’s Offices will coordinate with selected prosecutor offices on a case-by-case basis to address logistics and a",
+  "title": "OJP FY 2026 Special Attorneys Program Round 13"
+ },
+ "grants-364376": {
+  "agency": "Johnita S Glover\nTransportation Program Analyst",
+  "alns": [
+   "20.530"
+  ],
+  "categories": [
+   "Transportation"
+  ],
+  "ceiling": "1,308,435",
+  "closeDate": "2027-02-09",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal governments (Federally recognized)",
+   "State governments"
+  ],
+  "estimatedFunding": "3,925,305",
+  "floor": "1,000,000",
+  "id": "grants-364376",
+  "instrument": "Cooperative Agreement",
+  "number": "FTA-2026-013-TRI-AIM",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-11",
+  "sourceId": "364376",
+  "summary": "The Federal Transit Administration (FTA) announces the opportunity to apply for $3.9 million in Fiscal Year (FY) 2026 Section 5312 Discretionary Research Program funds (Catalog of Federal Domestic Assistance #20.530) authorized for competitively selected public transit research projects. As required by Federal public transportation law and subject to appropriations, funds will be awarded competitively to designated recipients or eligible direct recipients of Section 5312 discretionary research funds to assist in researching and demonstrating emerging technologies, practices, and solutions, and evaluate their potential to enhance travelers’ mobility, inform mobility choices, promote innovative financing for transit, advance novel transit service delivery models, and generate new resilient, sustainable revenues for transit operations.",
+  "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program"
+ },
+ "grants-364378": {
+  "agency": "Dannell Brown\nGrants Specialist",
+  "alns": [
+   "66.466"
+  ],
+  "categories": [
+   "Environment"
+  ],
+  "ceiling": "740,000",
+  "closeDate": "2027-02-05",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "740,000",
+  "floor": null,
+  "id": "grants-364378",
+  "instrument": "Cooperative Agreement",
+  "number": "EPA-R3-CBP-26-04",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-11",
+  "sourceId": "364378",
+  "summary": "The U.S. Environmental Protection Agency’s (EPA) Chesapeake Bay Program Office (CBPO) is announcing a Notice of Funding Opportunity (NOFO) to conduct the annual aerial survey of submerged aquatic vegetation (SAV), which refers to underwater grasses, for the 2027 and 2028 survey seasons. Conducted since 1984, the annual SAV survey is one of the longest standing measures of ecological health of the Chesapeake Bay. Data collected through the annual SAV aerial survey are critical to tracking progress toward meeting the Chesapeake Bay Program partnership’s goal of achieving and sustaining 196,600 acres of SAV Bay-wide. The recipient of this award will conduct the annual aerial survey, perform image interpretation and mapping of distribution and abundance of SAV throughout the Chesapeake Bay and its tidal tributaries, and provide a comprehensive analysis of long-term trends in SAV bed spatial distribution, density, and species diversity. The targeted audience for this funding opportunity is eligible entities capable of providing the required technical, scientific, and coordination support necessary to perform the annual survey and subsequent data analysis in accordance with the requirements set forth by the Chesapeake Bay Program partnership’s SAV Workgroup.",
+  "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey"
+ },
+ "grants-364380": {
+  "agency": "Geological Survey",
+  "alns": [
+   "15.805"
+  ],
+  "categories": [
+   "Natural Resources"
+  ],
+  "ceiling": "309,000",
+  "closeDate": "2027-02-03",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "2,775,000",
+  "floor": "0",
+  "id": "grants-364380",
+  "instrument": "Grant",
+  "number": "G27AS00172",
+  "numberOfAwards": "9",
+  "postedDate": "2026-12-11",
+  "sourceId": "364380",
+  "summary": "This Program Announcement is issued under the provisions of section 104 of the Water Resources Research Act of 1984 (Public Law 98-242), as amended by Public Laws 101-397, 104-147, 106-374, 109-471, and 117–58. Section 104 of the Water Resources Research Act directs the Secretary of the Interior to administer program grants to Institutes established under the provisions of section 104(a) of the Act. Water Resources Research Institutes have been established in each of the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, and Guam. The Institute in Guam also serves the Federated States of Micronesia and the Commonwealth of the Northern Mariana Islands. The Institute in Hawaii also serves American Samoa. The addresses of the 54 Institutes are available at https://water.usgs.gov/wrri/index.php . Responsibility for administration of the Water Resources Research Act Program has been delegated to the U.S. Geological Survey (USGS).",
+  "title": "WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL COMPETITIVE GRANTS (PER &ndash; AND POLYFLUOROALKYL SUBSTANCES (PFAS))"
+ },
+ "grants-364383": {
+  "agency": "Nicola R Bell\nGrantor",
+  "alns": [
+   "11.420"
+  ],
+  "categories": [
+   "Environment",
+   "Natural Resources",
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "3,000,000",
+  "closeDate": "2027-02-12",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "8,500,000",
+  "floor": "500,000",
+  "id": "grants-364383",
+  "instrument": "Grant",
+  "number": "NOAA-NOS-OCM-2027-35150",
+  "numberOfAwards": "20",
+  "postedDate": "2026-12-11",
+  "sourceId": "364383",
+  "summary": "The National Estuarine Research Reserve System (NERRS) consists of estuarine areas of the United States and its territories designated and managed for research and educational purposes (Reserve) as specified in 15 C.F.R. Part 921. By funding Reserve lead agencies and universities to conduct land acquisition and construction projects that support the NERRS mission, NOAA will strengthen protection of key land and water areas, enhance long-term protection of Reserve areas for research and education, and provide for facility and exhibit construction activities that meet the highest sustainable design standards possible. Each Reserve was designated to ensure its effectiveness as a conservation unit and as a site for long-term research and monitoring. In maintaining their effectiveness, the Reserves may find it necessary to expand their boundaries through strategically planned land acquisitions and/or to develop or enhance their reserve facilities, including their in-situ monitoring infrastructure, to meet the demands of research, monitoring, and education program objectives. NOAA anticipates approximately $8.5 million in Fiscal Year 2027 will be available to designated lead Reserve agencies or universities in coastal states. NOAA anticipates funding between 5-20 construction, acquisition, and/or planning & design projects. Project periods are expected to range from 12–36 months. Complex construction projects may request extended project periods, but the cumulative must not exceed ",
+  "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027"
  }
 }

@@ -1,10 +1,5 @@
 {
  "days": {
-  "2026-12-09": [
-   "/new-grants/",
-   "/opportunities/grants-364297/",
-   "/opportunities/sam-af80434d125142d2b70a077b2905d0e2/"
-  ],
   "2026-12-10": [
    "/new-grants/",
    "/opportunities/grants-363421/",
@@ -31,6 +26,26 @@
    "/opportunities/grants-364365/",
    "/opportunities/grants-364368/",
    "/opportunities/grants-364370/"
+  ],
+  "2026-12-12": [
+   "/new-grants/",
+   "/opportunities/grants-360582/",
+   "/opportunities/grants-361281/",
+   "/opportunities/grants-361282/",
+   "/opportunities/grants-361284/",
+   "/opportunities/grants-362731/",
+   "/opportunities/grants-362950/",
+   "/opportunities/grants-363217/",
+   "/opportunities/grants-364375/",
+   "/opportunities/grants-364376/",
+   "/opportunities/grants-364378/",
+   "/opportunities/grants-364380/",
+   "/opportunities/grants-364383/",
+   "/opportunities/sam-011e4732696c4a5c8da4e63b023255a8/",
+   "/opportunities/sam-17878c50e7734edf9371b6c03f867aa5/",
+   "/opportunities/sam-89cd1baa6d9e432bad2379e941eb9028/",
+   "/opportunities/sam-cd2dc3bddd2947348e4db0b049f17d56/",
+   "/opportunities/sam-e40b5c3f90c0499d8b2a1fbc464cd58e/"
   ]
  }
 }

@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-12T06:40:25+00:00",
- "new": 110,
+ "checked": "2026-12-12T10:20:22+00:00",
+ "new": 0,
  "rss_failed": {
   "gamb": "https://ecf.gamb.uscourts.gov/cgi-bin/rss_outside.pl: Remote end closed connection without response"
  },
  "rss_ok": 81,
- "sec": 1
+ "sec": 0
 }
