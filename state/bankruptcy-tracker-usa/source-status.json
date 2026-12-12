@@ -1,13 +1,9 @@
 {
- "checked": "2026-12-11T10:42:51+00:00",
- "new": 153,
+ "checked": "2026-12-12T06:40:25+00:00",
+ "new": 110,
  "rss_failed": {
-  "arb": "https://ecf.arb.uscourts.gov/cgi-bin/rss_outside.pl: <urlopen error [Errno -2] Name or service not known>",
-  "nceb": "no element found: line 1, column 0",
-  "nebraskab": "https://ecf.nebraskab.uscourts.gov/cgi-bin/rss_outside.pl: <urlopen error [Errno -2] Name or service not known>",
-  "nyeb": "no element found: line 1, column 0",
-  "txsb": "https://ecf.txsb.uscourts.gov/cgi-bin/rss_outside.pl: HTTP Error 404: Not Found"
+  "gamb": "https://ecf.gamb.uscourts.gov/cgi-bin/rss_outside.pl: Remote end closed connection without response"
  },
- "rss_ok": 78,
+ "rss_ok": 81,
  "sec": 1
 }
