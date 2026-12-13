@@ -24,6 +24,11 @@
    "apy": "3.01%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.01%",
+   "page": "ok",
+   "seen": true
   }
  },
  "ally-money-market": {
@@ -48,6 +53,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "3.20%",
    "page": "ok",
    "seen": true
@@ -78,6 +88,11 @@
    "apy": "3.20%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
   }
  },
  "bankunited-cd-12": {
@@ -102,6 +117,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "4.30%",
    "page": "ok",
    "seen": false
@@ -132,6 +152,11 @@
    "apy": "1.00%",
    "page": "robots_blocked",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "1.00%",
+   "page": "robots_blocked",
+   "seen": false
   }
  },
  "climatefirst-impact-checking": {
@@ -156,6 +181,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "3.26%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "3.26%",
    "page": "ok",
    "seen": true
@@ -186,6 +216,11 @@
    "apy": "0.50%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "0.50%",
+   "page": "ok",
+   "seen": true
   }
  },
  "customers-yield-shield": {
@@ -210,6 +245,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "3.63%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "3.63%",
    "page": "ok",
    "seen": false
@@ -240,6 +280,11 @@
    "apy": "5.00%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "5.00%",
+   "page": "ok",
+   "seen": true
   }
  },
  "everbank-performance-cd-13": {
@@ -264,6 +309,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.30%",
    "page": "ok",
    "seen": true
@@ -294,6 +344,11 @@
    "apy": "4.20%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.20%",
+   "page": "ok",
+   "seen": true
   }
  },
  "flagstar-cd-12": {
@@ -318,6 +373,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "4.30%",
    "page": "ok",
    "seen": false
@@ -348,6 +408,11 @@
    "apy": "4.20%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.20%",
+   "page": "ok",
+   "seen": true
   }
  },
  "happen-savings-standard": {
@@ -372,6 +437,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "3.00%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "3.00%",
    "page": "ok",
    "seen": true
@@ -402,6 +472,11 @@
    "apy": "4.50%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "4.50%",
+   "page": "ok",
+   "seen": false
   }
  },
  "marcus-cd-18": {
@@ -426,6 +501,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.60%",
    "page": "ok",
    "seen": true
@@ -456,6 +536,11 @@
    "apy": "4.60%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
   }
  },
  "marcus-cd-36": {
@@ -480,6 +565,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.60%",
    "page": "ok",
    "seen": true
@@ -510,6 +600,11 @@
    "apy": "4.60%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
   }
  },
  "marcus-cd-6": {
@@ -534,6 +629,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.00%",
    "page": "ok",
    "seen": true
@@ -564,6 +664,11 @@
    "apy": "4.60%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
   }
  },
  "marcus-cd-72": {
@@ -588,6 +693,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.60%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.60%",
    "page": "ok",
    "seen": true
@@ -618,6 +728,11 @@
    "apy": "4.30%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.30%",
+   "page": "ok",
+   "seen": true
   }
  },
  "marcus-no-penalty-cd-11": {
@@ -642,6 +757,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.00%",
    "page": "ok",
    "seen": true
@@ -672,6 +792,11 @@
    "apy": "3.80%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.80%",
+   "page": "ok",
+   "seen": true
   }
  },
  "marcus-no-penalty-cd-7": {
@@ -696,6 +821,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "3.75%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "3.75%",
    "page": "ok",
    "seen": true
@@ -726,6 +856,11 @@
    "apy": "3.50%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "3.50%",
+   "page": "ok",
+   "seen": false
   }
  },
  "marcus-rate-bump-cd-20": {
@@ -750,6 +885,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.35%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.35%",
    "page": "ok",
    "seen": true
@@ -780,6 +920,11 @@
    "apy": "1.00%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "1.00%",
+   "page": "ok",
+   "seen": true
   }
  },
  "navy-basic-savings": {
@@ -804,6 +949,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "0.25%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "0.25%",
    "page": "ok",
    "seen": true
@@ -834,6 +984,11 @@
    "apy": "4.50%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "4.50%",
+   "page": "ok",
+   "seen": false
   }
  },
  "sallie-cd-12": {
@@ -858,6 +1013,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.65%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.65%",
    "page": "ok",
    "seen": true
@@ -888,6 +1048,11 @@
    "apy": "4.65%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.65%",
+   "page": "ok",
+   "seen": true
   }
  },
  "sallie-cd-15": {
@@ -912,6 +1077,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.85%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.85%",
    "page": "ok",
    "seen": true
@@ -942,6 +1112,11 @@
    "apy": "4.85%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "4.85%",
+   "page": "ok",
+   "seen": true
   }
  },
  "sallie-cd-24": {
@@ -966,6 +1141,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "4.70%",
    "page": "ok",
    "seen": false
@@ -996,6 +1176,11 @@
    "apy": "4.70%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
   }
  },
  "sallie-cd-36": {
@@ -1020,6 +1205,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "4.75%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "4.75%",
    "page": "ok",
    "seen": false
@@ -1050,6 +1240,11 @@
    "apy": "3.20%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
   }
  },
  "sallie-cd-60": {
@@ -1074,6 +1269,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "5.00%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "5.00%",
    "page": "ok",
    "seen": true
@@ -1104,6 +1304,11 @@
    "apy": "3.20%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.20%",
+   "page": "ok",
+   "seen": true
   }
  },
  "sallie-hysa": {
@@ -1128,6 +1333,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.00%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.00%",
    "page": "ok",
    "seen": true
@@ -1158,6 +1368,11 @@
    "apy": "3.60%",
    "page": "ok",
    "seen": true
+  },
+  "2026-12-13": {
+   "apy": "3.60%",
+   "page": "ok",
+   "seen": true
   }
  },
  "sofi-apy-boost-promo": {
@@ -1182,6 +1397,11 @@
    "seen": true
   },
   "2026-12-12": {
+   "apy": "4.40%",
+   "page": "ok",
+   "seen": true
+  },
+  "2026-12-13": {
    "apy": "4.40%",
    "page": "ok",
    "seen": true
@@ -1212,6 +1432,11 @@
    "apy": "0.50%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "0.50%",
+   "page": "ok",
+   "seen": false
   }
  },
  "sofi-plus-savings": {
@@ -1236,6 +1461,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "4.70%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "4.70%",
    "page": "ok",
    "seen": false
@@ -1266,6 +1496,11 @@
    "apy": "3.30%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "3.30%",
+   "page": "ok",
+   "seen": false
   }
  },
  "sofi-savings-standard": {
@@ -1293,6 +1528,11 @@
    "apy": "0.80%",
    "page": "ok",
    "seen": false
+  },
+  "2026-12-13": {
+   "apy": "0.80%",
+   "page": "ok",
+   "seen": false
   }
  },
  "wells-platinum-new-customer": {
@@ -1317,6 +1557,11 @@
    "seen": false
   },
   "2026-12-12": {
+   "apy": "3.50%",
+   "page": "ok",
+   "seen": false
+  },
+  "2026-12-13": {
    "apy": "3.50%",
    "page": "ok",
    "seen": false

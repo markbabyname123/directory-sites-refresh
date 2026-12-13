@@ -1,25 +1,20 @@
 {
- "built_at": "2026-12-12T10:22:41.071997+00:00",
+ "built_at": "2026-12-13T10:29:13.392518+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 3080,
+   "count": 3000,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 321,
+   "count": 315,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 165,
+   "count": 159,
    "state": "TX"
-  },
-  {
-   "city": "Queens",
-   "count": 15,
-   "state": "NY"
   },
   {
    "city": "Manhattan",
@@ -27,8 +22,13 @@
    "state": "NY"
   },
   {
+   "city": "Queens",
+   "count": 13,
+   "state": "NY"
+  },
+  {
    "city": "Brooklyn",
-   "count": 9,
+   "count": 10,
    "state": "NY"
   },
   {
@@ -38,52 +38,52 @@
   },
   {
    "city": "Culpeper",
-   "count": 6,
+   "count": 4,
    "state": "VA"
   },
   {
    "city": "New York",
-   "count": 5,
+   "count": 3,
    "state": "NY"
   },
   {
    "city": "Staten Island",
-   "count": 3,
+   "count": 2,
    "state": "NY"
   }
  ],
  "by_source": {
-  "austin-public-library": 165,
-  "chicago-public-library": 3080,
-  "library-of-congress": 327,
-  "nyc-parks": 53
+  "austin-public-library": 159,
+  "chicago-public-library": 3000,
+  "library-of-congress": 319,
+  "nyc-parks": 49
  },
  "country": "US",
- "editorial_date": "2026-12-12",
- "event_count": 3625,
+ "editorial_date": "2026-12-13",
+ "event_count": 3527,
  "rejected": {
-  "cancelled": 5,
+  "cancelled": 4,
   "duplicate": 5,
-  "past": 14
+  "past": 24
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 3105 upcoming rows from the open-data API.",
+   "detail": "Read 3024 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 3080,
+   "parsed": 3000,
    "status": "live"
   },
   {
-   "detail": "Read 580 rows. Kept those whose text says the event is free.",
+   "detail": "Read 559 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 61,
+   "parsed": 66,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (174 items).",
+   "detail": "Read the public RSS feed (167 items).",
    "id": "austin-public-library",
-   "parsed": 174,
+   "parsed": 167,
    "status": "live"
   },
   {
@@ -112,7 +112,6 @@
   }
  ],
  "weekend": [
-  "2026-12-12",
   "2026-12-13"
  ]
 }

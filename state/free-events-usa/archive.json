@@ -278,6 +278,15 @@
   "title": "Board Game Bash at Spicewood Springs",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-board-game-fun-7775688": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Board Game Fun",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-board-games-milwood-edition-7784346": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -413,6 +422,15 @@
   "title": "Chess Club - Club de Ajedrez",
   "venue": "Pleasant Hill Branch"
  },
+ "apl-chess-club-7779157": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Chess Club - Club de Ajedrez",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-chess-club-7785495": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -421,6 +439,15 @@
   "time": "4:30 p.m. (end time not in the source)",
   "title": "Chess Club - Club de ajedrez",
   "venue": "Southeast Branch"
+ },
+ "apl-chess-club-kids-teens-7775700": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Chess Club for Kids & Teens",
+  "venue": "Twin Oaks Branch"
  },
  "apl-chinese-community-story-hour-7784311": {
   "city": "Austin",
@@ -818,6 +845,15 @@
   "title": "Fiber Arts with the Untangled Yarners - Experts and Novices Welcome",
   "venue": "St. John Branch"
  },
+ "apl-fiber-arts-untangled-yarners-7786537": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Fiber Arts with the Untangled Yarners - Experts and Novices Welcome",
+  "venue": "Austin Public Library"
+ },
  "apl-film-strip-club-7774865": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -853,6 +889,15 @@
   "time": "10:30 a.m. (end time not in the source)",
   "title": "Free Yoga at the Windsor Park Library",
   "venue": "Windsor Park Branch"
+ },
+ "apl-gaming-guild-yarborough-7778112": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "Gaming Guild of Yarborough",
+  "venue": "Yarborough Branch"
  },
  "apl-garden-storytime-north-austin-community-garden-7784816": {
   "city": "Austin",
@@ -1231,6 +1276,15 @@
   "time": "1 p.m. (end time not in the source)",
   "title": "Nature Sensory Play",
   "venue": "Southeast Branch"
+ },
+ "apl-new-year-vision-board-workshop-7788334": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-26T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "New Year Vision Board Workshop - featuring Sari Fujimaru",
+  "venue": "Pleasant Hill Branch"
  },
  "apl-noche-de-fiesta-7789946": {
   "city": "Austin",
@@ -42739,6 +42793,15 @@
   "title": "NYRR Open Run: Canarsie Park",
   "venue": "Canarsie Park"
  },
+ "nyc-2094564": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–10 a.m.",
+  "title": "NYRR Open Run: Canarsie Park",
+  "venue": "Canarsie Park"
+ },
  "nyc-2095189": {
   "city": "Staten Island",
   "start": "2026-12-06T08:45:00-05:00",
@@ -42817,6 +42880,15 @@
   "title": "NYRR Open Run: Inwood Hill Park",
   "venue": "Inwood Hill Park"
  },
+ "nyc-2095819": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–10:30 a.m.",
+  "title": "NYRR Open Run: Inwood Hill Park",
+  "venue": "Inwood Hill Park"
+ },
  "nyc-2096129": {
   "city": "Queens",
   "start": "2026-12-05T08:45:00-05:00",
@@ -42838,6 +42910,15 @@
   "city": "Queens",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-19T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Astoria Park",
+  "venue": "Astoria Park"
+ },
+ "nyc-2096132": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Astoria Park",
@@ -42869,6 +42950,15 @@
   "title": "NYRR Open Run: Baisley Pond Park",
   "venue": "Baisley Pond Park"
  },
+ "nyc-2096445": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Baisley Pond Park",
+  "venue": "Baisley Pond Park"
+ },
  "nyc-2096755": {
   "city": "Queens",
   "start": "2026-12-05T08:45:00-05:00",
@@ -42890,6 +42980,15 @@
   "city": "Queens",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-19T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Crocheron Park",
+  "venue": "John Golden Park"
+ },
+ "nyc-2096758": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Crocheron Park",
@@ -42991,6 +43090,15 @@
   "title": "NYRR Open Run: Highland Park",
   "venue": "Highland Park"
  },
+ "nyc-2097697": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Highland Park",
+  "venue": "Highland Park"
+ },
  "nyc-2098007": {
   "city": "Brooklyn",
   "start": "2026-12-05T08:45:00-05:00",
@@ -43012,6 +43120,15 @@
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-19T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Shore Road Park",
+  "venue": "Shore Park and Parkway"
+ },
+ "nyc-2098010": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Shore Road Park",
@@ -43064,6 +43181,15 @@
   "city": "Bronx",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-19T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Soundview Park",
+  "venue": "Soundview Park"
+ },
+ "nyc-2098636": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Soundview Park",
@@ -43198,6 +43324,15 @@
   "title": "Forest Fitness",
   "venue": "Fort Tryon Park"
  },
+ "nyc-2219120": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T08:30:00-05:00",
+  "state": "NY",
+  "time": "8:30 a.m.–9:30 a.m.",
+  "title": "Forest Fitness",
+  "venue": "Fort Tryon Park"
+ },
  "nyc-2261428": {
   "city": "New York",
   "source": "NYC Parks via NYC Open Data",
@@ -43285,6 +43420,15 @@
   "time": "4 p.m.–6 p.m.",
   "title": "Holiday Tree Lighting",
   "venue": "Aqueduct Walk"
+ },
+ "nyc-2299124": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T10:00:00-05:00",
+  "state": "NY",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Walking group",
+  "venue": "East River Waterfront Esplanade"
  },
  "nyc-2299977": {
   "city": "Manhattan",
@@ -43562,5 +43706,14 @@
   "time": "12 p.m.–3 p.m.",
   "title": "Holiday Celebration",
   "venue": "Hamilton Fish Park"
+ },
+ "nyc-2326023": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-26T12:00:00-05:00",
+  "state": "NY",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Birds of a Feather, Count Together! A Family Winter Bird Count",
+  "venue": "Prospect Park"
  }
 }
