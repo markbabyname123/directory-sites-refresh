@@ -294,17 +294,26 @@ def ensure_404(site: Site) -> bool:
 
 
 def drop_dead_alerts_link(site: Site) -> int:
-    """cashback-finder's nav links to /alerts/, a page that was never built (it only ever resolved through the
-    host's home-page fallback). Remove that dead link while the page does not exist. Returns files changed."""
-    if site.project != "cashback-finder" or site.exists("alerts/index.html"):
+    """Some sites link to /alerts/ and list it in the sitemap, but never built that page: it only resolved through
+    the host's home-page fallback (HTTP 200, canonical = home), which Search Console reports as an alternate page.
+    While alerts/index.html does not exist, remove the nav links and the sitemap entry. Returns files changed."""
+    if site.exists("alerts/index.html"):
         return 0
-    needle = '<a href="/alerts/">Email alerts</a>'
     n = 0
+    anchor = re.compile(r'<a\b[^>]*\bhref="/alerts/?"[^>]*>.*?</a>', re.S)
     for p in sorted(site.out.rglob("*.html")):
         rel = str(p.relative_to(site.out))
         t = p.read_text(encoding="utf-8", errors="ignore")
-        if needle in t:
-            site.write(rel, t.replace(needle, ""))
+        t2 = anchor.sub("", t)
+        if t2 != t:
+            site.write(rel, t2)
+            n += 1
+    sm = site.out / "sitemap.xml"
+    if sm.exists():
+        t = sm.read_text(encoding="utf-8")
+        t2 = re.sub(r"<url>(?:(?!</url>).)*?<loc>[^<]*/alerts/?</loc>.*?</url>\s*", "", t, flags=re.S)
+        if t2 != t:
+            site.write("sitemap.xml", t2)
             n += 1
     return n
 
