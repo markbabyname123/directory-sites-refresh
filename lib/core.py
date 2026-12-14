@@ -280,6 +280,19 @@ def finalize(site: Site) -> dict:
     return {"changed_today": len(changed), "new": len(site.new_urls), "files": n}
 
 
+NOT_FOUND_HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found</title><meta name="robots" content="noindex"></head><body style="font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;max-width:640px;margin:15vh auto;padding:0 16px"><h1 style="font-size:1.6em">Page not found</h1><p>That page does not exist or has moved.</p><p><a href="/">Go to the {domain} home page</a></p></body></html>"""
+
+
+def ensure_404(site: Site) -> bool:
+    """Cloudflare Pages answers every unknown path with the home page and HTTP 200 (SPA fallback) unless the
+    site has a root 404.html. That makes Google report Soft 404 for stray URLs. Add one when the snapshot has none.
+    Written after finalize() so it never enters the sitemap, lastmod or IndexNow lists."""
+    if site.exists("404.html"):
+        return False
+    site.write("404.html", NOT_FOUND_HTML.replace("{domain}", site.domain))
+    return True
+
+
 def _normalize_for_hash(b: bytes) -> bytes:
     # build timestamps of the form 12:34 UTC / 10:37 PM would make every build look new
     return re.sub(rb"\b\d{1,2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:\s?[AP]M)?(?:\s?(?:UTC|ET|EST|EDT))?", b"", b)

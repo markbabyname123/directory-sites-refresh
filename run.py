@@ -37,6 +37,7 @@ for p in projects:
             mod.render(site)
             related_tools.apply(site)
             summary[p] = core.finalize(site)
+            summary[p]["added_404"] = core.ensure_404(site)
             differs = [r for r in site.touched if not (site.base / r).exists() or (site.base / r).read_bytes() != (site.out / r).read_bytes()]
             summary[p]["files_changed"] = len(differs)
             if a.package and differs:
