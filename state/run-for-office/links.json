@@ -4,7 +4,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "ed086337e33d",
+  "hash": "243877321528",
   "status": "ok"
  },
  "http://www.co.mckinley.nm.us/190/County-Clerk": {
@@ -17,10 +17,10 @@
  },
  "https://app.sos.nh.gov/clerkinformation": {
   "checked": "2026-12-13",
-  "code": 200,
+  "code": null,
   "gone_days": 0,
   "hash": "e3fde5127d34",
-  "status": "ok"
+  "status": "robots_blocked"
  },
  "https://arc-sos.state.al.us/cgi/contrsrh.mbr/input": {
   "checked": "2026-12-13",
@@ -30,17 +30,17 @@
  },
  "https://azsos.gov/county-election-info": {
   "checked": "2026-12-13",
-  "code": 200,
+  "code": null,
   "gone_days": 0,
   "hash": "c4964244ceb0",
-  "status": "ok"
+  "status": "robots_blocked"
  },
  "https://azsos.gov/elections": {
   "checked": "2026-12-13",
-  "code": 200,
+  "code": null,
   "gone_days": 0,
   "hash": "c01f03fd0e90",
-  "status": "ok"
+  "status": "robots_blocked"
  },
  "https://bergencountynj.gov/election-officials/about-the-superintendent-of-elections/": {
   "checked": "2026-12-13",
@@ -461,7 +461,7 @@
  "https://oklahoma.gov/elections/candidates/2026-candidate-filing-information.html": {
   "checked": "2026-12-13",
   "code": 404,
-  "gone_days": 7,
+  "gone_days": 8,
   "status": "gone"
  },
  "https://oklahoma.gov/elections/candidates/campaign-finance.html": {
@@ -493,67 +493,67 @@
   "status": "ok"
  },
  "https://portal.ct.gov/SOTS/Common-Elements/V5-Template---Redesign/Elections--Voting--Home-Page": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "360c2af10aaa",
+  "hash": "ff1ef023d70f",
   "status": "ok"
  },
  "https://portal.ct.gov/SOTS/Election-Services/Find-Your-Town-Clerk-Registrar-and-Elected-Officials/Find-Your-Town-Clerk-Registrar-of-Voters-and-Elected-Officials": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "6f7101c73065",
+  "hash": "a03f03f076ef",
   "status": "ok"
  },
  "https://portal.ct.gov/en/404error/?item=%2fsots%2felection-services%2fcandidate-services&amp;user=extranet%5cAnonymous&amp;site=website": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "2f8a043549b7",
+  "hash": "9457fb0be679",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/audio-files/conference-calls-for-election-officials?archived=true": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "50a50527faf9",
+  "hash": "3ed00d947038",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/candidate-information/candidate-ballot-access": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "c530c15ad221",
+  "hash": "044f8541f921",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/early-voting/early-voting-information---election-officials": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "6d74abc1d678",
+  "hash": "680a57350b76",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/v5-side-navigation/ele---candidate-information": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "b5616bd10f53",
+  "hash": "c79843a791f9",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/webinars-for-election-officials/webinars-for-election-officials": {
-  "changed": "2026-12-12",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "ae7cd1cd134b",
+  "hash": "20520b745ac2",
   "status": "ok"
  },
  "https://press.voteidaho.gov/press-release/secretary-of-state-phil-mcgrane-and-idahos-county-clerks-affirm-commitment-to-secure-and-accessible-elections/": {
@@ -619,10 +619,10 @@
  },
  "https://sdsos.gov/elections-voting/": {
   "checked": "2026-12-13",
-  "code": 522,
+  "code": 200,
   "gone_days": 0,
   "hash": "c5e13ea4cac8",
-  "status": "error"
+  "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-Independent-Candidate-Information.aspx": {
   "checked": "2026-12-13",
@@ -699,9 +699,10 @@
  },
  "https://sos.ks.gov/elections/elections_upcoming_candidate.aspx": {
   "checked": "2026-12-13",
-  "code": 403,
+  "code": 200,
   "gone_days": 0,
-  "status": "blocked"
+  "hash": "b5a824e77ee4",
+  "status": "ok"
  },
  "https://sos.ks.gov/elections/substantial-interest-center.html": {
   "checked": "2026-12-13",
@@ -1050,9 +1051,9 @@
  },
  "https://sosmt.gov/elections/": {
   "checked": "2026-12-13",
-  "code": null,
+  "code": 403,
   "gone_days": 0,
-  "status": "robots_blocked"
+  "status": "blocked"
  },
  "https://sosmt.gov/wp-admin/admin-ajax.php?juwpfisadmin=false&amp;amp;action=wpfd&amp;amp;task=file.download&amp;amp;wpfd_category_id=23&amp;amp;wpfd_file_id=57492&amp;amp;token=396efffc86fba262c7b589671481d694&amp;amp;preview=1": {
   "checked": "2026-12-13",
@@ -1128,7 +1129,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "769e51884123",
+  "hash": "ad1b30343a43",
   "status": "ok"
  },
  "https://voterportal.sos.la.gov/registrar": {
@@ -1670,7 +1671,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "c6d5aa50ca38",
+  "hash": "037be1b2ef06",
   "status": "ok"
  },
  "https://www.elections.il.gov/CandidateFilingAndResults.aspx?MID=kvB0px3%2bckA%3d": {
@@ -1686,7 +1687,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "2e2176812ede",
+  "hash": "932b61823299",
   "status": "ok"
  },
  "https://www.elections.il.gov/Main/CalendarEventDetail.aspx?Date=Z6Ojuy2%2bnF47w89Yn6lhKmzEi4sNBi8x": {
@@ -1694,15 +1695,15 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "bb2cdff24a1e",
+  "hash": "7b995447e12f",
   "status": "ok"
  },
  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=5wk8w%2fc%2b1Xs%3d": {
-  "changed": "2026-12-11",
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "83f228b70cb6",
+  "hash": "100238d3870d",
   "status": "ok"
  },
  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=pFyTcYF7F08%3d": {
@@ -2057,10 +2058,11 @@
   "status": "ok"
  },
  "https://www.sec.state.ma.us/divisions/elections/voter-resources/find-my-local-election-office.htm": {
+  "changed": "2026-12-13",
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "ada48b735ee5",
+  "hash": "e25d98d4afc6",
   "status": "ok"
  },
  "https://www.sec.state.ma.us/ele/eleidx.htm": {
@@ -2207,9 +2209,10 @@
  },
  "https://www.sos.ks.gov/elections/county_election_officers.aspx": {
   "checked": "2026-12-13",
-  "code": 403,
+  "code": 200,
   "gone_days": 0,
-  "status": "blocked"
+  "hash": "fcdda4f54424",
+  "status": "ok"
  },
  "https://www.sos.la.gov/business-services/search-business-filings": {
   "checked": "2026-12-13",
@@ -2363,10 +2366,10 @@
  },
  "https://www.sos.nh.gov/elections": {
   "checked": "2026-12-13",
-  "code": 200,
+  "code": null,
   "gone_days": 0,
   "hash": "d4181ea39f0a",
-  "status": "ok"
+  "status": "robots_blocked"
  },
  "https://www.sos.nm.gov/": {
   "changed": "2026-12-12",
@@ -2427,7 +2430,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "499e78e25a58",
+  "hash": "6740c405ed2e",
   "status": "ok"
  },
  "https://www.sos.state.mn.us/elections-voting/find-county-election-office/": {
@@ -2435,7 +2438,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "db7fa4f28ac4",
+  "hash": "bedf5f1a89b9",
   "status": "ok"
  },
  "https://www.sos.state.nm.us/": {
@@ -2473,13 +2476,13 @@
  "https://www.sos.texas.gov/corp/options.shtml": {
   "checked": "2026-12-13",
   "code": 404,
-  "gone_days": 7,
+  "gone_days": 8,
   "status": "gone"
  },
  "https://www.sos.texas.gov/corp/sosda/index.shtml": {
   "checked": "2026-12-13",
   "code": 404,
-  "gone_days": 7,
+  "gone_days": 8,
   "status": "gone"
  },
  "https://www.sos.texas.gov/elections/candidates/candidates-guide-for-local-political-subdivisions.shtml": {
@@ -2493,13 +2496,13 @@
  "https://www.sos.texas.gov/elections/candidates/guide/2024/index.shtml": {
   "checked": "2026-12-13",
   "code": 404,
-  "gone_days": 7,
+  "gone_days": 8,
   "status": "gone"
  },
  "https://www.sos.texas.gov/elections/candidates/index.shtml": {
   "checked": "2026-12-13",
   "code": 404,
-  "gone_days": 7,
+  "gone_days": 8,
   "status": "gone"
  },
  "https://www.sos.wa.gov/elections": {
@@ -2531,7 +2534,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "6dce8782fc2c",
+  "hash": "0141d123c1e3",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/candidates/filing-resources/file-office": {
@@ -2563,7 +2566,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "6dce8782fc2c",
+  "hash": "0141d123c1e3",
   "status": "ok"
  },
  "https://www.sos.wa.gov/sites/default/files/2026-11/StateCandidatesGuide2027.pdf": {
@@ -2603,9 +2606,10 @@
  },
  "https://www.votetexas.gov/": {
   "checked": "2026-12-13",
-  "code": 405,
+  "code": 200,
   "gone_days": 0,
-  "status": "error"
+  "hash": "3a7c2e2d5333",
+  "status": "ok"
  },
  "https://www.wycampaignfinance.gov/WYCFWebApplication/Reports/ResearchToolsAndLists.aspx": {
   "checked": "2026-12-13",
@@ -2634,7 +2638,7 @@
   "checked": "2026-12-13",
   "code": 200,
   "gone_days": 0,
-  "hash": "ff935718329e",
+  "hash": "342282bb0ac0",
   "status": "ok"
  }
 }
