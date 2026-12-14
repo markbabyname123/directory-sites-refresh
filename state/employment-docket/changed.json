@@ -1,9 +1,5 @@
 {
  "days": {
-  "2026-12-11": [
-   "/",
-   "/cases/eeoc-1-26-cv-02667-rly-kmb/"
-  ],
   "2026-12-12": [
    "/",
    "/cases/eeoc-1-26-cv-02667-rly-kmb/"
@@ -254,6 +250,10 @@
    "/states/wv/",
    "/states/wy/",
    "/terms/"
+  ],
+  "2026-12-14": [
+   "/",
+   "/cases/eeoc-1-26-cv-02667-rly-kmb/"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T03:08:28.010242+00:00",
+ "built_at": "2026-12-14T10:55:59.933030+00:00",
  "by_city": [
   {
    "city": "Chicago",
@@ -59,7 +59,7 @@
   "nyc-parks": 48
  },
  "country": "US",
- "editorial_date": "2026-12-13",
+ "editorial_date": "2026-12-14",
  "event_count": 3478,
  "rejected": {
   "cancelled": 6,
@@ -112,6 +112,7 @@
   }
  ],
  "weekend": [
-  "2026-12-13"
+  "2026-12-19",
+  "2026-12-20"
  ]
 }

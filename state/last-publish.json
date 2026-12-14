@@ -1,8 +1,20 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "sites": [
+  "bankruptcy-tracker-usa",
+  "contractor-lead-directory",
+  "drv-resume-desk",
   "employment-docket",
+  "every-us-rebate",
+  "free-events-usa",
+  "investors-writing-checks",
+  "moneyratefinder",
+  "northline",
+  "notice-desk",
+  "offer-ledger",
+  "run-for-office",
   "scholarship-deadline-tracker",
-  "bankruptcy-tracker-usa"
+  "unclaimed-money-finder",
+  "volunteer-finder-usa"
  ]
 }
