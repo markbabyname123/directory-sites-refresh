@@ -1,14 +1,11 @@
 {
  "date": "2026-12-13",
  "sites": [
-  "contractor-lead-directory",
-  "moneyratefinder",
-  "employment-docket",
-  "notice-desk",
-  "investors-writing-checks",
+  "offer-ledger",
   "northline",
-  "scholarship-deadline-tracker",
-  "volunteer-finder-usa",
-  "run-for-office"
+  "cashback-finder",
+  "free-events-usa",
+  "moneyratefinder",
+  "every-us-rebate"
  ]
 }

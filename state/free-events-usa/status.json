@@ -1,9 +1,9 @@
 {
- "built_at": "2026-12-13T10:29:13.392518+00:00",
+ "built_at": "2026-12-14T03:08:28.010242+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 3000,
+   "count": 2967,
    "state": "IL"
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "city": "Austin",
-   "count": 159,
+   "count": 144,
    "state": "TX"
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "city": "Queens",
-   "count": 13,
+   "count": 12,
    "state": "NY"
   },
   {
@@ -53,37 +53,37 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 159,
-  "chicago-public-library": 3000,
+  "austin-public-library": 144,
+  "chicago-public-library": 2967,
   "library-of-congress": 319,
-  "nyc-parks": 49
+  "nyc-parks": 48
  },
  "country": "US",
  "editorial_date": "2026-12-13",
- "event_count": 3527,
+ "event_count": 3478,
  "rejected": {
-  "cancelled": 4,
+  "cancelled": 6,
   "duplicate": 5,
-  "past": 24
+  "past": 80
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 3024 upcoming rows from the open-data API.",
+   "detail": "Read 2991 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 3000,
+   "parsed": 2967,
    "status": "live"
   },
   {
-   "detail": "Read 559 rows. Kept those whose text says the event is free.",
+   "detail": "Read 494 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 66,
+   "parsed": 54,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (167 items).",
+   "detail": "Read the public RSS feed (229 items).",
    "id": "austin-public-library",
-   "parsed": 167,
+   "parsed": 229,
    "status": "live"
   },
   {

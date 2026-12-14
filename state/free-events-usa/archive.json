@@ -42828,6 +42828,15 @@
   "title": "NYRR Open Run: Conference House Park",
   "venue": "Conference House Park"
  },
+ "nyc-2095192": {
+  "city": "Staten Island",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-27T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Conference House Park",
+  "venue": "Conference House Park"
+ },
  "nyc-2095503": {
   "city": "Brooklyn",
   "start": "2026-12-06T08:45:00-05:00",
@@ -42849,6 +42858,15 @@
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-20T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Marine Park",
+  "venue": "Marine Park"
+ },
+ "nyc-2095506": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-27T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Marine Park",
@@ -43155,6 +43173,15 @@
   "city": "Queens",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-20T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Cunningham Park",
+  "venue": "Cunningham Park"
+ },
+ "nyc-2098323": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-27T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Cunningham Park",
@@ -43711,6 +43738,15 @@
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-26T12:00:00-05:00",
+  "state": "NY",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Birds of a Feather, Count Together! A Family Winter Bird Count",
+  "venue": "Prospect Park"
+ },
+ "nyc-2326024": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-27T12:00:00-05:00",
   "state": "NY",
   "time": "12 p.m.–4 p.m.",
   "title": "Birds of a Feather, Count Together! A Family Winter Bird Count",
