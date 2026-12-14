@@ -36,6 +36,7 @@ for p in projects:
             core.copy_tree(site.base, site.out)
             mod.render(site)
             related_tools.apply(site)
+            core.drop_dead_alerts_link(site)
             summary[p] = core.finalize(site)
             summary[p]["added_404"] = core.ensure_404(site)
             differs = [r for r in site.touched if not (site.base / r).exists() or (site.base / r).read_bytes() != (site.out / r).read_bytes()]

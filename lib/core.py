@@ -293,6 +293,22 @@ def ensure_404(site: Site) -> bool:
     return True
 
 
+def drop_dead_alerts_link(site: Site) -> int:
+    """cashback-finder's nav links to /alerts/, a page that was never built (it only ever resolved through the
+    host's home-page fallback). Remove that dead link while the page does not exist. Returns files changed."""
+    if site.project != "cashback-finder" or site.exists("alerts/index.html"):
+        return 0
+    needle = '<a href="/alerts/">Email alerts</a>'
+    n = 0
+    for p in sorted(site.out.rglob("*.html")):
+        rel = str(p.relative_to(site.out))
+        t = p.read_text(encoding="utf-8", errors="ignore")
+        if needle in t:
+            site.write(rel, t.replace(needle, ""))
+            n += 1
+    return n
+
+
 def _normalize_for_hash(b: bytes) -> bytes:
     # build timestamps of the form 12:34 UTC / 10:37 PM would make every build look new
     return re.sub(rb"\b\d{1,2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:\s?[AP]M)?(?:\s?(?:UTC|ET|EST|EDT))?", b"", b)
