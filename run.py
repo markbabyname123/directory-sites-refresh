@@ -8,7 +8,7 @@ indexnow  ping IndexNow with the pages that changed today (after a successful de
 import argparse, importlib, json, sys, traceback, urllib.request, urllib.error
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import core
+from lib import core, related_tools
 
 ap = argparse.ArgumentParser()
 ap.add_argument("cmd")
@@ -35,6 +35,7 @@ for p in projects:
             site = core.Site(p, work / "out", base_root)
             core.copy_tree(site.base, site.out)
             mod.render(site)
+            related_tools.apply(site)
             summary[p] = core.finalize(site)
             differs = [r for r in site.touched if not (site.base / r).exists() or (site.base / r).read_bytes() != (site.out / r).read_bytes()]
             summary[p]["files_changed"] = len(differs)
