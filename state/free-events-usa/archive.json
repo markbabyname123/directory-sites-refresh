@@ -11162,9 +11162,9 @@
  "cpl-6ac5275ba85a2c00337d946d": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-28T12:00:00-06:00",
+  "start": "2027-01-28T10:30:00-06:00",
   "state": "IL",
-  "time": "12 p.m.–1 p.m.",
+  "time": "10:30 a.m.–11:30 a.m.",
   "title": "Adult Book Discussion: A Guardian and a Thief",
   "venue": "Harold Washington Library Center"
  },
@@ -12015,6 +12015,15 @@
   "time": "4:30 p.m.–5:30 p.m.",
   "title": "Comic Art Workshop with Optimist Comics",
   "venue": "Woodson Regional"
+ },
+ "cpl-6ad258c8377296003a4c6d6f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Discussion: Whale by Myeong-kwan Cheon",
+  "venue": "Daley, Richard J.-Bridgeport"
  },
  "cpl-6ad25eba901b02002cc2ef55": {
   "city": "Chicago",
@@ -16722,7 +16731,7 @@
   "start": "2027-01-07T16:30:00-06:00",
   "state": "IL",
   "time": "4:30 p.m.–5:30 p.m.",
-  "title": "STEAM After School",
+  "title": "STEAM After School: Popsicle Stick Catapults",
   "venue": "Independence"
  },
  "cpl-6af1ffdcbb58d8cbdfcfbbcf": {
@@ -28378,9 +28387,9 @@
  "cpl-6b1064fff73c4c0284f43af7": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2026-12-20T14:00:00-06:00",
+  "start": "2026-12-19T11:00:00-06:00",
   "state": "IL",
-  "time": "2 p.m.–3:45 p.m.",
+  "time": "11 a.m.–12:45 p.m.",
   "title": "Film Screening: Hoppers (2026)",
   "venue": "North Pulaski"
  },
@@ -33997,7 +34006,7 @@
   "start": "2027-01-05T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "title": "Teen Craft Tuesdays Y2K Edition: Perler Bead Art",
   "venue": "West Lawn"
  },
  "cpl-6b196ba45e20ef220fd1d418": {
@@ -34006,7 +34015,7 @@
   "start": "2027-01-12T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "title": "Teen Craft Tuesdays Y2K Edition: Rhinestone CD Art",
   "venue": "West Lawn"
  },
  "cpl-6b196ba45e20ef220fd1d419": {
@@ -34015,7 +34024,7 @@
   "start": "2027-01-19T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "title": "Teen Craft Tuesdays Y2K Edition: Safety Pin Charms & Jewelry",
   "venue": "West Lawn"
  },
  "cpl-6b196ba45e20ef220fd1d41a": {
@@ -34024,7 +34033,7 @@
   "start": "2027-01-26T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "Teen Craft Tuesdays: Y2K Edition",
+  "title": "Teen Craft Tuesdays Y2K Edition: Shrinky Dinks",
   "venue": "West Lawn"
  },
  "cpl-6b196bb3ef9084223853f4e8": {
@@ -37171,7 +37180,7 @@
  "cpl-6b1c2bb8bc2a2300335689b1": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-03-19T09:30:00-05:00",
+  "start": "2027-03-12T09:30:00-06:00",
   "state": "IL",
   "time": "9:30 a.m.–11 a.m.",
   "title": "Senior Planet: Food Delivery Apps",
@@ -38085,6 +38094,3993 @@
   "time": "1 p.m.–3:30 p.m.",
   "title": "Film Screening: The Fix (2026)",
   "venue": "Avalon"
+ },
+ "cpl-6b1ff8be12cb5700450e9723": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9724": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9725": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9726": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-26T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9727": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-30T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9728": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-28T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e9729": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-25T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e972a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-29T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b1ff8be12cb5700450e972b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-27T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2002c53c44772f5f55f7df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Teen Reading Discussion: On the Come Up",
+  "venue": "Avalon"
+ },
+ "cpl-6b200328357d162f6abb9842": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Bangin' Beats",
+  "venue": "Coleman"
+ },
+ "cpl-6b200328357d162f6abb9843": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Bangin' Beats",
+  "venue": "Coleman"
+ },
+ "cpl-6b200328357d162f6abb9844": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Bangin' Beats",
+  "venue": "Coleman"
+ },
+ "cpl-6b200328357d162f6abb9845": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Bangin' Beats",
+  "venue": "Coleman"
+ },
+ "cpl-6b2003753c44772f5f55f7e1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "DIY Cloud Lantern",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600dda": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600ddb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600ddc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600ddd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-06T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600dde": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-04T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600ddf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-01T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b20038389c5d52f83600de0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-06T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Teen Anime Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b201958821b6e002c125b06": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-23T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Stitching Group",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b201ae812cb5700450e9eb7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-21T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Open Writing Workshop",
+  "venue": "Blackstone"
+ },
+ "cpl-6b201ae812cb5700450e9eb8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-28T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–2:30 p.m.",
+  "title": "Open Writing Workshop",
+  "venue": "Blackstone"
+ },
+ "cpl-6b201b3aa2cc91003a565f11": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-21T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–3:30 p.m.",
+  "title": "Mahjong Mondays",
+  "venue": "Little Italy"
+ },
+ "cpl-6b201b3aa2cc91003a565f12": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-28T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–3:30 p.m.",
+  "title": "Mahjong Mondays",
+  "venue": "Little Italy"
+ },
+ "cpl-6b202310821b6e002c125ea6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-15T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Dia de la Minipiñata (Holiday Edition)",
+  "venue": "Lozano"
+ },
+ "cpl-6b2023a7a2cc91003a5661fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-16T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3 p.m.",
+  "title": "Film Screening: Black Nativity (2013)",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b20251612cb5700450ea2d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-19T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Great Books Discussion: Neil deGrasse Tyson’s Starry Messenger",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b20258dbc2a2300335722a9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-21T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Film Screening: The Best Christmas Pageant Ever (2024)",
+  "venue": "Brainerd"
+ },
+ "cpl-6b2025fa4f94b82ff051dfdb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-16T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Dante Williams: Shatterin' Rules, Makin' Moves",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b202608a2cc91003a56626c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-22T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Community Cinema: This Christmas (2007)",
+  "venue": "Altgeld"
+ },
+ "cpl-6b20261c4f94b82ff051dfdd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Open Block Play",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202680bc2a230033572310": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-26T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: Miracle on 34th Street (1994)",
+  "venue": "North Austin"
+ },
+ "cpl-6b2026913c44772f5f55fe15": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story and Craft",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b2026913c44772f5f55fe16": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story and Craft",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b2026913c44772f5f55fe17": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story and Craft",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b2026c489c5d52f83601600": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Martin Luther King, Jr. Day Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b2026fa4f94b82ff051dfef": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Cocoa Connections",
+  "venue": "North Pulaski"
+ },
+ "cpl-6b20273c357d162f6abba049": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Black Joy Blooms: A Black History Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b20273c357d162f6abba04a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Black Joy Blooms: A Black History Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b202749bc2a230033572376": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-31T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–3 p.m.",
+  "title": "Adult Grab and Go: Resume and Job Hunting Tips",
+  "venue": "South Shore"
+ },
+ "cpl-6b2027ee89c5d52f83601643": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-22T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Lead with Creativity: Kids' Leadership Workshop",
+  "venue": "West Lawn"
+ },
+ "cpl-6b20286d357d162f6abba16e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-26T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b20286d357d162f6abba16f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b20286d357d162f6abba170": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b20286d357d162f6abba171": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b20286d357d162f6abba172": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b20286d357d162f6abba173": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–3 p.m.",
+  "title": "Art and the ABCs: Drawing the Alphabet",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b202871a2cc91003a566430": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "The Pulitzer Prize: The History of Celebrating American Minds",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2028a089c5d52f83601675": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2028a089c5d52f83601676": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2028a089c5d52f83601677": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2028a089c5d52f83601678": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2028a089c5d52f83601679": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2028c2357d162f6abba184": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Art Buffet",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b20298a4f94b82ff051e129": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Family DIY Photo Booth",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2029a412cb5700450ea554": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-31T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–2:30 p.m.",
+  "title": "NYE 2026 New Releases Double Feature",
+  "venue": "Little Village"
+ },
+ "cpl-6b2029c9357d162f6abba1a4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Winter Wonderfest",
+  "venue": "North Pulaski"
+ },
+ "cpl-6b2029f8357d162f6abba21b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Wacky Weaving",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a213c44772f5f55fff1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–11:30 a.m.",
+  "title": "Toddler Story Time Mini Session",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a213c44772f5f55fff2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–11:30 a.m.",
+  "title": "Toddler Story Time Mini Session",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a213c44772f5f55fff3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–11:30 a.m.",
+  "title": "Toddler Story Time Mini Session",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a4d357d162f6abba22e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Book to Art Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b202a4d357d162f6abba22f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Book to Art Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b202a4d357d162f6abba230": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Book to Art Story Time",
+  "venue": "Uptown"
+ },
+ "cpl-6b202a9589c5d52f836016db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a9589c5d52f836016dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a9589c5d52f836016dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a9589c5d52f836016de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a9589c5d52f836016df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202a9589c5d52f836016e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:15 p.m.",
+  "title": "Preschool Story Time",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202aed89c5d52f836016e4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Board Game Club",
+  "venue": "Clearing"
+ },
+ "cpl-6b202aed89c5d52f836016e5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Board Game Club",
+  "venue": "Clearing"
+ },
+ "cpl-6b202aed89c5d52f836016e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Board Game Club",
+  "venue": "Clearing"
+ },
+ "cpl-6b202aeebc2a230033572759": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "New Year Vision Boards",
+  "venue": "Altgeld"
+ },
+ "cpl-6b202b364f94b82ff051e1b5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Envision Your Year",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202ba64f94b82ff051e1bb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Tween Gaming",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202bb4bc2a2300335727a2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club: Crying in the Bathroom",
+  "venue": "Avalon"
+ },
+ "cpl-6b202bf989c5d52f8360174c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Play Day",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b202bf989c5d52f8360174d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Play Day",
+  "venue": "Garfield Ridge"
+ },
+ "cpl-6b202c2189c5d52f83601756": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-18T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Book to Art Club",
+  "venue": "Uptown"
+ },
+ "cpl-6b202c2189c5d52f83601757": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Book to Art Club",
+  "venue": "Uptown"
+ },
+ "cpl-6b202c2189c5d52f83601758": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Book to Art Club",
+  "venue": "Uptown"
+ },
+ "cpl-6b202c5f89c5d52f836017c3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Cut, Paste, Create",
+  "venue": "Uptown"
+ },
+ "cpl-6b202c5f89c5d52f836017c4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Cut, Paste, Create",
+  "venue": "Uptown"
+ },
+ "cpl-6b202c964f94b82ff051e1e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "My First Book Club",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202cb0bc2a2300335727f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Adult Grab and Go: Journaling Kits",
+  "venue": "Canaryville"
+ },
+ "cpl-6b202cb0bc2a2300335727f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Adult Grab and Go: Journaling Kits",
+  "venue": "Canaryville"
+ },
+ "cpl-6b202cb0bc2a2300335727fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Adult Grab and Go: Journaling Kits",
+  "venue": "Canaryville"
+ },
+ "cpl-6b202cb0bc2a2300335727fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Adult Grab and Go: Journaling Kits",
+  "venue": "Canaryville"
+ },
+ "cpl-6b202cb0bc2a2300335727fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Adult Grab and Go: Journaling Kits",
+  "venue": "Canaryville"
+ },
+ "cpl-6b202cdabc2a230033572809": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Grab and Go: New Year Journal Kit",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b202cdabc2a23003357280a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–5 p.m.",
+  "title": "Grab and Go: New Year Journal Kit",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b202cea4f94b82ff051e2d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202cea4f94b82ff051e2da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202cea4f94b82ff051e2db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202cea4f94b82ff051e2dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202cea4f94b82ff051e2dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202cf8821b6e002c1264c3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-20T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264c9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-03T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264ca": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-17T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-01T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264cc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-15T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-05T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-19T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264cf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-03T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-17T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-07T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-21T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-04T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-18T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-02T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-16T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-06T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-20T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-04T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202cf8821b6e002c1264da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-18T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Toastmasters: MJM Speakers' Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b202e03357d162f6abba30a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "LEGO® Author/Artist Talk: Awesome Black Creativity",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b202e524f94b82ff051e316": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Explore STEAM: Snap Circuits",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202e9989c5d52f836017ea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–6 p.m.",
+  "title": "Build Your Own Bug Habitat",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b202ecc357d162f6abba333": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T14:30:00-06:00",
+  "state": "IL",
+  "time": "2:30 p.m.–3:30 p.m.",
+  "title": "Family Craft Hour",
+  "venue": "Uptown"
+ },
+ "cpl-6b202ecc357d162f6abba334": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-28T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Family Craft Hour",
+  "venue": "Uptown"
+ },
+ "cpl-6b202ef94f94b82ff051e34a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Design, Sip and Smile",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b202f85357d162f6abba350": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:15 p.m.",
+  "title": "Superhero Recertification Breakout Game",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202f85357d162f6abba351": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:15 p.m.",
+  "title": "Superhero Recertification Breakout Game",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b202fd94f94b82ff051e360": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Level Up Book Club",
+  "venue": "Mount Greenwood"
+ },
+ "cpl-6b203033357d162f6abba35a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5 p.m.",
+  "title": "Tie-Dye Workshop",
+  "venue": "Merlo"
+ },
+ "cpl-6b2030df89c5d52f83601872": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "The Art of Paper Magic: Origami for Everyone",
+  "venue": "Near North"
+ },
+ "cpl-6b2030df89c5d52f83601873": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "The Art of Paper Magic: Origami for Everyone",
+  "venue": "Near North"
+ },
+ "cpl-6b2030df89c5d52f83601874": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "The Art of Paper Magic: Origami for Everyone",
+  "venue": "Near North"
+ },
+ "cpl-6b2030df89c5d52f83601875": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-01T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "The Art of Paper Magic: Origami for Everyone",
+  "venue": "Near North"
+ },
+ "cpl-6b2030df89c5d52f83601876": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-05T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "The Art of Paper Magic: Origami for Everyone",
+  "venue": "Near North"
+ },
+ "cpl-6b2034bc97aca742b62c3d9b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-17T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Zone",
+  "venue": "Dunning"
+ },
+ "cpl-6b2034bc97aca742b62c3d9c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Zone",
+  "venue": "Dunning"
+ },
+ "cpl-6b2034bc97aca742b62c3d9d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Zone",
+  "venue": "Dunning"
+ },
+ "cpl-6b2034bc97aca742b62c3d9e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Zone",
+  "venue": "Dunning"
+ },
+ "cpl-6b2034bc97aca742b62c3d9f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Teen Zone",
+  "venue": "Dunning"
+ },
+ "cpl-6b205a933c44772f5f560f1e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Hoppers (2026)",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b205a9b357d162f6abbb345": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Hoppers (2026)",
+  "venue": "West Belmont"
+ },
+ "cpl-6b205ac6357d162f6abbb34a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-23T14:30:00-06:00",
+  "state": "IL",
+  "time": "2:30 p.m.–4 p.m.",
+  "title": "Make a Sublimation Ornament",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b2061e7ca84a143e5d30be9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b2061e8c4cd573e58f98e1f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b2061e9d131003e3423ece2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-09T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Edgewater"
+ },
+ "cpl-6b2061ebd131003e3423ece4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "West Lawn"
+ },
+ "cpl-6b2061eca032b13ea4e97276": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b2061edc4cd573e58f98e21": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Chinatown"
+ },
+ "cpl-6b2061efca84a143e5d30beb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Avalon"
+ },
+ "cpl-6b2061f0baf9773e4012d962": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "Chicago Poet Laureate Mayda del Valle: eL Cien Poetry Workshop",
+  "venue": "Lozano"
+ },
+ "cpl-6b20683eca84a143e5d30cfe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:45 p.m.",
+  "title": "The Curious Life of Edgar Allan Poe: Film Screening and Q&A",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208b864f94b82ff0520300": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:45 p.m.",
+  "title": "Documentary Club: The Librarians (2025)",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208b8d4f94b82ff0520303": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:45 p.m.",
+  "title": "Film Screening: Spider-Man: Brand New Day (2026)",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208bf489c5d52f836041df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club: Veg-table",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b208c1f357d162f6abbc919": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Community Cinema: Lightyear (2022)",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b208c2b357d162f6abbc91c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc91d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc91e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc91f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc920": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-29T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc921": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-27T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc922": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-24T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc923": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-29T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc924": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-26T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc925": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-30T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c2b357d162f6abbc926": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-28T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Book-to-Movie Book Club",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b208c33357d162f6abbc928": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Adult Book Discussion: A Taste for More",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b208c663c44772f5f5626e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Adult Book Discussion: The Year of Living Biblically",
+  "venue": "Pullman"
+ },
+ "cpl-6b208c6f4f94b82ff0520394": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Computer Literacy Class",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b208c7e357d162f6abbc933": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T08:00:00-06:00",
+  "state": "IL",
+  "time": "8 a.m.–9 a.m.",
+  "title": "Film Screening: The Peanuts Movie (2015)",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b208cff3c44772f5f5626f1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1:45 p.m.",
+  "title": "Audio Described Film Screening: Enough Said (2013)",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d0c89c5d52f8360420b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Adult Book Discussion: Audition",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d334f94b82ff05203cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Illinois Women in Cannabis: An Industry Overview",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f8360420f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604210": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604211": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-27T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604212": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-24T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604213": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-22T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604214": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-26T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604215": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-24T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604216": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-28T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604217": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-25T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604218": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-23T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d3c89c5d52f83604219": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-27T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562706": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562707": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562708": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562709": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-22T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-27T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-24T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-22T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-26T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-23T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f56270f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-28T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562710": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-18T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b208d493c44772f5f562711": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-23T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10:30 a.m.",
+  "title": "AI for Visual Disabilities",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b20901e3c44772f5f56281c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:45 p.m.",
+  "title": "Film Screening: Cold Storage (2026)",
+  "venue": "Chicago Lawn"
+ },
+ "cpl-6b20904e3c44772f5f56282e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film Screening: Diary of a Wimpy Kid (2010)",
+  "venue": "West Lawn"
+ },
+ "cpl-6b209065357d162f6abbca74": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:30 p.m.",
+  "title": "Film Screening: Wicked For Good (2026)",
+  "venue": "Chinatown"
+ },
+ "cpl-6b20906a89c5d52f83604375": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Books and Brews Discusses: No One Is Talking About This",
+  "venue": "Tuman's Tap and Grill"
+ },
+ "cpl-6b2090824f94b82ff0520524": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "Film Screening: Home Alone 2 Lost in New York (1992)",
+  "venue": "Mayfair"
+ },
+ "cpl-6b2090914f94b82ff052052d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club: The Frozen River",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2090c4357d162f6abbcabc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:45 p.m.",
+  "title": "Film Screening: The End of Oak Street (2026)",
+  "venue": "Avalon"
+ },
+ "cpl-6b2090d389c5d52f836043d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Small Habits, Big Changes: Making Your New Year's Goals Stick",
+  "venue": "West Town"
+ },
+ "cpl-6b209118357d162f6abbcaf6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Freakier Friday (2025)",
+  "venue": "Chinatown"
+ },
+ "cpl-6b20912089c5d52f836043f0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Science Fiction / Fantasy Book Club : Snow Crash",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b2091293c44772f5f56291a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Begin the New Year with the Healing Power of Meditation",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b20913f4f94b82ff052059c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3:45 p.m.",
+  "title": "Film Screening: Jurassic World Rebirth (2025)",
+  "venue": "King"
+ },
+ "cpl-6b20914f4f94b82ff05205a6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–6 p.m.",
+  "title": "Decorate Mardi Gras Masks",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b2091564f94b82ff05205b1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Find Your Balance: Gentle Tai Chi and Qigong",
+  "venue": "Bucktown-Wicker Park"
+ },
+ "cpl-6b20915f4f94b82ff05205b3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-22T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-24T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205ba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205bb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20915f4f94b82ff05205bc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-23T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20921e89c5d52f83604414": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Hardcover Japanese Stab Binding Session 1",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20921e89c5d52f83604415": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Hardcover Japanese Stab Binding Session 2",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b2092994f94b82ff05205f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Adult Book Club: Patternmaster by Octavia E. Butler",
+  "venue": "West Englewood"
+ },
+ "cpl-6b2092a0357d162f6abbcb2b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Bingo Night",
+  "venue": "Altgeld"
+ },
+ "cpl-6b20930d357d162f6abbcb3a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: The Running Man (2025)",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b20932d89c5d52f8360443a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "What's On My Ballot?",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b20932d89c5d52f8360443b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "What's On My Ballot?",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b20934b3c44772f5f562947": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f562948": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f562949": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-29T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-31T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f56294f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f562950": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f562951": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-30T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b20934b3c44772f5f562952": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-28T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b2093553c44772f5f562954": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Adult Craft Night: Junk Journaling",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b2093644f94b82ff052061f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Budlong Game Night",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b2093654f94b82ff0520620": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Budlong Game Night",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b2093654f94b82ff0520621": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Budlong Game Night",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b20940e4f94b82ff052064d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff052064e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff052064f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520650": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520651": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520652": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-22T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520653": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520654": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-24T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520655": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520656": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520657": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-23T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b20940e4f94b82ff0520658": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-28T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Memories Matter!",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b2094283c44772f5f5629c1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2:45 p.m.",
+  "title": "Film Screening: The End of Oak Street (2026)",
+  "venue": "Avalon"
+ },
+ "cpl-6b2094484f94b82ff052067a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Now You See Me: Now You Don't (2025)",
+  "venue": "West Belmont"
+ },
+ "cpl-6b20948689c5d52f836044f4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: Frozen (2013)",
+  "venue": "Pullman"
+ },
+ "cpl-6b209490357d162f6abbcbd3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-22T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-24T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbd9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbda": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbdb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-23T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b209490357d162f6abbcbdc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-28T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "Merlo"
+ },
+ "cpl-6b2094ad3c44772f5f5629f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film Screening: Paw Patrol: The Dino Movie (2026)",
+  "venue": "West Lawn"
+ },
+ "cpl-6b2094c23c44772f5f5629fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Skyfall (2012)",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2094ca357d162f6abbcbea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Discussion: Murder Takes a Vacation",
+  "venue": "Dunning"
+ },
+ "cpl-6b20952b3c44772f5f5629ff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:15 p.m.",
+  "title": "Adult Book Club: Hotel Nantucket",
+  "venue": "Canaryville"
+ },
+ "cpl-6b20954989c5d52f83604521": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3:30 p.m.",
+  "title": "Star Wars: The Mandalorian and Grogu (2026)",
+  "venue": "Toman"
+ },
+ "cpl-6b2095523c44772f5f562a03": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3:30 p.m.",
+  "title": "New Year Craft Swap",
+  "venue": "Roden"
+ },
+ "cpl-6b2095734f94b82ff0520734": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095734f94b82ff0520735": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095734f94b82ff0520736": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-27T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095734f94b82ff0520737": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-24T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095734f94b82ff0520738": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-22T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095734f94b82ff0520739": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-26T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12:30 p.m.",
+  "title": "Crochet Circle",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b20957e3c44772f5f562a06": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Spry Society: Conversation and Games for Older Adults",
+  "venue": "Edgewater"
+ },
+ "cpl-6b209594357d162f6abbcc0b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Fantastic Four: First Steps (2025)",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b2095b63c44772f5f562a0d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:45 p.m.",
+  "title": "Classic Film Screening: Big Night (1996)",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b2095bf357d162f6abbcc17": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "Memory Café",
+  "venue": "Lincoln Park"
+ },
+ "cpl-6b2095f489c5d52f83604565": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:30 p.m.",
+  "title": "Film Screening: Masters of the Universe (2026)",
+  "venue": "Chicago Lawn"
+ },
+ "cpl-6b2096123c44772f5f562a11": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Community Cinema: From the World of John Wick: Ballerina (2025)",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b20961d3c44772f5f562a13": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Senior Book Club: The Berry Pickers",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b20962489c5d52f836045d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-26T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-26T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-23T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-28T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-25T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-23T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-27T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-24T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-22T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b20962489c5d52f836045db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-26T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Puzzle Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b2096333c44772f5f562a21": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–4 p.m.",
+  "title": "Piece by Piece: Speed Puzzling Competition",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b20963c89c5d52f836045dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Literary Lounge Book Club: Memoir",
+  "venue": "Chinatown"
+ },
+ "cpl-6b2096433c44772f5f562a2f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Computer Literacy Class",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b20964c357d162f6abbcc25": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "January Adult Book Discussion: Whistler by Ann Patchett",
+  "venue": "Bucktown-Wicker Park"
+ },
+ "cpl-6b2096534f94b82ff0520756": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3:30 p.m.",
+  "title": "BINGO! Adult Game Day",
+  "venue": "Beverly"
+ },
+ "cpl-6b20965c89c5d52f836045df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Weird Book Club at Rogers Park Social",
+  "venue": "Rogers Park Social"
+ },
+ "cpl-6b20965c89c5d52f836045e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Weird Book Club at Rogers Park Social",
+  "venue": "Rogers Park Social"
+ },
+ "cpl-6b20965c89c5d52f836045e1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Weird Book Club at Rogers Park Social",
+  "venue": "Rogers Park Social"
+ },
+ "cpl-6b20965c89c5d52f836045e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Weird Book Club at Rogers Park Social",
+  "venue": "Rogers Park Social"
+ },
+ "cpl-6b20965c89c5d52f836045e3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Weird Book Club at Rogers Park Social",
+  "venue": "Rogers Park Social"
+ },
+ "cpl-6b20966989c5d52f836045f2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-29T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-26T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-28T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-26T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-30T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-27T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-25T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b20966989c5d52f836045fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-29T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Monday Book Club",
+  "venue": "Edgewater"
+ },
+ "cpl-6b2096713c44772f5f562a3c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Café Book Club: Something From Nothing",
+  "venue": "Lincoln Park"
+ },
+ "cpl-6b2096943c44772f5f562a48": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a49": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-16T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a4f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-18T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a50": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-15T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a51": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-20T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a52": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-17T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096943c44772f5f562a53": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-15T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Book Club",
+  "venue": "Austin-Irving"
+ },
+ "cpl-6b2096a03c44772f5f562a55": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Adult Craft Night: Vision Boards",
+  "venue": "King"
+ },
+ "cpl-6b2096c64f94b82ff052079c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff052079d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff052079e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff052079f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-16T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-18T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096c64f94b82ff05207a7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-16T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Club | Club de lectura para adultos",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b2096cd357d162f6abbcc88": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b2096cd357d162f6abbcc89": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b2096cd357d162f6abbcc8a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T12:00:00-05:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b20988689c5d52f836046b8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046ba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046bb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046bc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046bd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-16T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046be": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046bf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-18T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046c0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-15T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046c1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-20T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046c2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-17T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b20988689c5d52f836046c3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-15T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Spice Cabinet: Romance Book Discussion",
+  "venue": "Clearing"
+ },
+ "cpl-6b2098a289c5d52f836046ca": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Brave (2012)",
+  "venue": "Toman"
+ },
+ "cpl-6b2098a94f94b82ff0520828": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff0520829": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff052082f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff0520830": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff0520831": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff0520832": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-16T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098a94f94b82ff0520833": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-21T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Craft Night",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2098af4f94b82ff0520835": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Gel Plate Monoprinting for Adults",
+  "venue": "West Englewood"
+ },
+ "cpl-6b2098b84f94b82ff0520838": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Craft Night: Pressed Flower Bookmark",
+  "venue": "West Lawn"
+ },
+ "cpl-6b2098c689c5d52f836046cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Senior Planet: Is that AI?",
+  "venue": "Lozano"
+ },
+ "cpl-6b2098cf357d162f6abbccd4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b2098cf357d162f6abbccd5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b2098cf357d162f6abbccd6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Stitch Together",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b2098d5357d162f6abbccd8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Bingo",
+  "venue": "Pullman"
+ },
+ "cpl-6b2098dc4f94b82ff052083f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "THIN Book Club: The Unselected Journals of Emma M. Lion, Volume 1",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b2098ef3c44772f5f562ad9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: Selma (2014)",
+  "venue": "Pullman"
+ },
+ "cpl-6b20994d4f94b82ff0520846": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3:30 p.m.",
+  "title": "Film Screening: Selma (2014)",
+  "venue": "King"
+ },
+ "cpl-6b20995a357d162f6abbccde": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Urban Fantasy/Horror Book Club: The Macabre",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b209978357d162f6abbcce4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Cricut Class: Decorate a Winter Hat",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b20999789c5d52f836046dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Adult Book Discussion: Martyr!",
+  "venue": "Merlo"
+ },
+ "cpl-6b2099ed3c44772f5f562b12": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b13": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b14": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b15": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b16": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-12T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b17": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-09T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b18": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-14T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b19": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-11T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b1a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-08T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b1b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-13T19:00:00-05:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b1c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-10T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2099ed3c44772f5f562b1d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-08T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b209a1589c5d52f836046f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film Screening: Dog Man (2025)",
+  "venue": "West Lawn"
+ },
+ "cpl-6b209a3d4f94b82ff05208c6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Soul (2020)",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b209a4d4f94b82ff05208c9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Is a Rollover Right For You?",
+  "venue": "Avalon"
+ },
+ "cpl-6b209a5c4f94b82ff05208cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208cc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208cf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-15T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-20T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-17T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-19T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a5c4f94b82ff05208d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-16T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Cookbook Club",
+  "venue": "West Belmont"
+ },
+ "cpl-6b209a704f94b82ff05208dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:30 p.m.",
+  "title": "Film Screening: Wicked: For Good (2025)",
+  "venue": "Canaryville"
+ },
+ "cpl-6b209a7e357d162f6abbcd13": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Community Yoga with Collective Yoga Co-Op",
+  "venue": "Lincoln Park"
+ },
+ "cpl-6b209aa53c44772f5f562b4f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Spanish Conversation Group",
+  "venue": "West Loop"
+ },
+ "cpl-6b209aa53c44772f5f562b50": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Spanish Conversation Group",
+  "venue": "West Loop"
+ },
+ "cpl-6b209aa53c44772f5f562b51": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Spanish Conversation Group",
+  "venue": "West Loop"
+ },
+ "cpl-6b209aa53c44772f5f562b52": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Spanish Conversation Group",
+  "venue": "West Loop"
+ },
+ "cpl-6b209aa53c44772f5f562b53": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Spanish Conversation Group",
+  "venue": "West Loop"
+ },
+ "cpl-6b209aad4f94b82ff05208e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Free Plus Size Clothing Swap",
+  "venue": "Clearing"
+ },
+ "cpl-6b209ab74f94b82ff05208e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Adult and Senior Coloring",
+  "venue": "Canaryville"
+ },
+ "cpl-6b209ac9357d162f6abbcd22": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-18T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Digital Jigsaw",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b209af83c44772f5f562b87": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Film Screening: The Breadwinner (2026)",
+  "venue": "Chicago Lawn"
+ },
+ "cpl-6b209b07357d162f6abbcd33": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Silent Book Club",
+  "venue": "Independence"
+ },
+ "cpl-6b209b163c44772f5f562b89": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Chair Yoga with Melody Farmer",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b209b20357d162f6abbcd38": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Tabletop Game Club: Bananagrams",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b209b29357d162f6abbcd45": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Candle Making",
+  "venue": "Lozano"
+ },
+ "cpl-6b209b603c44772f5f562b8b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "DIY Rose Petal Bath Salts",
+  "venue": "Douglass"
+ },
+ "cpl-6b209bd63c44772f5f562c13": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-22T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Mindful Yoga",
+  "venue": "Near North"
+ },
+ "cpl-6b209c143c44772f5f562c1e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Retro Game Day: Tabletop Game Play",
+  "venue": "Near North"
+ },
+ "cpl-6b209c143c44772f5f562c1f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Retro Game Day: Tabletop Game Play",
+  "venue": "Near North"
+ },
+ "cpl-6b209c143c44772f5f562c20": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Retro Game Day: Tabletop Game Play",
+  "venue": "Near North"
+ },
+ "cpl-6b209c143c44772f5f562c21": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Retro Game Day: Tabletop Game Play",
+  "venue": "Near North"
+ },
+ "cpl-6b209c143c44772f5f562c22": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Retro Game Day: Tabletop Game Play",
+  "venue": "Near North"
+ },
+ "cpl-6b209c1e89c5d52f8360482a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Near North Book Discussion: The God of the Woods",
+  "venue": "Near North"
+ },
+ "cpl-6b209c1e89c5d52f8360482b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Near North Book Discussion: The God of the Woods",
+  "venue": "Near North"
+ },
+ "cpl-6b209c1e89c5d52f8360482c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Near North Book Discussion: The God of the Woods",
+  "venue": "Near North"
+ },
+ "cpl-6b209c1e89c5d52f8360482d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-10T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Near North Book Discussion: The God of the Woods",
+  "venue": "Near North"
+ },
+ "cpl-6b209c1e89c5d52f8360482e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-08T11:00:00-05:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Near North Book Discussion: The God of the Woods",
+  "venue": "Near North"
  },
  "loc-421542-202612031000": {
   "city": "Washington",
@@ -43251,6 +47247,15 @@
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-21T18:45:00-05:00",
+  "state": "NY",
+  "time": "6:45 p.m.–8:30 p.m.",
+  "title": "Harlem Run: Monday Night Run",
+  "venue": "Marcus Garvey Park"
+ },
+ "nyc-2183291": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-28T18:45:00-05:00",
   "state": "NY",
   "time": "6:45 p.m.–8:30 p.m.",
   "title": "Harlem Run: Monday Night Run",
