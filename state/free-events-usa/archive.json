@@ -28468,10 +28468,10 @@
  "cpl-6b1067e82c76170041d079c7": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2026-12-17T15:45:00-06:00",
+  "start": "2027-01-04T16:00:00-06:00",
   "state": "IL",
-  "time": "3:45 p.m.–5:45 p.m.",
-  "title": "Film Screening: The Best Christmas Pageant Ever (2024)",
+  "time": "4 p.m.–6:45 p.m.",
+  "title": "Film Screening: Paw Patrol: The Dino Movie (2026)",
   "venue": "Greater Grand Crossing"
  },
  "cpl-6b10682c6aa6bd003a31fe48": {
@@ -38101,7 +38101,7 @@
   "start": "2027-01-27T18:30:00-06:00",
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
-  "title": "Cookbook Club",
+  "title": "Cookbook Club: Good Things",
   "venue": "Humboldt Park"
  },
  "cpl-6b1ff8be12cb5700450e9724": {
@@ -38110,7 +38110,7 @@
   "start": "2027-02-24T18:30:00-06:00",
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
-  "title": "Cookbook Club",
+  "title": "Cookbook Club: Garlic, Olive Oil + Everything Mediterranean",
   "venue": "Humboldt Park"
  },
  "cpl-6b1ff8be12cb5700450e9725": {
@@ -38119,7 +38119,7 @@
   "start": "2027-03-31T18:30:00-05:00",
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
-  "title": "Cookbook Club",
+  "title": "Cookbook Club: Baking and the Meaning of Life",
   "venue": "Humboldt Park"
  },
  "cpl-6b1ff8be12cb5700450e9726": {
@@ -39703,7 +39703,7 @@
   "start": "2027-01-23T14:00:00-06:00",
   "state": "IL",
   "time": "2 p.m.–3 p.m.",
-  "title": "Adult Book Discussion",
+  "title": "Adult Book Discussion: The Age of Innocence",
   "venue": "Harold Washington Library Center"
  },
  "cpl-6b208d3c89c5d52f83604210": {
@@ -39712,7 +39712,7 @@
   "start": "2027-02-27T14:00:00-06:00",
   "state": "IL",
   "time": "2 p.m.–3 p.m.",
-  "title": "Adult Book Discussion",
+  "title": "Adult Book Discussion: Love",
   "venue": "Harold Washington Library Center"
  },
  "cpl-6b208d3c89c5d52f83604211": {
@@ -39721,7 +39721,7 @@
   "start": "2027-03-27T14:00:00-05:00",
   "state": "IL",
   "time": "2 p.m.–3 p.m.",
-  "title": "Adult Book Discussion",
+  "title": "Adult Book Discussion: My Heart is a Chainsaw",
   "venue": "Harold Washington Library Center"
  },
  "cpl-6b208d3c89c5d52f83604212": {
@@ -40189,7 +40189,7 @@
   "start": "2027-01-26T13:00:00-06:00",
   "state": "IL",
   "time": "1 p.m.–2 p.m.",
-  "title": "Adult Book Club",
+  "title": "Adult Book Club: The Dutch House (2019)",
   "venue": "Vodak-East Side"
  },
  "cpl-6b20934b3c44772f5f562948": {
@@ -41270,7 +41270,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046b9": {
   "city": "Chicago",
@@ -41279,7 +41279,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046ba": {
   "city": "Chicago",
@@ -41288,7 +41288,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046bb": {
   "city": "Chicago",
@@ -41297,7 +41297,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046bc": {
   "city": "Chicago",
@@ -41306,7 +41306,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046bd": {
   "city": "Chicago",
@@ -41315,7 +41315,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046be": {
   "city": "Chicago",
@@ -41324,7 +41324,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046bf": {
   "city": "Chicago",
@@ -41333,7 +41333,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046c0": {
   "city": "Chicago",
@@ -41342,7 +41342,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046c1": {
   "city": "Chicago",
@@ -41351,7 +41351,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046c2": {
   "city": "Chicago",
@@ -41360,7 +41360,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b20988689c5d52f836046c3": {
   "city": "Chicago",
@@ -41369,7 +41369,7 @@
   "state": "IL",
   "time": "6:30 p.m.–7:30 p.m.",
   "title": "Spice Cabinet: Romance Book Discussion",
-  "venue": "Clearing"
+  "venue": "Chicago Public Library"
  },
  "cpl-6b2098a289c5d52f836046ca": {
   "city": "Chicago",
@@ -42082,6 +42082,4389 @@
   "title": "Near North Book Discussion: The God of the Woods",
   "venue": "Near North"
  },
+ "cpl-6b2181fb3c44772f5f5645d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b2181fb3c44772f5f5645d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-21T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b2181fb3c44772f5f5645d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-21T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b2181fb3c44772f5f5645d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-18T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b2181fb3c44772f5f5645d8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-16T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b2181fb3c44772f5f5645d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-20T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Near North"
+ },
+ "cpl-6b21824d89c5d52f8360630e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f8360630f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606310": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606311": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606312": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606313": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-14T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606314": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-12T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606315": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-09T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606316": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-13T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606317": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-11T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606318": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b21824d89c5d52f83606319": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-13T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Cookbook Club",
+  "venue": "Dunning"
+ },
+ "cpl-6b2182623c44772f5f5645e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Learn to Knit",
+  "venue": "Altgeld"
+ },
+ "cpl-6b2182623c44772f5f5645e1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Learn to Knit",
+  "venue": "Altgeld"
+ },
+ "cpl-6b2182623c44772f5f5645e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Learn to Knit",
+  "venue": "Altgeld"
+ },
+ "cpl-6b21828d3c44772f5f5645eb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Genre Book Club for Adults: Life Stories (Biography and Memoir)",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2182b93c44772f5f564611": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564612": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564613": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564614": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564615": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564616": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-14T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564617": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-12T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564618": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-09T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f564619": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-13T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f56461a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-11T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f56461b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-08T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2182b93c44772f5f56461c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-13T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Make a Rug",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b2183074f94b82ff05226e3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b2183074f94b82ff05226e4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-14T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b2183074f94b82ff05226e5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-14T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Stitch Circle",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b21830e4f94b82ff05226ee": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Book Appétit: A Cookbook Book Club",
+  "venue": "Mayfair"
+ },
+ "cpl-6b21832c89c5d52f836063a9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Smoke Signals (1998)",
+  "venue": "West Belmont"
+ },
+ "cpl-6b2183713c44772f5f564651": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Cine en Español: Dora And The Lost City Of Gold (2019)",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b218389357d162f6abbe85a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Financial Goals : Starting 2027 Strong",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b2183a889c5d52f836063c2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11:30 a.m.",
+  "title": "Club de Libros en Español: Dharma para la vida diaria",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b2183c83c44772f5f56466c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T18:15:00-06:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183c83c44772f5f56466d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:15:00-06:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183c83c44772f5f56466e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T18:15:00-06:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183c83c44772f5f56466f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T18:15:00-06:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183c83c44772f5f564670": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T18:15:00-06:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183c83c44772f5f564671": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T18:15:00-05:00",
+  "state": "IL",
+  "time": "6:15 p.m.–7:30 p.m.",
+  "title": "Writing Circle",
+  "venue": "Manning"
+ },
+ "cpl-6b2183e33c44772f5f564681": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film Screening: Ice Age (2002)",
+  "venue": "West Lawn"
+ },
+ "cpl-6b2183f03c44772f5f564687": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Avalon Cookbook Club:HOMAGE : Recipes+ Stories From an Amish Soul Food Kitchen",
+  "venue": "Avalon"
+ },
+ "cpl-6b21841e4f94b82ff0522728": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3 p.m.",
+  "title": "Book Swap",
+  "venue": "Chinatown"
+ },
+ "cpl-6b2184474f94b82ff0522732": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Super Mario Galaxy Movie (2026)",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b218783357d162f6abbea1a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Calm, Not Scared: Helping Your Parents Outsmart Scammers",
+  "venue": "South Shore"
+ },
+ "cpl-6b2188193c44772f5f564752": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Book Discussion: Trespasses",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b2188324f94b82ff05227d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Composting in Chicago",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b2188d34f94b82ff0522847": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Big Hero 6 (2014)",
+  "venue": "Toman"
+ },
+ "cpl-6b2188f84f94b82ff0522856": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3:15 p.m.",
+  "title": "Film Screening: The Unbreakable Boy (2024)",
+  "venue": "King"
+ },
+ "cpl-6b218bc1357d162f6abbeb46": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Adult Coloring Crafts",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b219cf6357d162f6abbf336": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-26T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:30 p.m.",
+  "title": "English Language Learning (ELL/ESL) Course/Curso de Inglés",
+  "venue": "Portage-Cragin"
+ },
+ "cpl-6b219fa789c5d52f83606d8e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-07T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2:30 p.m.",
+  "title": "Sweethearts Scavenger Hunt for Adults and Teens",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b219fc489c5d52f83606d94": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "DIY Perpetual Calendar",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b219fcc4f94b82ff0523137": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-06T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "Cook by the Book Discussion: The Book of Pizza",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b219ff53c44772f5f564f85": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–5 p.m.",
+  "title": "Grab and Go: Science Curiosity Kit for Superheroes",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b21a6523c44772f5f565072": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Crafts for Grown-Ups: Let's Learn About Quillwork",
+  "venue": "Bucktown-Wicker Park"
+ },
+ "cpl-6b21a6993c44772f5f565085": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:45 p.m.",
+  "title": "Film Screening: Wicked (2024)",
+  "venue": "Canaryville"
+ },
+ "cpl-6b21a6b83c44772f5f565092": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "Film Screening: Shane (1953)",
+  "venue": "Mayfair"
+ },
+ "cpl-6b21aaca357d162f6abbf5dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-17T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Film Screening: This Christmas (2007)",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b21ab3d821b6e002c12b47c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T19:00:00-06:00",
+  "state": "IL",
+  "time": "7 p.m.–8 p.m.",
+  "title": "Adult Book Discussion Group at Pete's Pizza #2",
+  "venue": "Pete's Pizza #2"
+ },
+ "cpl-6b21ab8712cb5700450efba4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efba5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efba6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efba7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efba8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efba9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbaa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbab": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbad": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-29T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbae": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-05T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbaf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-26T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-03T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-24T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-07T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-14T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbb9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-28T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-12T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbbb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbbc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-26T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbbd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-02T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbbe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-09T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbbf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-16T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-23T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-30T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-27T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-04T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-11T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-18T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-25T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbc9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-01T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbca": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-08T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbcb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-15T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbcc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbcd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-29T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbcf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-13T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbd0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21ab8712cb5700450efbd1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-27T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "ESL: English Language Conversation Practice",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21aba8821b6e002c12b48d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "ESL Conversation Cafe With Aquinas Literacy Center",
+  "venue": "Chinatown"
+ },
+ "cpl-6b21abfea2cc91003a56af34": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–7:45 p.m.",
+  "title": "Film Screening: Michael (2026)",
+  "venue": "Bucktown-Wicker Park"
+ },
+ "cpl-6b21ac3412cb5700450efbf5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Creating Better Resumes",
+  "venue": "West Englewood"
+ },
+ "cpl-6b21ac3412cb5700450efbf6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Creating Better Resumes",
+  "venue": "West Englewood"
+ },
+ "cpl-6b21ac50bc2a230033577b9c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577b9d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577b9e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577b9f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-29T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-05T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-19T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577ba9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-26T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577baa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-03T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bab": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-17T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bad": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-24T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bae": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-07T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577baf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-14T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-21T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-28T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-12T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-19T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-26T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-02T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-09T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-16T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-23T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bb9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-30T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-13T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bbb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-20T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bbc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-27T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bbd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-04T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bbe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-11T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bbf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-18T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-25T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-01T13:00:00-05:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-08T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-15T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-22T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-29T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-06T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-13T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-20T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ac50bc2a230033577bc9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-27T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Novel Needles: Knit, Crochet and Stitchery Group",
+  "venue": "Roden"
+ },
+ "cpl-6b21ad0f3c44772f5f565310": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Explore New Career Training Opportunities",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b21ad0f3c44772f5f565311": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Explore New Career Training Opportunities",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b21ae1812cb5700450efc40": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: New Year's Eve (2011)",
+  "venue": "Pullman"
+ },
+ "cpl-6b21b179821b6e002c12b5ff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: Incredibles 2 (2018)",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b21b27ebc2a230033577d78": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-21T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–8 p.m.",
+  "title": "Grab and Go: Kente Ornament",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b21b27ebc2a230033577d79": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-28T09:00:00-06:00",
+  "state": "IL",
+  "time": "9 a.m.–8 p.m.",
+  "title": "Grab and Go: Kente Ornament",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b21b2bea2cc91003a56b2c1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Gremlins (1984)",
+  "venue": "Toman"
+ },
+ "cpl-6b21b2fc12cb5700450efdac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Little Women (2019)",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b21b347a2cc91003a56b2d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4 p.m.",
+  "title": "Film Screening: Disclosure Day (2026)",
+  "venue": "King"
+ },
+ "cpl-6b21b376a2cc91003a56b2de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–4:15 p.m.",
+  "title": "Film Screening: Dune (2021)",
+  "venue": "Independence"
+ },
+ "cpl-6b21b3bf821b6e002c12b694": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:45 p.m.",
+  "title": "Screen and Stitch: Bridget Jones's Diary (2001)",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21b409821b6e002c12b6b3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: The Spy Who Came in from the Cold (1965)",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b21c543357d162f6abc0545": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "We Could Have Nice Things: Public Bathrooms",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b21caf589c5d52f83608183": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Twisted Threads: Fiber Arts Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b21caf589c5d52f83608184": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-14T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Twisted Threads: Fiber Arts Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b21caf589c5d52f83608185": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-14T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Twisted Threads: Fiber Arts Club",
+  "venue": "Avalon"
+ },
+ "cpl-6b21cafe3c44772f5f565ecf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Mindful Yoga",
+  "venue": "Near North"
+ },
+ "cpl-6b21cafe3c44772f5f565ed0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Mindful Yoga",
+  "venue": "Near North"
+ },
+ "cpl-6b21cafe3c44772f5f565ed1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Mindful Yoga",
+  "venue": "Near North"
+ },
+ "cpl-6b21cafe3c44772f5f565ed2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Mindful Yoga",
+  "venue": "Near North"
+ },
+ "cpl-6b21cb6c357d162f6abc076c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4:30 p.m.",
+  "title": "Film Screening: Disclosure Day (2026)",
+  "venue": "Chicago Lawn"
+ },
+ "cpl-6b21cb7889c5d52f836081aa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Chicago Movie Theater History",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cb7f3c44772f5f565f11": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Computer Literacy Class",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b21cb9089c5d52f836081b8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–12 p.m.",
+  "title": "ESL Conversation Cafe With Aquinas Literacy Center",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b21cb9089c5d52f836081b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–12 p.m.",
+  "title": "ESL Conversation Cafe With Aquinas Literacy Center",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b21cb9089c5d52f836081ba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–12 p.m.",
+  "title": "ESL Conversation Cafe With Aquinas Literacy Center",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b21cb9089c5d52f836081bb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–12 p.m.",
+  "title": "ESL Conversation Cafe With Aquinas Literacy Center",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b21cb9e357d162f6abc0780": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Community Cinema: Winter's Tale (2014)",
+  "venue": "Back of the Yards"
+ },
+ "cpl-6b21cbb94f94b82ff05242fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff05242fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff05242fd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff05242fe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff05242ff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524300": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524301": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524302": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524303": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524304": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524305": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524306": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524307": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524308": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524309": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-22T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-29T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-06T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-13T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-20T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052430f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-27T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524310": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-03T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524311": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-10T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524312": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-17T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524313": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-24T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524314": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-01T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524315": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-08T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524316": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-15T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524317": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-22T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524318": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-29T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524319": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-05T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-12T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-19T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-26T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-02T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-09T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052431f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-16T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524320": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-23T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524321": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-30T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524322": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-07T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524323": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-14T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524324": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-21T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524325": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-28T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524326": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-04T18:30:00-05:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524327": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-11T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524328": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-18T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff0524329": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-02T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052432a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-09T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052432b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-16T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052432c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-23T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbb94f94b82ff052432d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-30T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:45 p.m.",
+  "title": "Knitting Class",
+  "venue": "Edgewater"
+ },
+ "cpl-6b21cbc389c5d52f836081d4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081d8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-10T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-08T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-12T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-09T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-14T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-11T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-09T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbc389c5d52f836081e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2028-01-13T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Crafting Circle",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b21cbd43c44772f5f565f55": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Adult Game Night",
+  "venue": "South Shore"
+ },
+ "cpl-6b21cbde3c44772f5f565f5b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3:15 p.m.",
+  "title": "Film Screening: Superman (2025)",
+  "venue": "Thurgood Marshall"
+ },
+ "cpl-6b21cbe33c44772f5f565f69": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Photography: Light and Shadow",
+  "venue": "West Englewood"
+ },
+ "cpl-6b21cbe33c44772f5f565f6a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Photography: Light and Shadow",
+  "venue": "West Englewood"
+ },
+ "cpl-6b21cbf6357d162f6abc07d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "An Introduction to Mindfulness",
+  "venue": "Logan Square"
+ },
+ "cpl-6b21cc1089c5d52f83608246": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f83608247": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f83608248": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f83608249": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-10T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-08T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-12T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-10T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-14T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-11T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f8360824f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-09T14:00:00-05:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f83608250": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc1089c5d52f83608251": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-11T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Adult Book Discussion",
+  "venue": "Northtown"
+ },
+ "cpl-6b21cc2a357d162f6abc07e9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Film Screening: The Snowman (2017)",
+  "venue": "Pullman"
+ },
+ "cpl-6b21cc394f94b82ff052441d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052441e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052441f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524420": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524421": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524422": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524423": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524424": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524425": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524426": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524427": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524428": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524429": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-22T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-29T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-06T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052442f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-13T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524430": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-20T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524431": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-27T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524432": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-03T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524433": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-10T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524434": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-17T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524435": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-24T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524436": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-01T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524437": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-08T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524438": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-15T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff0524439": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-22T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052443a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-29T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052443b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-05T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052443c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-12T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052443d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-19T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc394f94b82ff052443e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-26T11:30:00-05:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12:30 p.m.",
+  "title": "Chair Yoga",
+  "venue": "North Austin"
+ },
+ "cpl-6b21cc42357d162f6abc07ed": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Create a Junk Journal",
+  "venue": "Avalon"
+ },
+ "cpl-6b21cc4e357d162f6abc07fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Creating Your 2027 Vision Board",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc5c4f94b82ff0524441": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524442": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524443": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524444": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524445": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-05T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524446": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-12T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524447": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-19T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524448": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-26T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff0524449": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-05T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff052444a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-12T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff052444b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-19T12:00:00-05:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff052444c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-26T12:00:00-05:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc5c4f94b82ff052444d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-02T12:00:00-05:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "English Conversation Practice Group",
+  "venue": "Manning"
+ },
+ "cpl-6b21cc844f94b82ff052448c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "3D Modeling with Tinkercad",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc844f94b82ff052448d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "3D Modeling with Tinkercad",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc844f94b82ff052448e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-21T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "3D Modeling with Tinkercad",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc844f94b82ff052448f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-30T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "3D Modeling with Tinkercad",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc8a3c44772f5f565fd6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "Intro to Cricut Sticker Making or Heat Transfer",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc8a3c44772f5f565fd7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-14T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "Intro to Cricut Sticker Making or Heat Transfer",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc8a3c44772f5f565fd8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-20T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "Intro to Cricut Sticker Making or Heat Transfer",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc8a3c44772f5f565fd9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-08T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–2:30 p.m.",
+  "title": "Intro to Cricut Sticker Making or Heat Transfer",
+  "venue": "Gage Park"
+ },
+ "cpl-6b21cc933c44772f5f565feb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2:30 p.m.",
+  "title": "Korean Book Discussion: 매니악",
+  "venue": "Little Village"
+ },
+ "cpl-6b21cd3b3c44772f5f566028": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Lamination Station",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd3b3c44772f5f566029": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Lamination Station",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd3b3c44772f5f56602a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Lamination Station",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd3b3c44772f5f56602b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–4 p.m.",
+  "title": "Lamination Station",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd4189c5d52f83608367": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f83608368": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f83608369": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-02T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-07T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-04T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f8360836f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-01T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f83608370": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-06T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f83608371": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-03T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4189c5d52f83608372": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-01T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7:30 p.m.",
+  "title": "Game Night for Adults",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b21cd4989c5d52f83608374": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Vision Board Bingo",
+  "venue": "Greater Grand Crossing"
+ },
+ "cpl-6b21cd523c44772f5f566036": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f566037": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f566038": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f566039": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-02T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-07T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-04T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-01T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f56603f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-06T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f566040": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-03T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd523c44772f5f566041": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-01T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6:30 p.m.",
+  "title": "Pobody's Nerfect! Craft Club for Adults",
+  "venue": "Clearing"
+ },
+ "cpl-6b21cd5f357d162f6abc087f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Adult Craft Night: Vision Board",
+  "venue": "West Lawn"
+ },
+ "cpl-6b21cd653c44772f5f5660a0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Computer Basics Class",
+  "venue": "King"
+ },
+ "cpl-6b21cd653c44772f5f5660a1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Computer Basics Class",
+  "venue": "King"
+ },
+ "cpl-6b21cd653c44772f5f5660a2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Computer Basics Class",
+  "venue": "King"
+ },
+ "cpl-6b21cd653c44772f5f5660a3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Computer Basics Class",
+  "venue": "King"
+ },
+ "cpl-6b21cd6d357d162f6abc0888": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0889": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc088f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-23T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0890": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0891": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-09T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0892": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0893": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0894": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0895": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-06T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0896": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-13T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0897": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0898": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-27T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc0899": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-04T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-11T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-25T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-01T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-08T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc089f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-15T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-22T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-29T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-06T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-13T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-20T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-27T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-03T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-10T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-17T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08a9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-24T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08aa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-31T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08ab": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-07T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08ac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-14T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08ad": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-21T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08ae": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-28T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08af": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-05T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-12T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-19T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-26T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-02T16:30:00-05:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-09T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-16T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-23T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-30T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-07T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd6d357d162f6abc08b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-14T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Write About It! Writing Club",
+  "venue": "Chicago Public Library"
+ },
+ "cpl-6b21cd74357d162f6abc08dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Senior Planet: Intro to AI",
+  "venue": "Lozano"
+ },
+ "cpl-6b21cd81357d162f6abc08df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T01:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 a.m.–4 p.m.",
+  "title": "Film Screening: Green Book (2018)",
+  "venue": "Woodson Regional"
+ },
+ "cpl-6b21cd8e357d162f6abc08e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08e9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08eb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ec": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ed": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ee": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ef": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-28T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-12T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-26T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-02T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-09T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-16T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-23T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-30T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-07T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08fd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-14T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08fe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-21T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc08ff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-28T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0900": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-04T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0901": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-11T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0902": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-18T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0903": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-25T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0904": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-01T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0905": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-08T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0906": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-15T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0907": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-22T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0908": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-29T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0909": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-06T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-13T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-20T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-27T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-03T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-10T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc090f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0910": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-01T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0911": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-08T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0912": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-15T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0913": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-22T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd8e357d162f6abc0914": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-29T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Knit and Crochet Circle",
+  "venue": "Little Italy"
+ },
+ "cpl-6b21cd9b357d162f6abc0916": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Healthy Aging With Rush",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b21cda14f94b82ff05244f1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Adult Book Discussion: Right-Wing Women",
+  "venue": "Bezazian"
+ },
+ "cpl-6b21cdb24f94b82ff05244f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Bridgeport Knitting Circle",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b21cdb24f94b82ff05244f4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Bridgeport Knitting Circle",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b21cdb24f94b82ff05244f5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T18:30:00-06:00",
+  "state": "IL",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Bridgeport Knitting Circle",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b21cdb9357d162f6abc0938": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Junk Journaling Club",
+  "venue": "Manning"
+ },
+ "cpl-6b21cdb9357d162f6abc0939": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Junk Journaling Club",
+  "venue": "Manning"
+ },
+ "cpl-6b21cdb9357d162f6abc093a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-09T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "Junk Journaling Club",
+  "venue": "Manning"
+ },
+ "cpl-6b21ce004f94b82ff0524506": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-17T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "Teen Film Series- The Nightmare Before Christmas (1993)",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b21ce04357d162f6abc09af": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film: Forgotten Island (2026)",
+  "venue": "Archer Heights"
+ },
+ "cpl-6b21ce0a3c44772f5f56611f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film: WALL-E (2008)",
+  "venue": "Archer Heights"
+ },
+ "cpl-6b21ce0e357d162f6abc09b9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film: Puss in Boots (2011)",
+  "venue": "Archer Heights"
+ },
+ "cpl-6b21ce0f89c5d52f836083f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Flicks: Stuart Little (1999)",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b21ce104f94b82ff052452e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–3 p.m.",
+  "title": "Film Screening: Shrek (2001)",
+  "venue": "King"
+ },
+ "cpl-6b21ce1189c5d52f83608417": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Film: Holes (2003)",
+  "venue": "Archer Heights"
+ },
+ "cpl-6b21ce133c44772f5f56614a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Family Flicks: Teen Titans Go! & DC Super Hero Girls: Mayhem in the Multiverse (2022)",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b21ce1589c5d52f8360842a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Kids' Film Screening: Minions (2015)",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b21ce164f94b82ff0524549": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Film Screening: Dog Man (2025)",
+  "venue": "Chinatown"
+ },
  "loc-421542-202612031000": {
   "city": "Washington",
   "start": "2026-12-03T10:00:00-05:00",
@@ -42115,7 +46498,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202612311000": {
   "city": "Washington",
@@ -42124,7 +46507,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202701071000": {
   "city": "Washington",
@@ -42169,7 +46552,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202702111000": {
   "city": "Washington",
@@ -42205,7 +46588,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202703111000": {
   "city": "Washington",
@@ -42223,7 +46606,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202703251000": {
   "city": "Washington",
@@ -42232,7 +46615,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202612011000": {
   "city": "Washington",
@@ -42318,7 +46701,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
  },
  "loc-421545-202612181000": {
   "city": "Washington",
@@ -42354,7 +46737,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202612261000": {
   "city": "Washington",
@@ -42363,7 +46746,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202612291000": {
   "city": "Washington",
@@ -42372,7 +46755,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202612301000": {
   "city": "Washington",
@@ -42381,7 +46764,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202701021000": {
   "city": "Washington",
@@ -42543,7 +46926,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202702031000": {
   "city": "Washington",
@@ -42552,7 +46935,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202702051000": {
   "city": "Washington",
@@ -42561,7 +46944,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202702061000": {
   "city": "Washington",
@@ -42570,7 +46953,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202702091000": {
   "city": "Washington",
@@ -42579,7 +46962,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202702101000": {
   "city": "Washington",
@@ -42687,7 +47070,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703031000": {
   "city": "Washington",
@@ -42696,7 +47079,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703051000": {
   "city": "Washington",
@@ -42705,7 +47088,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703061000": {
   "city": "Washington",
@@ -42714,7 +47097,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703091000": {
   "city": "Washington",
@@ -42723,7 +47106,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703101000": {
   "city": "Washington",
@@ -42777,7 +47160,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703201000": {
   "city": "Washington",
@@ -42786,7 +47169,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703231000": {
   "city": "Washington",
@@ -42795,7 +47178,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703241000": {
   "city": "Washington",
@@ -42804,7 +47187,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703261000": {
   "city": "Washington",
@@ -42813,7 +47196,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202703271000": {
   "city": "Washington",
@@ -42822,7 +47205,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
  },
  "loc-421545-202703301000": {
   "city": "Washington",
@@ -42831,7 +47214,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
  },
  "loc-421545-202703311000": {
   "city": "Washington",
@@ -42840,7 +47223,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
  },
  "loc-421548-202612011000": {
   "city": "Washington",
@@ -42971,7 +47354,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202612291000": {
   "city": "Washington",
@@ -42980,7 +47363,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202612301000": {
   "city": "Washington",
@@ -42989,7 +47372,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202701021000": {
   "city": "Washington",
@@ -43492,7 +47875,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421551-202701071000": {
   "city": "Washington",
@@ -43626,7 +48009,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423236-202612241000": {
   "city": "Washington",
@@ -43635,7 +48018,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423236-202612311000": {
   "city": "Washington",
@@ -43689,7 +48072,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423236-202702111000": {
   "city": "Washington",
@@ -43725,7 +48108,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423236-202703111000": {
   "city": "Washington",
@@ -43734,7 +48117,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423236-202703181000": {
   "city": "Washington",
@@ -43743,7 +48126,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423236-202703251000": {
   "city": "Washington",
@@ -43752,7 +48135,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202612011000": {
   "city": "Washington",
@@ -43838,7 +48221,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202612181000": {
   "city": "Washington",
@@ -43847,7 +48230,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202612191000": {
   "city": "Washington",
@@ -43856,7 +48239,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202612221000": {
   "city": "Washington",
@@ -43865,7 +48248,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202612231000": {
   "city": "Washington",
@@ -43874,7 +48257,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202612261000": {
   "city": "Washington",
@@ -44063,7 +48446,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202702031000": {
   "city": "Washington",
@@ -44072,7 +48455,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202702051000": {
   "city": "Washington",
@@ -44081,7 +48464,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202702061000": {
   "city": "Washington",
@@ -44090,7 +48473,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202702091000": {
   "city": "Washington",
@@ -44099,7 +48482,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202702101000": {
   "city": "Washington",
@@ -44207,7 +48590,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703031000": {
   "city": "Washington",
@@ -44216,7 +48599,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703051000": {
   "city": "Washington",
@@ -44225,7 +48608,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703061000": {
   "city": "Washington",
@@ -44234,7 +48617,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703091000": {
   "city": "Washington",
@@ -44243,7 +48626,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703101000": {
   "city": "Washington",
@@ -44252,7 +48635,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703121000": {
   "city": "Washington",
@@ -44261,7 +48644,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703131000": {
   "city": "Washington",
@@ -44270,7 +48653,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703161000": {
   "city": "Washington",
@@ -44279,7 +48662,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703171000": {
   "city": "Washington",
@@ -44288,7 +48671,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703191000": {
   "city": "Washington",
@@ -44297,7 +48680,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703201000": {
   "city": "Washington",
@@ -44306,7 +48689,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703231000": {
   "city": "Washington",
@@ -44315,7 +48698,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703241000": {
   "city": "Washington",
@@ -44324,7 +48707,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703261000": {
   "city": "Washington",
@@ -44333,7 +48716,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj100"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202703271000": {
   "city": "Washington",
@@ -44342,7 +48725,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703301000": {
   "city": "Washington",
@@ -44351,7 +48734,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423245-202703311000": {
   "city": "Washington",
@@ -44360,7 +48743,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj100"
+  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
  },
  "loc-423247-202612011000": {
   "city": "Washington",
@@ -44446,7 +48829,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202612181000": {
   "city": "Washington",
@@ -44455,7 +48838,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202612191000": {
   "city": "Washington",
@@ -44464,7 +48847,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202612221000": {
   "city": "Washington",
@@ -44473,7 +48856,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202612231000": {
   "city": "Washington",
@@ -44482,7 +48865,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202612261000": {
   "city": "Washington",
@@ -44671,7 +49054,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202702031000": {
   "city": "Washington",
@@ -44680,7 +49063,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202702051000": {
   "city": "Washington",
@@ -44689,7 +49072,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202702061000": {
   "city": "Washington",
@@ -44698,7 +49081,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202702091000": {
   "city": "Washington",
@@ -44707,7 +49090,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202702101000": {
   "city": "Washington",
@@ -44815,7 +49198,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423247-202703031000": {
   "city": "Washington",
@@ -44824,7 +49207,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423247-202703051000": {
   "city": "Washington",
@@ -44833,7 +49216,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423247-202703061000": {
   "city": "Washington",
@@ -44842,7 +49225,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423247-202703091000": {
   "city": "Washington",
@@ -44851,7 +49234,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423247-202703101000": {
   "city": "Washington",
@@ -44860,7 +49243,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703121000": {
   "city": "Washington",
@@ -44869,7 +49252,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703131000": {
   "city": "Washington",
@@ -44878,7 +49261,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703161000": {
   "city": "Washington",
@@ -44887,7 +49270,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703171000": {
   "city": "Washington",
@@ -44896,7 +49279,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703191000": {
   "city": "Washington",
@@ -44950,7 +49333,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703301000": {
   "city": "Washington",
@@ -44959,7 +49342,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423247-202703311000": {
   "city": "Washington",
@@ -44968,7 +49351,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423250-202612031000": {
   "city": "Washington",
@@ -44994,7 +49377,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423250-202612241000": {
   "city": "Washington",
@@ -45003,7 +49386,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423250-202612311000": {
   "city": "Washington",
@@ -45057,7 +49440,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423250-202702111000": {
   "city": "Washington",
@@ -45093,7 +49476,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
  },
  "loc-423250-202703111000": {
   "city": "Washington",
@@ -45102,7 +49485,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
  },
  "loc-423250-202703181000": {
   "city": "Washington",
@@ -45198,7 +49581,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612181000": {
   "city": "Washington",
@@ -45207,7 +49590,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612191000": {
   "city": "Washington",
@@ -45216,7 +49599,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612221000": {
   "city": "Washington",
@@ -45225,7 +49608,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612231000": {
   "city": "Washington",
@@ -45657,7 +50040,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202703201000": {
   "city": "Washington",
@@ -45666,7 +50049,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202703231000": {
   "city": "Washington",
@@ -45675,7 +50058,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202703241000": {
   "city": "Washington",
@@ -45684,7 +50067,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202703261000": {
   "city": "Washington",
@@ -45832,7 +50215,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612171000": {
   "city": "Washington",
@@ -45841,7 +50224,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612181000": {
   "city": "Washington",
@@ -45850,7 +50233,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612191000": {
   "city": "Washington",
@@ -45859,7 +50242,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612211000": {
   "city": "Washington",
@@ -45868,7 +50251,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612221000": {
   "city": "Washington",
@@ -45877,7 +50260,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612231000": {
   "city": "Washington",
@@ -45886,7 +50269,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612241000": {
   "city": "Washington",
@@ -46462,7 +50845,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703111000": {
   "city": "Washington",
@@ -46471,7 +50854,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703121000": {
   "city": "Washington",
@@ -46480,7 +50863,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703131000": {
   "city": "Washington",
@@ -46489,7 +50872,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703151000": {
   "city": "Washington",
@@ -46498,7 +50881,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703161000": {
   "city": "Washington",
@@ -46507,7 +50890,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703171000": {
   "city": "Washington",
@@ -46516,7 +50899,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703181000": {
   "city": "Washington",
@@ -46525,7 +50908,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703191000": {
   "city": "Washington",
@@ -46534,7 +50917,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703201000": {
   "city": "Washington",
@@ -46543,7 +50926,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703221000": {
   "city": "Washington",
@@ -46552,7 +50935,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703231000": {
   "city": "Washington",
@@ -46561,7 +50944,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703241000": {
   "city": "Washington",
@@ -46570,7 +50953,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703251000": {
   "city": "Washington",
@@ -46579,7 +50962,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703261000": {
   "city": "Washington",
@@ -46588,7 +50971,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Thomas Jefferson Building, Southwest Gallery"
+  "venue": "Southwest Gallery, Thomas Jefferson Building"
  },
  "loc-423437-202703271000": {
   "city": "Washington",
@@ -46597,7 +50980,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703291000": {
   "city": "Washington",
@@ -46606,7 +50989,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703301000": {
   "city": "Washington",
@@ -46615,7 +50998,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703311000": {
   "city": "Washington",
@@ -46624,7 +51007,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423784-202612011400": {
   "city": "Washington",
@@ -46726,7 +51109,7 @@
   "state": "VA",
   "time": "7:30 p.m.–9:30 p.m.",
   "title": "A Christmas Story* (1983)",
-  "venue": "National Audio, Visual Conservation Center, Packard_Theater"
+  "venue": "Packard Campus, Packard_Theater, National Audio"
  },
  "loc-424028-202612181930": {
   "city": "Culpeper",
@@ -46735,7 +51118,7 @@
   "state": "VA",
   "time": "7:30 p.m.–10 p.m.",
   "title": "It's a Wonderful Life* (1946)",
-  "venue": "National Audio, Packard_Theater, Visual Conservation Center"
+  "venue": "Packard Campus, Packard_Theater, National Audio"
  },
  "loc-424031-202612191400": {
   "city": "Culpeper",
@@ -46745,6 +51128,24 @@
   "time": "2 p.m.–4 p.m.",
   "title": "A Christmas Story* (1983)",
   "venue": "National Audio, Packard_Theater, Visual Conservation Center"
+ },
+ "loc-424031-202612191930": {
+  "city": "Culpeper",
+  "source": "Library of Congress",
+  "start": "2026-12-19T19:30:00-05:00",
+  "state": "VA",
+  "time": "7:30 p.m.–9:30 p.m.",
+  "title": "A Christmas Story* (1983)",
+  "venue": "Packard Campus, Packard_Theater, National Audio"
+ },
+ "loc-424033-202612191400": {
+  "city": "Culpeper",
+  "source": "Library of Congress",
+  "start": "2026-12-19T14:00:00-05:00",
+  "state": "VA",
+  "time": "2 p.m.–4:30 p.m.",
+  "title": "It's a Wonderful Life* (1946)",
+  "venue": "Packard Campus, Packard_Theater, National Audio"
  },
  "loc-424033-202612191930": {
   "city": "Culpeper",
@@ -47043,6 +51444,15 @@
   "title": "NYRR Open Run: Brooklyn Bridge Park",
   "venue": "Brooklyn Bridge Park"
  },
+ "nyc-2097071": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-29T18:45:00-05:00",
+  "state": "NY",
+  "time": "6:45 p.m.–8 p.m.",
+  "title": "NYRR Open Run: Brooklyn Bridge Park",
+  "venue": "Brooklyn Bridge Park"
+ },
  "nyc-2097380": {
   "city": "Queens",
   "start": "2026-12-03T18:45:00-05:00",
@@ -47325,6 +51735,15 @@
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-24T07:30:00-05:00",
+  "state": "NY",
+  "time": "7:30 a.m.–8:30 a.m.",
+  "title": "Forest Fitness",
+  "venue": "Fort Tryon Park"
+ },
+ "nyc-2218052": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2026-12-29T07:30:00-05:00",
   "state": "NY",
   "time": "7:30 a.m.–8:30 a.m.",
   "title": "Forest Fitness",

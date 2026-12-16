@@ -1,8 +1,5 @@
 {
  "days": {
-  "2026-12-13": [
-   "/"
-  ],
   "2026-12-14": [],
   "2026-12-15": [
    "/",
@@ -15,6 +12,7 @@
    "/offers/chase-q4-grocery/",
    "/offers/chase-q4-red-cross/",
    "/stores/american-red-cross/"
-  ]
+  ],
+  "2026-12-16": []
  }
 }

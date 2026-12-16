@@ -568,6 +568,85 @@
   "summary": "This Notice of Funding Opportunity (NOFO) encourages the submission of collaborative research grant applications between investigators in the U.S. and Finland in areas of biomedical and behavioral research that are of mutual interest to the Research Council of Finland (RCF) and NIH under a bilateral partnership program. Proposed projects must be related to the programmatic interests of one or more of the participating NIH Institutes and Centers (ICs) based on their scientific missions and must also align with an area of interest identified by one of the RCF Finnish Research Flagships . Note while the Fogarty International Center (FIC) manages this program on behalf of NIH, FIC does not accept applications for this funding opportunity. The Research Project Grant (R01) mechanism supports discrete, specified, circumscribed projects based in scientific areas that represent the investigator's specific interests and competencies.",
   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)"
  },
+ "grants-360642": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.24R",
+   "93.HDR",
+   "93.HG1"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": null,
+  "closeDate": "2029-06-27",
+  "eligibility": [
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Special district governments",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "Private institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Independent school districts",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments",
+   "Small businesses"
+  ],
+  "estimatedFunding": "1,500,000",
+  "floor": null,
+  "id": "grants-360642",
+  "instrument": "Cooperative Agreement",
+  "number": "PAR-28-064",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-15",
+  "sourceId": "360642",
+  "summary": "This Notice of Funding Opportunity (NOFO) will establish new academic Centers of Excellence in Genomic Science (CEGS) to advance innovative genome research. Each CEGS will support a multi-investigator, interdisciplinary team to develop integrated, transformative genomic approaches addressing a significant biomedical problem. Projects must address a critical challenge in genomic science, genomic medicine, or computational genomics, through a highly innovative strategy with the potential to produce a major advance. The research will involve substantial scientific risk balanced by outstanding scientific and management plans and very high potential payoff. Each CEGS will develop novel technological or computational methods for generating or analyzing comprehensive genomic data sets; address genome-scale biomedical questions; or advance the application of genomic knowledge, data, and methods to understanding biological systems or improving clinical practice. Centers must focus on research areas distinct from those of previously funded CEGS or other major collaborative initiatives. In addition to achieving ambitious scientific goals, each CEGS will strengthen and expand the genomic science workforce by providing research education, dissemination, and outreach activities that enable researchers at all career stages to apply the methods, concepts, and knowledge developed by the Center.",
+  "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)"
+ },
+ "grants-360645": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.474",
+   "93.AG3"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "500,000",
+  "closeDate": "2027-06-01",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "For profit organizations other than small businesses",
+   "Independent school districts",
+   "Public housing authorities/Indian housing authorities",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Private institutions of higher education",
+   "City or township governments",
+   "State governments",
+   "Special district governments",
+   "County governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "2,500,000",
+  "floor": null,
+  "id": "grants-360645",
+  "instrument": "Cooperative Agreement",
+  "number": "RFA-AT-28-001",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-15",
+  "sourceId": "360645",
+  "summary": "Using the U24 funding mechanism, this NOFO will support interdisciplinary research networks to expand the resilience research community and accomplish high-impact scientific activities that foster an innovative, rigorous, and reproducible body of resilience research. Activities coordinated by the networks will include meetings, conferences, interdisciplinary cross-training, and research collaborations. The networks will also support innovative small-scale pilot projects to generate preliminary data in preparation for future NIH grant applications. Furthermore, the networks will engage in dissemination and outreach activities.",
+  "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)"
+ },
  "grants-360646": {
   "agency": "National Institutes of Health",
   "alns": [
@@ -1621,6 +1700,44 @@
   "sourceId": "362577",
   "summary": "This Notice of Funding Opportunity (NOFO) supports small business concerns (SBCs) in employing and developing early-career scientists as entrepreneurial Program Directors/Principal Investigators (PDs/PIs). In addition to supporting research and development efforts at the SBC, the award supports entrepreneurial development of the PD/PI.",
   "title": "Small Business Transition Grant for New Entrepreneurs (Parent R41/R42 Clinical Trial Optional)"
+ },
+ "grants-362722": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.EB5"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "750,000",
+  "closeDate": "2029-09-25",
+  "eligibility": [
+   "Native American tribal governments (Federally recognized)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "For profit organizations other than small businesses",
+   "State governments",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Independent school districts",
+   "Special district governments",
+   "County governments",
+   "City or township governments",
+   "Public housing authorities/Indian housing authorities",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Public and State controlled institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-362722",
+  "instrument": "Grant",
+  "number": "PAR-28-096",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-15",
+  "sourceId": "362722",
+  "summary": "This Notice of Funding Opportunity (NOFO) encourages grant applications for National Centers for Biomedical Imaging and Bioengineering (NCBIB). NCBIB are national resource centers for conducting research and development on new technologies that are driven by the needs of basic, translational, and/or clinical researchers. NCBIB also make their technologies available to other investigators, train members of the research community in the use of the technologies and disseminate the technologies broadly.",
+  "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)"
  },
  "grants-362731": {
   "agency": "Centers for Disease Control - NCHHSTP",
@@ -2930,5 +3047,106 @@
   "sourceId": "364395",
   "summary": "Questions regarding this Funding Opportunity Announcement (FOA) may be emailed to SCC7_FOA-ETA-27-12@dol.gov . We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.",
   "title": "Strengthening Community Colleges Training Grants (Round 7)"
+ },
+ "grants-364407": {
+  "agency": "Julia Carrico\nGrantor",
+  "alns": [
+   "12.800"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "1,500,000",
+  "closeDate": "2027-04-02",
+  "eligibility": [
+   "Small businesses",
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": null,
+  "floor": "300,000",
+  "id": "grants-364407",
+  "instrument": "Grant",
+  "number": "FA955027S003",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-15",
+  "sourceId": "364407",
+  "summary": "INQS program seeks revolutionary advancements in novel qubits to accelerate the realization of fault-tolerant quantum computing (FTQC). This program prioritizes investigating and addressing critical scientific questions that underpin the development of robust and scalable quantum computing technologies. Qubits for FTQC must meet stringent requirements due to the overhead imposed by quantum error correction. Proposed platforms must present a distinct and quantifiable advantage over current state-of-the-art methods.",
+  "title": "INnovations in Qubit Science for Fault Tolerant Quantum Computing (INQS)"
+ },
+ "grants-364408": {
+  "agency": "Advanced Research Projects Agency Energy",
+  "alns": [
+   "81.135"
+  ],
+  "categories": [
+   "Opportunity Zone Benefits",
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "6,000,000",
+  "closeDate": "2027-01-19",
+  "eligibility": [
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": "30,000,000",
+  "floor": "0",
+  "id": "grants-364408",
+  "instrument": "Cooperative Agreement, Other",
+  "number": "DE-FOA-0003669",
+  "numberOfAwards": "9",
+  "postedDate": "2026-12-15",
+  "sourceId": "364408",
+  "summary": "The Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) program seeks to unlock the abundant energy stored in solid carbon by supporting transformative, integrated carbon-fueled electricity generation systems. These systems would bypass the limitations of conventional heat engines to enable high-power, continuous, and cost-effective electricity generation from carbon-containing feedstocks. SOLIDD will support advances in fuel handling, electrochemical conversion, thermal management, and power delivery. The resulting technologies could improve energy delivery and enable new power generation systems fueled by carbon derived from domestically sourced coal, biomass, natural gas, and other abundant resources. SOLIDD is open to a broad range of technical approaches. SOLIDD does not prescribe a preferred energy conversion technology, electrochemical architecture, or feedstock-processing method. Technologies using coal-derived, biomass-derived, methane-derived, or other engineered solid carbon feedstocks are of interest, and they must enable commercially relevant systems that meet the energy and power-density targets of the program.",
+  "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD)"
+ },
+ "grants-364409": {
+  "agency": "Advanced Research Projects Agency Energy",
+  "alns": [
+   "81.135"
+  ],
+  "categories": [
+   "Opportunity Zone Benefits",
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "4,815,093",
+  "closeDate": "2027-01-19",
+  "eligibility": [
+   "Small businesses"
+  ],
+  "estimatedFunding": "30,000,000",
+  "floor": "335,937",
+  "id": "grants-364409",
+  "instrument": "Cooperative Agreement",
+  "number": "DE-FOA-0003670",
+  "numberOfAwards": "9",
+  "postedDate": "2026-12-15",
+  "sourceId": "364409",
+  "summary": "The Solid fuel Oxidation Leveraging Increased power and energy Density by Design (SOLIDD) program seeks to unlock the abundant energy stored in solid carbon by supporting transformative, integrated carbon-fueled electricity generation systems. These systems would bypass the limitations of conventional heat engines to enable high-power, continuous, and cost-effective electricity generation from carbon-containing feedstocks. SOLIDD will support advances in fuel handling, electrochemical conversion, thermal management, and power delivery. The resulting technologies could improve energy delivery and enable new power generation systems fueled by carbon derived from domestically sourced coal, biomass, natural gas, and other abundant resources. SOLIDD is open to a broad range of technical approaches. SOLIDD does not prescribe a preferred energy conversion technology, electrochemical architecture, or feedstock-processing method. Technologies using coal-derived, biomass-derived, methane-derived, or other engineered solid carbon feedstocks are of interest, and they must enable commercially relevant systems that meet the energy and power-density targets of the program. To view the NOFO in its entirety, please visit https://exchange.energy.gov/",
+  "title": "Solid fuel Oxidation Leveraging Increased power and energy Density by Design SBIR/STTR (SOLIDD SBIR/STTR)"
+ },
+ "grants-364410": {
+  "agency": "Idaho Field Office",
+  "alns": [
+   "81.121"
+  ],
+  "categories": [
+   "Energy"
+  ],
+  "ceiling": "44,907,918",
+  "closeDate": "2027-03-31",
+  "eligibility": [
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": "44,907,918",
+  "floor": "5,000,000",
+  "id": "grants-364410",
+  "instrument": "Cooperative Agreement",
+  "number": "DE-FOA-0003656",
+  "numberOfAwards": "8",
+  "postedDate": "2026-12-15",
+  "sourceId": "364410",
+  "summary": "To meet the future needs of the nuclear field, the nuclear energy workforce is estimated to require 375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet. The Nuclear Reactor Safety Training and Workforce Development Program round 2 targets university-led partnerships with industry, technical colleges, community colleges, and universities, with a special emphasis on academic institutions within 50 miles of an active nuclear power plant. All applications submitted under this NOFO must demonstrate a strong tie to at least one of the mission goals and highlight how it supports the program’s intended purpose to 1)Enable continued operation of existing U.S. nuclear reactors, 2) Enable deployment of advanced nuclear reactors, 3)Develop advanced nuclear fuel cycles and 4)Maintain U.S. leadership in nuclear energy technology",
+  "title": "Nuclear Reactor Safety Training and Workforce Development Program"
  }
 }
