@@ -80,6 +80,15 @@
   "title": "AniManga Club - Teen Anime/Manga Fans age 13-18 welcome!",
   "venue": "Austin Public Library"
  },
+ "apl-aplan-7788853": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T17:00:00-06:00",
+  "state": "TX",
+  "time": "5 p.m. (end time not in the source)",
+  "title": "APLAN - Austin Public Library LAN Party",
+  "venue": "Howson Branch"
+ },
  "apl-art-smart-season-special-7790070": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -97,6 +106,15 @@
   "time": "2 p.m. (end time not in the source)",
   "title": "Art Tour - @ the Central Library",
   "venue": "Central Library"
+ },
+ "apl-artists-journey-five-part-series-joseph-chen-7786619": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T17:30:00-06:00",
+  "state": "TX",
+  "time": "5:30 p.m. (end time not in the source)",
+  "title": "The Artist's Journey: A Five-Part Series with Joseph Chen - Class #5: Critique & Reception",
+  "venue": "Windsor Park Branch"
  },
  "apl-asl-practice-7775583": {
   "city": "Austin",
@@ -170,6 +188,15 @@
   "title": "Baby Social Hour - for non-walking babies from 0-12 months",
   "venue": "Twin Oaks Branch"
  },
+ "apl-baby-social-hour-7785940": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Baby Social Hour - for non-walking babies from 0-12 months",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-baby-social-hour-7786474": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -224,6 +251,15 @@
   "title": "Beginners Drumming Class",
   "venue": "Carver Branch"
  },
+ "apl-beginners-drumming-class-7786160": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-30T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Beginners Drumming Class",
+  "venue": "Carver Branch"
+ },
  "apl-beginning-spanish-class-7786583": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -273,6 +309,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Board Game Bash at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-board-game-bash-spicewood-springs-7779208": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T18:00:00-06:00",
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Board Game Bash at Spicewood Springs",
@@ -345,6 +390,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Terrazas Branch"
+ },
+ "apl-books-and-babies-7789551": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-30T12:30:00-06:00",
   "state": "TX",
   "time": "12:30 p.m. (end time not in the source)",
   "title": "Books and Babies",
@@ -557,10 +611,28 @@
   "title": "Computer Help - One on One computer assistance",
   "venue": "Pleasant Hill Branch"
  },
+ "apl-computer-help-7790673": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Computer Help - One on One computer assistance",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-computer-help-7791082": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-22T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Computer Help - One on One computer assistance",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-computer-help-7791083": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T10:00:00-06:00",
   "state": "TX",
   "time": "10 a.m. (end time not in the source)",
   "title": "Computer Help - One on One computer assistance",
@@ -764,6 +836,15 @@
   "title": "Early Literacy Playgroup",
   "venue": "Terrazas Branch"
  },
+ "apl-early-literacy-playgroup-7789547": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Terrazas Branch"
+ },
  "apl-early-literacy-playgroup-7789857": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -782,10 +863,28 @@
   "title": "Early Literacy Playgroup",
   "venue": "Menchaca Road Branch"
  },
+ "apl-early-literacy-playgroup-7789859": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Menchaca Road Branch"
+ },
  "apl-early-literacy-playtime-7788104": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-15T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playtime",
+  "venue": "Cepeda Branch"
+ },
+ "apl-early-literacy-playtime-7788105": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T10:00:00-06:00",
   "state": "TX",
   "time": "10 a.m. (end time not in the source)",
   "title": "Early Literacy Playtime",
@@ -867,6 +966,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-15T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Free ESL Class at Twin Oaks",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-free-esl-class-twin-oaks-7791304": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-22T09:30:00-06:00",
   "state": "TX",
   "time": "9:30 a.m. (end time not in the source)",
   "title": "Free ESL Class at Twin Oaks",
@@ -1007,6 +1115,15 @@
   "title": "Imagination Station - Library",
   "venue": "Twin Oaks Branch"
  },
+ "apl-intro-3d-printing-7789619": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Intro to 3D Printing - Learn how to 3D Model",
+  "venue": "Central Library"
+ },
  "apl-introduction-mahjong-7785259": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1115,6 +1232,15 @@
   "title": "Lego Lab",
   "venue": "Cepeda Branch"
  },
+ "apl-lego-lab-7788112": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T16:30:00-06:00",
+  "state": "TX",
+  "time": "4:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "Cepeda Branch"
+ },
  "apl-lego-lab-7789954": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1196,6 +1322,15 @@
   "title": "Mending Circle at Spicewood Springs",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-mending-circle-yarborough-7778088": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Mending Circle at Yarborough",
+  "venue": "Yarborough Branch"
+ },
  "apl-milwood-adult-sketch-night-7787364": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1263,6 +1398,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Terrazas Branch"
+ },
+ "apl-music-movement-7789550": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-30T10:30:00-06:00",
   "state": "TX",
   "time": "10:30 a.m. (end time not in the source)",
   "title": "Music & Movement",
@@ -1357,6 +1501,15 @@
   "time": "11:30 a.m. (end time not in the source)",
   "title": "Parenting Hour - Parenting through the Holidays",
   "venue": "Windsor Park Branch"
+ },
+ "apl-person-virtual-true-crime-book-club-7779847": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "In Person & Virtual True Crime Book Club - Elegy for Mary Turner/Williams",
+  "venue": "Menchaca Road Branch"
  },
  "apl-piano-caroling-library-7790397": {
   "city": "Austin",
@@ -1466,6 +1619,15 @@
   "title": "Practiquemos Español at Spicewood Springs",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-practiquemos-espanol-spicewood-springs-7782901": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Practiquemos Español at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
  "apl-preschool-imagination-station-7784342": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1556,6 +1718,15 @@
   "title": "Seed Gathering",
   "venue": "Carver Branch"
  },
+ "apl-senior-book-club-7778937": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Senior Book Club - Formerly WellMed Senior Book Club",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-senior-social-hour-7784221": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1600,6 +1771,15 @@
   "time": "2 p.m. (end time not in the source)",
   "title": "Sew Much Fun: Pocket Frog and Toad plushies",
   "venue": "Spicewood Springs Branch"
+ },
+ "apl-sew-much-fun-stars-7790140": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Sew Much Fun: Stars",
+  "venue": "Ruiz Branch"
  },
  "apl-sound-bath-meditation-7779933": {
   "city": "Austin",
@@ -1664,6 +1844,15 @@
   "title": "Spicewood Springs Mystery Book Club",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-spicy-reads-book-club-7790782": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Spicy Reads Book Club",
+  "venue": "University Hills Branch"
+ },
  "apl-steeped-books-7775981": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1677,6 +1866,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-22T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Steeped In Books",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-steeped-books-7775983": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T14:00:00-06:00",
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Steeped In Books",
@@ -1745,6 +1943,15 @@
   "title": "Talk Time",
   "venue": "Twin Oaks Branch"
  },
+ "apl-talk-time-7775454": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-28T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Talk Time",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-talk-time-7784459": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1794,6 +2001,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-22T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Tech Savvy Seniors",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-tech-savvy-seniors-7775518": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T09:30:00-06:00",
   "state": "TX",
   "time": "9:30 a.m. (end time not in the source)",
   "title": "Tech Savvy Seniors",
@@ -1889,6 +2105,15 @@
   "title": "Tin Ornament Embossing",
   "venue": "Cepeda Branch"
  },
+ "apl-toddler-free-play-7790115": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T09:15:00-06:00",
+  "state": "TX",
+  "time": "9:15 a.m. (end time not in the source)",
+  "title": "Toddler Free Play",
+  "venue": "Southeast Branch"
+ },
  "apl-toddler-storytime-7786402": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1929,6 +2154,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-15T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Tuesday Night Make & Play",
+  "venue": "Terrazas Branch"
+ },
+ "apl-tuesday-night-make-play-7789548": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-29T16:00:00-06:00",
   "state": "TX",
   "time": "4 p.m. (end time not in the source)",
   "title": "Tuesday Night Make & Play",
@@ -2069,6 +2303,15 @@
   "title": "Weeknight Cinema: Capra's (Other) Christmases - Pocketful of Miracles (NR) 1961",
   "venue": "John Gillum Branch"
  },
+ "apl-weeknight-cinema-silent-nights-7791154": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-30T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Weeknight Cinema: Silent Nights - The Gold Rush (NR) 1925",
+  "venue": "John Gillum Branch"
+ },
  "apl-windsor-park-neighborhood-book-club-7775993": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2159,6 +2402,15 @@
   "title": "YA for Adults Book Club",
   "venue": "Hampton Branch at Oak Hill"
  },
+ "apl-yellow-bike-pop-repair-clinic-7784955": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-20T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Yellow Bike Pop-Up Repair Clinic - Repair Clinic for Adults",
+  "venue": "Central Library"
+ },
  "apl-yoga-bilingue-con-aneika-bilingual-yoga-aneika-7787647": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2199,6 +2451,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Yoga with Patti",
+  "venue": "Carver Branch"
+ },
+ "apl-yoga-patti-7786144": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2026-12-30T12:30:00-06:00",
   "state": "TX",
   "time": "12:30 p.m. (end time not in the source)",
   "title": "Yoga with Patti",
@@ -33679,45 +33940,45 @@
  "cpl-6b18891bf73c4c0284f5e9a8": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-04T10:00:00-06:00",
+  "start": "2027-01-04T11:00:00-06:00",
   "state": "IL",
-  "time": "10 a.m.–11 a.m.",
+  "time": "11 a.m.–12 p.m.",
   "title": "Compassionate Children's Programming with Cruelty Free You + Me",
   "venue": "Daley, Richard J.-Bridgeport"
  },
  "cpl-6b18891bf73c4c0284f5e9a9": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-11T10:00:00-06:00",
+  "start": "2027-01-11T11:00:00-06:00",
   "state": "IL",
-  "time": "10 a.m.–11 a.m.",
+  "time": "11 a.m.–12 p.m.",
   "title": "Compassionate Children's Programming with Cruelty Free You + Me",
   "venue": "Daley, Richard J.-Bridgeport"
  },
  "cpl-6b18891bf73c4c0284f5e9aa": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-25T10:00:00-06:00",
+  "start": "2027-01-25T11:00:00-06:00",
   "state": "IL",
-  "time": "10 a.m.–11 a.m.",
+  "time": "11 a.m.–12 p.m.",
   "title": "Compassionate Children's Programming with Cruelty Free You + Me",
   "venue": "Daley, Richard J.-Bridgeport"
  },
  "cpl-6b18891bf73c4c0284f5e9ab": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-02-08T10:00:00-06:00",
+  "start": "2027-02-08T11:00:00-06:00",
   "state": "IL",
-  "time": "10 a.m.–11 a.m.",
+  "time": "11 a.m.–12 p.m.",
   "title": "Compassionate Children's Programming with Cruelty Free You + Me",
   "venue": "Daley, Richard J.-Bridgeport"
  },
  "cpl-6b18891bf73c4c0284f5e9ac": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-02-22T10:00:00-06:00",
+  "start": "2027-02-22T11:00:00-06:00",
   "state": "IL",
-  "time": "10 a.m.–11 a.m.",
+  "time": "11 a.m.–12 p.m.",
   "title": "Compassionate Children's Programming with Cruelty Free You + Me",
   "venue": "Daley, Richard J.-Bridgeport"
  },
@@ -36199,9 +36460,9 @@
  "cpl-6b1afc24a2cc91003a558df1": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-20T16:00:00-06:00",
+  "start": "2027-01-16T14:00:00-06:00",
   "state": "IL",
-  "time": "4 p.m.–5 p.m.",
+  "time": "2 p.m.–3 p.m.",
   "title": "Smart Cookies: Beginning Readers Book Club",
   "venue": "McKinley Park"
  },
@@ -37288,7 +37549,7 @@
  "cpl-6b1c36f916790829eb8b8160": {
   "city": "Chicago",
   "source": "Chicago Public Library",
-  "start": "2027-01-18T17:30:00-06:00",
+  "start": "2027-01-25T17:30:00-06:00",
   "state": "IL",
   "time": "5:30 p.m.–6:30 p.m.",
   "title": "Perler Bead Winter Craft",
@@ -40873,7 +41134,7 @@
   "start": "2027-01-20T19:00:00-06:00",
   "state": "IL",
   "time": "7 p.m.–8 p.m.",
-  "title": "Weird Book Club at Rogers Park Social",
+  "title": "Weird Book Club at Rogers Park Social: The Factory",
   "venue": "Rogers Park Social"
  },
  "cpl-6b20965c89c5d52f836045e0": {
@@ -40882,7 +41143,7 @@
   "start": "2027-02-17T19:00:00-06:00",
   "state": "IL",
   "time": "7 p.m.–8 p.m.",
-  "title": "Weird Book Club at Rogers Park Social",
+  "title": "Weird Book Club at Rogers Park Social: The First Bad Man",
   "venue": "Rogers Park Social"
  },
  "cpl-6b20965c89c5d52f836045e1": {
@@ -40891,7 +41152,7 @@
   "start": "2027-03-17T19:00:00-05:00",
   "state": "IL",
   "time": "7 p.m.–8 p.m.",
-  "title": "Weird Book Club at Rogers Park Social",
+  "title": "Weird Book Club at Rogers Park Social: Waiting for Godot",
   "venue": "Rogers Park Social"
  },
  "cpl-6b20965c89c5d52f836045e2": {
@@ -40900,7 +41161,7 @@
   "start": "2027-04-21T19:00:00-05:00",
   "state": "IL",
   "time": "7 p.m.–8 p.m.",
-  "title": "Weird Book Club at Rogers Park Social",
+  "title": "Weird Book Club at Rogers Park Social: The Deep Sky",
   "venue": "Rogers Park Social"
  },
  "cpl-6b20965c89c5d52f836045e3": {
@@ -40909,7 +41170,7 @@
   "start": "2027-05-19T19:00:00-05:00",
   "state": "IL",
   "time": "7 p.m.–8 p.m.",
-  "title": "Weird Book Club at Rogers Park Social",
+  "title": "Weird Book Club at Rogers Park Social: Pedro Páramo",
   "venue": "Rogers Park Social"
  },
  "cpl-6b20966989c5d52f836045f2": {
@@ -46465,6 +46726,1221 @@
   "title": "Film Screening: Dog Man (2025)",
   "venue": "Chinatown"
  },
+ "cpl-6b22abc97e8dd0230b9013ac": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-09T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Embroidered Photographs/ Fotos y recuerdos: el arte de bordar fotos a mano",
+  "venue": "Toman"
+ },
+ "cpl-6b22abe36c2ff6003a157128": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–7 p.m.",
+  "title": "Block Printing for Teens",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b22abedc3c08a00336c6f36": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–7 p.m.",
+  "title": "Teen Resume Workshop",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b22abedc3c08a00336c6f37": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–7 p.m.",
+  "title": "Teen Resume Workshop",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b22abedc3c08a00336c6f38": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–7 p.m.",
+  "title": "Teen Resume Workshop",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b22abf56c2ff6003a15712b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–5:30 p.m.",
+  "title": "New Year, New Me: Teen Vision Boards",
+  "venue": "Daley, Richard M.-W Humboldt"
+ },
+ "cpl-6b22afd1ca84a143e5d3439b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-31T11:30:00-06:00",
+  "state": "IL",
+  "time": "11:30 a.m.–12 p.m.",
+  "title": "Noon Year's Eve Celebration",
+  "venue": "Sulzer Regional"
+ },
+ "cpl-6b22b38a2cd39e4978126160": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b38a2cd39e4978126161": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b38a2cd39e4978126162": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T09:30:00-06:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b38a2cd39e4978126163": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-10T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b38a2cd39e4978126164": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-15T09:30:00-05:00",
+  "state": "IL",
+  "time": "9:30 a.m.–10 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3b8d077fa53124124e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Block Play",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3b8d077fa53124124e7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Block Play",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3b8d077fa53124124e8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Block Play",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3b8d077fa53124124e9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Block Play",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3b8d077fa53124124ea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Block Play",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3dd7e9cc049cc1bf579": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6 p.m.",
+  "title": "Pajama Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3dd7e9cc049cc1bf57a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T17:30:00-06:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6 p.m.",
+  "title": "Pajama Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3dd7e9cc049cc1bf57b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6 p.m.",
+  "title": "Pajama Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3dd7e9cc049cc1bf57c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-20T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6 p.m.",
+  "title": "Pajama Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b3dd7e9cc049cc1bf57d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-18T17:30:00-05:00",
+  "state": "IL",
+  "time": "5:30 p.m.–6 p.m.",
+  "title": "Pajama Story Time",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22b4077197864279d248c8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Family Story Time",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b4077197864279d248c9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Family Story Time",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b4077197864279d248ca": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Family Story Time",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b4077197864279d248cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Family Story Time",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b4077197864279d248cc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Family Story Time",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b4177197864279d248ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Preschool Play Group",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b4177197864279d248cf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Preschool Play Group",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b4177197864279d248d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Preschool Play Group",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b4177197864279d248d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Preschool Play Group",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b4432cd39e4978126173": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Make Your Own Sensory Bottle and Open Pay",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b22b44dd077fa53124124ff": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412500": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412501": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412502": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412503": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412504": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412505": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412506": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412507": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412508": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa5312412509": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa531241250a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa531241250b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa531241250c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b44dd077fa531241250d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Story Time",
+  "venue": "Roden"
+ },
+ "cpl-6b22b45a7197864279d248d5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b45a7197864279d248d6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b45a7197864279d248d7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b45a7197864279d248d8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b45a7197864279d248d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b45a7197864279d248da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–12:45 p.m.",
+  "title": "Bouncing Babies",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b49fca84a143e5d3452e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "LEGO® Night",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22b4b17e9cc049cc1bf5ef": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Tummy Time for Babies",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b4c423dab54f99249775": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Tummy Time for Babies",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22b55d2cd39e49781261be": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Winter Lanterns",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b22b8ba7e9cc049cc1bf68d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Developmental Playgroup",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22b8cd7197864279d249ee": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b8cd7197864279d249ef": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b8cd7197864279d249f0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b8cd7197864279d249f1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b8cd7197864279d249f2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b8cd7197864279d249f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Toddler Time",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b22b9102cd39e497812625c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-02T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Family Fun",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b22b9102cd39e497812625d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Family Fun",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b22b9102cd39e497812625e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Family Fun",
+  "venue": "McKinley Park"
+ },
+ "cpl-6b22b94b7197864279d24a03": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b94b7197864279d24a04": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b94b7197864279d24a05": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b94b7197864279d24a06": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b94b7197864279d24a07": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Merlo"
+ },
+ "cpl-6b22b95f23dab54f99249824": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Family Craft Night",
+  "venue": "Roden"
+ },
+ "cpl-6b22b95f23dab54f99249825": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Family Craft Night",
+  "venue": "Roden"
+ },
+ "cpl-6b22b95f23dab54f99249826": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Family Craft Night",
+  "venue": "Roden"
+ },
+ "cpl-6b22b95f23dab54f99249827": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T17:00:00-05:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Family Craft Night",
+  "venue": "Roden"
+ },
+ "cpl-6b22ba677e9cc049cc1bf6bf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Snow Place Like a LEGO® Village",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b22ba7bca84a143e5d34630": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Let's Make a Snow Globe",
+  "venue": "Vodak-East Side"
+ },
+ "cpl-6b22ba8723dab54f99249846": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–11:45 a.m.",
+  "title": "Mad Hatters Story Time",
+  "venue": "Logan Square"
+ },
+ "cpl-6b22bac22cd39e497812631d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-21T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bac22cd39e497812631e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-22T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bac22cd39e497812631f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-26T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bac22cd39e4978126320": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-28T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bac22cd39e4978126321": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-29T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bac22cd39e4978126322": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2026-12-30T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bad74d82b54a16181676": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "STEAM Day with First Star Force",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bad74d82b54a16181677": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "STEAM Day with First Star Force",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bad74d82b54a16181678": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-26T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "STEAM Day with First Star Force",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bad74d82b54a16181679": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-24T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "STEAM Day with First Star Force",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb194d82b54a16181680": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Mindful Monday",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb194d82b54a16181681": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Mindful Monday",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb194d82b54a16181682": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Mindful Monday",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb194d82b54a16181683": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-12T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Mindful Monday",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb194d82b54a16181684": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-10T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Mindful Monday",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bb4dd077fa53124125d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–7 p.m.",
+  "title": "New Year Vision Boards",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bb747e9cc049cc1bf6c9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Puppet Club: Legler Kids' Puppet Show Spectacular",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b22bb7f4d82b54a161816d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b22bbc77197864279d24a2f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–6 p.m.",
+  "title": "After School Hangout",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bbc77197864279d24a30": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–6 p.m.",
+  "title": "After School Hangout",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bbc77197864279d24a31": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–6 p.m.",
+  "title": "After School Hangout",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bbc77197864279d24a32": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–6 p.m.",
+  "title": "After School Hangout",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bbdf2cd39e49781263e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "2027 Goals Punch Cards",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bc21d077fa53124125e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Mayfair Improv Club",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22bc21d077fa53124125e3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Mayfair Improv Club",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22bc21d077fa53124125e4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Mayfair Improv Club",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22bc21d077fa53124125e5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Mayfair Improv Club",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22bc36d077fa53124125ed": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125ee": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125ef": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-12T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125fd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc36d077fa53124125fe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-26T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Daley, Richard J.-Bridgeport"
+ },
+ "cpl-6b22bc6a7e9cc049cc1bf6de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Make Your Own Squishy",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bc922cd39e4978126408": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Slime Saturday",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bd3523dab54f992498c0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Tinker with 3D: Learn, Design, Print",
+  "venue": "Obama Presidential Center"
+ },
+ "cpl-6b22bd49baf9773e4013127d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Cardboard Engineering",
+  "venue": "Mayfair"
+ },
+ "cpl-6b22bd57ca84a143e5d3469d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–7 p.m.",
+  "title": "Family Game Night",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bd774d82b54a1618178a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Bubble Wand Engineering",
+  "venue": "West Pullman"
+ },
+ "cpl-6b22bd997197864279d24a50": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Volcanos",
+  "venue": "Humboldt Park"
+ },
+ "cpl-6b22bdac23dab54f992498c8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Afternoon Crafts for Kids",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b22bdb623dab54f992498ca": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Afternoon Crafts for Kids",
+  "venue": "Scottsdale"
+ },
+ "cpl-6b22bde7d077fa5312412635": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "New Year, New Vision Board",
+  "venue": "Uptown"
+ },
+ "cpl-6b2304c64f94b82ff05281a1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Sound Meditation",
+  "venue": "Obama Presidential Center"
+ },
  "loc-421542-202612031000": {
   "city": "Washington",
   "start": "2026-12-03T10:00:00-05:00",
@@ -46489,7 +47965,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202612241000": {
   "city": "Washington",
@@ -46498,7 +47974,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202612311000": {
   "city": "Washington",
@@ -46507,7 +47983,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202701071000": {
   "city": "Washington",
@@ -46516,7 +47992,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421542-202701141000": {
   "city": "Washington",
@@ -46561,7 +48037,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202702181000": {
   "city": "Washington",
@@ -46570,7 +48046,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202702251000": {
   "city": "Washington",
@@ -46579,7 +48055,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202703041000": {
   "city": "Washington",
@@ -46588,7 +48064,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202703111000": {
   "city": "Washington",
@@ -46597,7 +48073,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421542-202703181000": {
   "city": "Washington",
@@ -46710,7 +48186,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612191000": {
   "city": "Washington",
@@ -46719,7 +48195,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612221000": {
   "city": "Washington",
@@ -46728,7 +48204,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612231000": {
   "city": "Washington",
@@ -46737,7 +48213,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612261000": {
   "city": "Washington",
@@ -46746,7 +48222,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612291000": {
   "city": "Washington",
@@ -46755,7 +48231,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202612301000": {
   "city": "Washington",
@@ -46764,7 +48240,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202701021000": {
   "city": "Washington",
@@ -46773,7 +48249,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202701051000": {
   "city": "Washington",
@@ -46782,7 +48258,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202701061000": {
   "city": "Washington",
@@ -46791,7 +48267,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202701081000": {
   "city": "Washington",
@@ -46800,7 +48276,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
  },
  "loc-421545-202701091000": {
   "city": "Washington",
@@ -46971,7 +48447,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702121000": {
   "city": "Washington",
@@ -46980,7 +48456,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702131000": {
   "city": "Washington",
@@ -46989,7 +48465,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702161000": {
   "city": "Washington",
@@ -46998,7 +48474,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702171000": {
   "city": "Washington",
@@ -47007,7 +48483,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Lj200, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702191000": {
   "city": "Washington",
@@ -47016,7 +48492,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702201000": {
   "city": "Washington",
@@ -47025,7 +48501,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702231000": {
   "city": "Washington",
@@ -47034,7 +48510,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702241000": {
   "city": "Washington",
@@ -47043,7 +48519,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702261000": {
   "city": "Washington",
@@ -47052,7 +48528,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202702271000": {
   "city": "Washington",
@@ -47061,7 +48537,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Lj200, Great Hall"
+  "venue": "Lj200, Thomas Jefferson Building, Great Hall"
  },
  "loc-421545-202703021000": {
   "city": "Washington",
@@ -47070,7 +48546,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703031000": {
   "city": "Washington",
@@ -47079,7 +48555,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703051000": {
   "city": "Washington",
@@ -47088,7 +48564,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703061000": {
   "city": "Washington",
@@ -47097,7 +48573,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703091000": {
   "city": "Washington",
@@ -47106,7 +48582,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Thomas Jefferson Building, Great Hall, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703101000": {
   "city": "Washington",
@@ -47115,7 +48591,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703121000": {
   "city": "Washington",
@@ -47124,7 +48600,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703131000": {
   "city": "Washington",
@@ -47133,7 +48609,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703161000": {
   "city": "Washington",
@@ -47142,7 +48618,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703171000": {
   "city": "Washington",
@@ -47151,7 +48627,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703191000": {
   "city": "Washington",
@@ -47205,7 +48681,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703301000": {
   "city": "Washington",
@@ -47214,7 +48690,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421545-202703311000": {
   "city": "Washington",
@@ -47223,7 +48699,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Library Treasures Stored on Synthetic DNA",
-  "venue": "Great Hall, Thomas Jefferson Building, Lj200"
+  "venue": "Great Hall, Lj200, Thomas Jefferson Building"
  },
  "loc-421548-202612011000": {
   "city": "Washington",
@@ -47381,7 +48857,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202701051000": {
   "city": "Washington",
@@ -47390,7 +48866,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202701061000": {
   "city": "Washington",
@@ -47399,7 +48875,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202701081000": {
   "city": "Washington",
@@ -47408,7 +48884,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202701091000": {
   "city": "Washington",
@@ -47417,7 +48893,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202701121000": {
   "city": "Washington",
@@ -47534,7 +49010,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702031000": {
   "city": "Washington",
@@ -47543,7 +49019,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702051000": {
   "city": "Washington",
@@ -47552,7 +49028,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702061000": {
   "city": "Washington",
@@ -47561,7 +49037,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702091000": {
   "city": "Washington",
@@ -47570,7 +49046,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702101000": {
   "city": "Washington",
@@ -47579,7 +49055,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702121000": {
   "city": "Washington",
@@ -47588,7 +49064,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202702131000": {
   "city": "Washington",
@@ -47597,7 +49073,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202702161000": {
   "city": "Washington",
@@ -47606,7 +49082,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202702171000": {
   "city": "Washington",
@@ -47615,7 +49091,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421548-202702191000": {
   "city": "Washington",
@@ -47624,7 +49100,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702201000": {
   "city": "Washington",
@@ -47633,7 +49109,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702231000": {
   "city": "Washington",
@@ -47642,7 +49118,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702241000": {
   "city": "Washington",
@@ -47651,7 +49127,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702261000": {
   "city": "Washington",
@@ -47660,7 +49136,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202702271000": {
   "city": "Washington",
@@ -47669,7 +49145,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703021000": {
   "city": "Washington",
@@ -47723,7 +49199,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703121000": {
   "city": "Washington",
@@ -47732,7 +49208,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703131000": {
   "city": "Washington",
@@ -47741,7 +49217,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703161000": {
   "city": "Washington",
@@ -47750,7 +49226,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703171000": {
   "city": "Washington",
@@ -47759,7 +49235,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703191000": {
   "city": "Washington",
@@ -47768,7 +49244,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703201000": {
   "city": "Washington",
@@ -47777,7 +49253,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703231000": {
   "city": "Washington",
@@ -47786,7 +49262,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703241000": {
   "city": "Washington",
@@ -47795,7 +49271,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703261000": {
   "city": "Washington",
@@ -47804,7 +49280,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703271000": {
   "city": "Washington",
@@ -47813,7 +49289,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703301000": {
   "city": "Washington",
@@ -47822,7 +49298,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421548-202703311000": {
   "city": "Washington",
@@ -47831,7 +49307,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202612031000": {
   "city": "Washington",
@@ -47884,7 +49360,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202701141000": {
   "city": "Washington",
@@ -47920,7 +49396,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202702111000": {
   "city": "Washington",
@@ -47929,7 +49405,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421551-202702181000": {
   "city": "Washington",
@@ -47938,7 +49414,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Northwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Northwest Gallery"
  },
  "loc-421551-202702251000": {
   "city": "Washington",
@@ -47947,7 +49423,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202703041000": {
   "city": "Washington",
@@ -47965,7 +49441,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202703181000": {
   "city": "Washington",
@@ -47974,7 +49450,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-421551-202703251000": {
   "city": "Washington",
@@ -47983,7 +49459,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "The Declaration’s Promise",
-  "venue": "Thomas Jefferson Building, Northwest Gallery"
+  "venue": "Northwest Gallery, Thomas Jefferson Building"
  },
  "loc-423236-202612031000": {
   "city": "Washington",
@@ -48009,7 +49485,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202612241000": {
   "city": "Washington",
@@ -48018,7 +49494,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202612311000": {
   "city": "Washington",
@@ -48027,7 +49503,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202701071000": {
   "city": "Washington",
@@ -48036,7 +49512,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423236-202701141000": {
   "city": "Washington",
@@ -48072,7 +49548,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423236-202702111000": {
   "city": "Washington",
@@ -48081,7 +49557,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202702181000": {
   "city": "Washington",
@@ -48090,7 +49566,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202702251000": {
   "city": "Washington",
@@ -48099,7 +49575,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202703041000": {
   "city": "Washington",
@@ -48108,7 +49584,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202703111000": {
   "city": "Washington",
@@ -48117,7 +49593,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423236-202703181000": {
   "city": "Washington",
@@ -48230,7 +49706,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612191000": {
   "city": "Washington",
@@ -48239,7 +49715,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612221000": {
   "city": "Washington",
@@ -48248,7 +49724,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612231000": {
   "city": "Washington",
@@ -48257,7 +49733,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612261000": {
   "city": "Washington",
@@ -48266,7 +49742,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612291000": {
   "city": "Washington",
@@ -48275,7 +49751,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202612301000": {
   "city": "Washington",
@@ -48284,7 +49760,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202701021000": {
   "city": "Washington",
@@ -48293,7 +49769,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202701051000": {
   "city": "Washington",
@@ -48302,7 +49778,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202701061000": {
   "city": "Washington",
@@ -48311,7 +49787,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202701081000": {
   "city": "Washington",
@@ -48320,7 +49796,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202701091000": {
   "city": "Washington",
@@ -48329,7 +49805,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202701121000": {
   "city": "Washington",
@@ -48446,7 +49922,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202702031000": {
   "city": "Washington",
@@ -48455,7 +49931,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202702051000": {
   "city": "Washington",
@@ -48464,7 +49940,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202702061000": {
   "city": "Washington",
@@ -48473,7 +49949,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202702091000": {
   "city": "Washington",
@@ -48482,7 +49958,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
  },
  "loc-423245-202702101000": {
   "city": "Washington",
@@ -48491,7 +49967,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702121000": {
   "city": "Washington",
@@ -48500,7 +49976,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702131000": {
   "city": "Washington",
@@ -48509,7 +49985,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702161000": {
   "city": "Washington",
@@ -48518,7 +49994,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702171000": {
   "city": "Washington",
@@ -48527,7 +50003,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702191000": {
   "city": "Washington",
@@ -48536,7 +50012,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702201000": {
   "city": "Washington",
@@ -48545,7 +50021,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702231000": {
   "city": "Washington",
@@ -48554,7 +50030,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702241000": {
   "city": "Washington",
@@ -48563,7 +50039,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702261000": {
   "city": "Washington",
@@ -48572,7 +50048,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Thomas Jefferson Building, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202702271000": {
   "city": "Washington",
@@ -48590,7 +50066,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703031000": {
   "city": "Washington",
@@ -48599,7 +50075,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703051000": {
   "city": "Washington",
@@ -48608,7 +50084,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703061000": {
   "city": "Washington",
@@ -48617,7 +50093,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703091000": {
   "city": "Washington",
@@ -48626,7 +50102,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Thomas Jefferson Building, Lj100, Great Hall"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703101000": {
   "city": "Washington",
@@ -48635,7 +50111,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703121000": {
   "city": "Washington",
@@ -48644,7 +50120,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703131000": {
   "city": "Washington",
@@ -48653,7 +50129,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703161000": {
   "city": "Washington",
@@ -48662,7 +50138,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703171000": {
   "city": "Washington",
@@ -48671,7 +50147,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703191000": {
   "city": "Washington",
@@ -48725,7 +50201,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703301000": {
   "city": "Washington",
@@ -48734,7 +50210,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423245-202703311000": {
   "city": "Washington",
@@ -48743,7 +50219,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Gutenberg Bible",
-  "venue": "Lj100, Great Hall, Thomas Jefferson Building"
+  "venue": "Great Hall, Lj100, Thomas Jefferson Building"
  },
  "loc-423247-202612011000": {
   "city": "Washington",
@@ -48838,7 +50314,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612191000": {
   "city": "Washington",
@@ -48847,7 +50323,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612221000": {
   "city": "Washington",
@@ -48856,7 +50332,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612231000": {
   "city": "Washington",
@@ -48865,7 +50341,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612261000": {
   "city": "Washington",
@@ -48874,7 +50350,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612291000": {
   "city": "Washington",
@@ -48883,7 +50359,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202612301000": {
   "city": "Washington",
@@ -48892,7 +50368,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202701021000": {
   "city": "Washington",
@@ -49054,7 +50530,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202702031000": {
   "city": "Washington",
@@ -49063,7 +50539,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202702051000": {
   "city": "Washington",
@@ -49072,7 +50548,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202702061000": {
   "city": "Washington",
@@ -49081,7 +50557,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202702091000": {
   "city": "Washington",
@@ -49090,7 +50566,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202702101000": {
   "city": "Washington",
@@ -49099,7 +50575,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702121000": {
   "city": "Washington",
@@ -49108,7 +50584,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702131000": {
   "city": "Washington",
@@ -49117,7 +50593,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702161000": {
   "city": "Washington",
@@ -49126,7 +50602,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702171000": {
   "city": "Washington",
@@ -49135,7 +50611,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702191000": {
   "city": "Washington",
@@ -49144,7 +50620,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702201000": {
   "city": "Washington",
@@ -49153,7 +50629,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702231000": {
   "city": "Washington",
@@ -49162,7 +50638,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702241000": {
   "city": "Washington",
@@ -49171,7 +50647,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702261000": {
   "city": "Washington",
@@ -49180,7 +50656,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202702271000": {
   "city": "Washington",
@@ -49189,7 +50665,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, George, Ira Gershwin Room"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703021000": {
   "city": "Washington",
@@ -49198,7 +50674,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703031000": {
   "city": "Washington",
@@ -49207,7 +50683,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703051000": {
   "city": "Washington",
@@ -49216,7 +50692,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703061000": {
   "city": "Washington",
@@ -49225,7 +50701,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703091000": {
   "city": "Washington",
@@ -49234,7 +50710,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703101000": {
   "city": "Washington",
@@ -49243,7 +50719,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703121000": {
   "city": "Washington",
@@ -49252,7 +50728,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703131000": {
   "city": "Washington",
@@ -49261,7 +50737,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703161000": {
   "city": "Washington",
@@ -49270,7 +50746,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703171000": {
   "city": "Washington",
@@ -49279,7 +50755,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703191000": {
   "city": "Washington",
@@ -49288,7 +50764,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703201000": {
   "city": "Washington",
@@ -49297,7 +50773,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703231000": {
   "city": "Washington",
@@ -49306,7 +50782,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703241000": {
   "city": "Washington",
@@ -49315,7 +50791,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703261000": {
   "city": "Washington",
@@ -49324,7 +50800,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423247-202703271000": {
   "city": "Washington",
@@ -49333,7 +50809,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703301000": {
   "city": "Washington",
@@ -49342,7 +50818,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423247-202703311000": {
   "city": "Washington",
@@ -49351,7 +50827,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202612031000": {
   "city": "Washington",
@@ -49377,7 +50853,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202612241000": {
   "city": "Washington",
@@ -49386,7 +50862,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202612311000": {
   "city": "Washington",
@@ -49395,7 +50871,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202701071000": {
   "city": "Washington",
@@ -49440,7 +50916,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423250-202702111000": {
   "city": "Washington",
@@ -49449,7 +50925,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202702181000": {
   "city": "Washington",
@@ -49458,7 +50934,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202702251000": {
   "city": "Washington",
@@ -49467,7 +50943,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202703041000": {
   "city": "Washington",
@@ -49476,7 +50952,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202703111000": {
   "city": "Washington",
@@ -49485,7 +50961,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "George, Ira Gershwin Room, Thomas Jefferson Building"
+  "venue": "Ira Gershwin Room, George, Thomas Jefferson Building"
  },
  "loc-423250-202703181000": {
   "city": "Washington",
@@ -49494,7 +50970,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423250-202703251000": {
   "city": "Washington",
@@ -49503,7 +50979,7 @@
   "state": "DC",
   "time": "10 a.m.–8 p.m.",
   "title": "Here to Stay: The Legacy of George and Ira Gershwin",
-  "venue": "Thomas Jefferson Building, Ira Gershwin Room, George"
+  "venue": "George, Thomas Jefferson Building, Ira Gershwin Room"
  },
  "loc-423253-202612011000": {
   "city": "Washington",
@@ -49617,7 +51093,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612261000": {
   "city": "Washington",
@@ -49626,7 +51102,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612291000": {
   "city": "Washington",
@@ -49635,7 +51111,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202612301000": {
   "city": "Washington",
@@ -49644,7 +51120,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202701021000": {
   "city": "Washington",
@@ -49851,7 +51327,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702121000": {
   "city": "Washington",
@@ -49860,7 +51336,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702131000": {
   "city": "Washington",
@@ -49869,7 +51345,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702161000": {
   "city": "Washington",
@@ -49878,7 +51354,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702171000": {
   "city": "Washington",
@@ -49887,7 +51363,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702191000": {
   "city": "Washington",
@@ -49896,7 +51372,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702201000": {
   "city": "Washington",
@@ -49905,7 +51381,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702231000": {
   "city": "Washington",
@@ -49914,7 +51390,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702241000": {
   "city": "Washington",
@@ -49923,7 +51399,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702261000": {
   "city": "Washington",
@@ -49932,7 +51408,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Southwest Pavilion, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Pavilion"
  },
  "loc-423253-202702271000": {
   "city": "Washington",
@@ -49941,7 +51417,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Thomas Jefferson Building, Southwest Pavilion"
+  "venue": "Southwest Pavilion, Thomas Jefferson Building"
  },
  "loc-423253-202703021000": {
   "city": "Washington",
@@ -50040,7 +51516,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Thomas Jefferson Building, Southwest Pavilion"
+  "venue": "Southwest Pavilion, Thomas Jefferson Building"
  },
  "loc-423253-202703201000": {
   "city": "Washington",
@@ -50049,7 +51525,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Thomas Jefferson Building, Southwest Pavilion"
+  "venue": "Southwest Pavilion, Thomas Jefferson Building"
  },
  "loc-423253-202703231000": {
   "city": "Washington",
@@ -50058,7 +51534,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Thomas Jefferson Building, Southwest Pavilion"
+  "venue": "Southwest Pavilion, Thomas Jefferson Building"
  },
  "loc-423253-202703241000": {
   "city": "Washington",
@@ -50067,7 +51543,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Thomas Jefferson's Library",
-  "venue": "Thomas Jefferson Building, Southwest Pavilion"
+  "venue": "Southwest Pavilion, Thomas Jefferson Building"
  },
  "loc-423253-202703261000": {
   "city": "Washington",
@@ -50278,7 +51754,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612261000": {
   "city": "Washington",
@@ -50287,7 +51763,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612281000": {
   "city": "Washington",
@@ -50296,7 +51772,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612291000": {
   "city": "Washington",
@@ -50305,7 +51781,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612301000": {
   "city": "Washington",
@@ -50314,7 +51790,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202612311000": {
   "city": "Washington",
@@ -50323,7 +51799,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701021000": {
   "city": "Washington",
@@ -50332,7 +51808,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701041000": {
   "city": "Washington",
@@ -50341,7 +51817,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701051000": {
   "city": "Washington",
@@ -50350,7 +51826,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701061000": {
   "city": "Washington",
@@ -50359,7 +51835,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701071000": {
   "city": "Washington",
@@ -50368,7 +51844,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701081000": {
   "city": "Washington",
@@ -50377,7 +51853,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701091000": {
   "city": "Washington",
@@ -50386,7 +51862,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202701111000": {
   "city": "Washington",
@@ -50557,7 +52033,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702021000": {
   "city": "Washington",
@@ -50566,7 +52042,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702031000": {
   "city": "Washington",
@@ -50575,7 +52051,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702041000": {
   "city": "Washington",
@@ -50584,7 +52060,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702051000": {
   "city": "Washington",
@@ -50593,7 +52069,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702061000": {
   "city": "Washington",
@@ -50602,7 +52078,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702081000": {
   "city": "Washington",
@@ -50611,7 +52087,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702091000": {
   "city": "Washington",
@@ -50620,7 +52096,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702101000": {
   "city": "Washington",
@@ -50629,7 +52105,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702111000": {
   "city": "Washington",
@@ -50638,7 +52114,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702121000": {
   "city": "Washington",
@@ -50647,7 +52123,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702131000": {
   "city": "Washington",
@@ -50656,7 +52132,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702151000": {
   "city": "Washington",
@@ -50665,7 +52141,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702161000": {
   "city": "Washington",
@@ -50674,7 +52150,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702171000": {
   "city": "Washington",
@@ -50683,7 +52159,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702181000": {
   "city": "Washington",
@@ -50692,7 +52168,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702191000": {
   "city": "Washington",
@@ -50701,7 +52177,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702201000": {
   "city": "Washington",
@@ -50710,7 +52186,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702221000": {
   "city": "Washington",
@@ -50719,7 +52195,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702231000": {
   "city": "Washington",
@@ -50728,7 +52204,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702241000": {
   "city": "Washington",
@@ -50737,7 +52213,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702251000": {
   "city": "Washington",
@@ -50746,7 +52222,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702261000": {
   "city": "Washington",
@@ -50755,7 +52231,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202702271000": {
   "city": "Washington",
@@ -50764,7 +52240,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703011000": {
   "city": "Washington",
@@ -50773,7 +52249,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703021000": {
   "city": "Washington",
@@ -50782,7 +52258,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703031000": {
   "city": "Washington",
@@ -50791,7 +52267,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703041000": {
   "city": "Washington",
@@ -50800,7 +52276,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703051000": {
   "city": "Washington",
@@ -50809,7 +52285,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703061000": {
   "city": "Washington",
@@ -50818,7 +52294,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703081000": {
   "city": "Washington",
@@ -50827,7 +52303,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703091000": {
   "city": "Washington",
@@ -50836,7 +52312,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703101000": {
   "city": "Washington",
@@ -50917,7 +52393,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703201000": {
   "city": "Washington",
@@ -50926,7 +52402,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703221000": {
   "city": "Washington",
@@ -50935,7 +52411,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703231000": {
   "city": "Washington",
@@ -50944,7 +52420,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703241000": {
   "city": "Washington",
@@ -50953,7 +52429,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703251000": {
   "city": "Washington",
@@ -50962,7 +52438,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703261000": {
   "city": "Washington",
@@ -50971,7 +52447,7 @@
   "state": "DC",
   "time": "10 a.m.–5 p.m.",
   "title": "Alive in Many Hands: The American Folklife Center at 50",
-  "venue": "Southwest Gallery, Thomas Jefferson Building"
+  "venue": "Thomas Jefferson Building, Southwest Gallery"
  },
  "loc-423437-202703271000": {
   "city": "Washington",
@@ -51109,7 +52585,7 @@
   "state": "VA",
   "time": "7:30 p.m.–9:30 p.m.",
   "title": "A Christmas Story* (1983)",
-  "venue": "Packard Campus, Packard_Theater, National Audio"
+  "venue": "National Audio, Packard Campus, Visual Conservation Center"
  },
  "loc-424028-202612181930": {
   "city": "Culpeper",
@@ -51118,7 +52594,7 @@
   "state": "VA",
   "time": "7:30 p.m.–10 p.m.",
   "title": "It's a Wonderful Life* (1946)",
-  "venue": "Packard Campus, Packard_Theater, National Audio"
+  "venue": "National Audio, Packard Campus, Visual Conservation Center"
  },
  "loc-424031-202612191400": {
   "city": "Culpeper",
@@ -51136,7 +52612,7 @@
   "state": "VA",
   "time": "7:30 p.m.–9:30 p.m.",
   "title": "A Christmas Story* (1983)",
-  "venue": "Packard Campus, Packard_Theater, National Audio"
+  "venue": "National Audio, Packard Campus, Visual Conservation Center"
  },
  "loc-424033-202612191400": {
   "city": "Culpeper",
@@ -51145,7 +52621,7 @@
   "state": "VA",
   "time": "2 p.m.–4:30 p.m.",
   "title": "It's a Wonderful Life* (1946)",
-  "venue": "Packard Campus, Packard_Theater, National Audio"
+  "venue": "National Audio, Packard Campus, Visual Conservation Center"
  },
  "loc-424033-202612191930": {
   "city": "Culpeper",
@@ -51163,6 +52639,24 @@
   "time": "2 p.m.–3 p.m.",
   "title": "Research Orientation: Newspaper and Current Periodical Reading Room",
   "venue": "Library of Congress (online)"
+ },
+ "loc-424085-202701071930": {
+  "city": "Culpeper",
+  "source": "Library of Congress",
+  "start": "2027-01-07T19:30:00-05:00",
+  "state": "VA",
+  "time": "7:30 p.m.–9:45 p.m.",
+  "title": "Arsenic and Old Lace** (1944)",
+  "venue": "Packard_Theater, National Audio, Visual Conservation Center"
+ },
+ "loc-424101-202701081930": {
+  "city": "Culpeper",
+  "source": "Library of Congress",
+  "start": "2027-01-08T19:30:00-05:00",
+  "state": "VA",
+  "time": "7:30 p.m.–9:45 p.m.",
+  "title": "9 to 5** (1980)",
+  "venue": "Packard_Theater, National Audio, Visual Conservation Center"
  },
  "nyc-2094561": {
   "city": "Brooklyn",

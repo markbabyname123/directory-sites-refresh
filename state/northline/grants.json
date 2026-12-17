@@ -3148,5 +3148,89 @@
   "sourceId": "364410",
   "summary": "To meet the future needs of the nuclear field, the nuclear energy workforce is estimated to require 375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet. The Nuclear Reactor Safety Training and Workforce Development Program round 2 targets university-led partnerships with industry, technical colleges, community colleges, and universities, with a special emphasis on academic institutions within 50 miles of an active nuclear power plant. All applications submitted under this NOFO must demonstrate a strong tie to at least one of the mission goals and highlight how it supports the program’s intended purpose to 1)Enable continued operation of existing U.S. nuclear reactors, 2) Enable deployment of advanced nuclear reactors, 3)Develop advanced nuclear fuel cycles and 4)Maintain U.S. leadership in nuclear energy technology",
   "title": "Nuclear Reactor Safety Training and Workforce Development Program"
+ },
+ "grants-364424": {
+  "agency": "Maria Aguiniga\nGrantor",
+  "alns": [
+   "11.008"
+  ],
+  "categories": [
+   "Education",
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "99,000",
+  "closeDate": "2027-03-01",
+  "eligibility": [
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "State governments",
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "Public and State controlled institutions of higher education",
+   "Independent school districts"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364424",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "NOAA-SEC-OED-2027-35058",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-16",
+  "sourceId": "364424",
+  "summary": "NOAA's Office of Education is seeking applications under the Bay Watershed Education and Training (BWET) program. NOAA B-WET is a competitive grants program that enables partners to deliver high quality Science, Technology, Engineering, and Mathematics (STEM) education, strengthen teaching, foster student success and interest in learning, and empower students to implement environmental solutions, all in support of NOAA's mission of science, service, and stewardship. The primary objective of this solicitation is to advance academic achievement in STEM through outdoor K-12 programs. Applicants are encouraged to utilize or enhance existing high-quality education materials and frameworks to engage K-12 students in hands-on scientific inquiry, engineering design, and action oriented solutions within their local watersheds. To ensure program success, projects should pair rigorous student activities with teacher engagement that increases teachers' knowledge of STEM content, and skills related to teaching in the outdoors, data collection methodologies, or related pedagogy. Additionally, applications should align with workforce development goals by increasing awareness of careers in STEM and natural resource career pathways.",
+  "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions"
+ },
+ "grants-364425": {
+  "agency": "Geological Survey",
+  "alns": [
+   "15.808"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "200,000",
+  "closeDate": "2027-01-18",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "200,000",
+  "floor": "1",
+  "id": "grants-364425",
+  "instrument": "Cooperative Agreement",
+  "number": "G27AS00091",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-16",
+  "sourceId": "364425",
+  "summary": "The USGS Wetland and Aquatic Research Center, Davie, Florida is offering a funding opportunity to a CESU partner for technical assistance with datasets derived from field deployments of acceleration data logging (ADL) devices. The USGS is engaged in long-term research in the Greater Everglades, Gulf of America and Atlantic Ocean, and is seeking technical assistance with data analysis to understand the fine-scale movements and behavioral patterns of endangered sea turtles and pythons at sites of interest. This information is crucial for determining behavioral patterns of sea turtles in the water, and quantifying risk of sea turtles to entrainment in dredging operations used to remove sand. As well, this information is crucial for determining feeding frequencies of invasive Burmese pythons in the Everglades, which impact native species of conservation concern. The USGS research program uses ADLs in the field to measure multi-dimensional acceleration, providing precise information on an animal's movements and body orientation, as well as temperature and depth (for turtles). When combined, these complementary data can reveal behaviors, activity level, and energy expenditures of tagged individuals. The CESU partner will have the capacity to analyze and interpret ADL datasets. There are no additional program-specific unallowable costs applicable to this funding opportunity beyond those identified in 2 CFR 200 and the DOI/USGS Terms and Conditions.",
+  "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)"
+ },
+ "grants-364426": {
+  "agency": "Office of Postsecondary Education",
+  "alns": [
+   "84.047"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "ceiling": "10,000,000",
+  "closeDate": "2027-02-01",
+  "eligibility": [
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education",
+   "Independent school districts",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Native American tribal organizations (other than Federally recognized tribal governments)"
+  ],
+  "estimatedFunding": "352,134,055",
+  "floor": "300,000",
+  "id": "grants-364426",
+  "instrument": "Grant",
+  "number": "ED-GRANT-27-014",
+  "numberOfAwards": "800",
+  "postedDate": "2026-12-16",
+  "sourceId": "364426",
+  "summary": "Questions regarding this Funding Opportunity Announcement may be emailed to upwardbound@ed.gov . We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.",
+  "title": "Upward Bound Program (UB)"
  }
 }
