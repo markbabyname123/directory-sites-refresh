@@ -1,25 +1,30 @@
 {
- "built_at": "2026-12-17T09:47:52.835494+00:00",
+ "built_at": "2026-12-18T09:46:14.175891+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 3663,
+   "count": 3648,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 345,
+   "count": 333,
    "state": "DC"
   },
   {
    "city": "Austin",
-   "count": 106,
+   "count": 67,
    "state": "TX"
   },
   {
    "city": "Manhattan",
-   "count": 14,
+   "count": 58,
    "state": "NY"
+  },
+  {
+   "city": "Culpeper",
+   "count": 13,
+   "state": "VA"
   },
   {
    "city": "Queens",
@@ -28,13 +33,8 @@
   },
   {
    "city": "Brooklyn",
-   "count": 10,
+   "count": 11,
    "state": "NY"
-  },
-  {
-   "city": "Culpeper",
-   "count": 6,
-   "state": "VA"
   },
   {
    "city": "Bronx",
@@ -45,49 +45,44 @@
    "city": "Staten Island",
    "count": 2,
    "state": "NY"
-  },
-  {
-   "city": "New York",
-   "count": 1,
-   "state": "NY"
   }
  ],
  "by_source": {
-  "austin-public-library": 106,
-  "chicago-public-library": 3663,
-  "library-of-congress": 351,
-  "nyc-parks": 44
+  "austin-public-library": 67,
+  "chicago-public-library": 3648,
+  "library-of-congress": 346,
+  "nyc-parks": 88
  },
  "country": "US",
- "editorial_date": "2026-12-17",
- "event_count": 4164,
+ "editorial_date": "2026-12-18",
+ "event_count": 4149,
  "rejected": {
   "cancelled": 8,
-  "duplicate": 4,
-  "past": 1
+  "duplicate": 2,
+  "past": 83
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 3690 upcoming rows from the open-data API.",
+   "detail": "Read 3676 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 3663,
+   "parsed": 3648,
    "status": "live"
   },
   {
-   "detail": "Read 482 rows. Kept those whose text says the event is free.",
+   "detail": "Read 515 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 46,
+   "parsed": 94,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (117 items).",
+   "detail": "Read the public RSS feed (149 items).",
    "id": "austin-public-library",
-   "parsed": 117,
+   "parsed": 149,
    "status": "live"
   },
   {
-   "detail": "Read 368 event records across 11 requests, waiting 5 seconds between them.",
+   "detail": "Read 370 event records across 10 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
    "parsed": 351,
    "status": "live"

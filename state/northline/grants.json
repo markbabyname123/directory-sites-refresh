@@ -2038,6 +2038,120 @@
   "summary": "The FY 2027 Health Center Program Service Area Competition (SAC) funding improves the health of medically underserved communities and populations by providing grants to support the delivery of comprehensive, high-quality preventive and primary health care services in the United States and its territories. For each SAC Notice of Funding Opportunity (NOFO), service areas available for competition are announced in the Service Area Announcement Table (SAAT). Throughout the year, we may announce additional service areas in a Service Area Competition-Additional Area (SAC-AA) if an awarded health center cannot continue to provide services in the funded service area.",
   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)"
  },
+ "grants-363523": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.870"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "5,000,000",
+  "closeDate": "2027-02-16",
+  "eligibility": [
+   "For profit organizations other than small businesses",
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "Small businesses",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Independent school districts",
+   "State governments",
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Special district governments"
+  ],
+  "estimatedFunding": "5,000,000",
+  "floor": "5,000,000",
+  "id": "grants-363523",
+  "instrument": "Cooperative Agreement",
+  "number": "HRSA-27-023",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-17",
+  "sourceId": "363523",
+  "summary": "The Home Visiting Research, Improvement, Sustainability and Evaluation (HV-RISE) Center will improve the quality of home visiting services and outcomes for families by helping home visiting programs use research to improve practice, test small scale improvements, and expand what works.",
+  "title": "The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE)"
+ },
+ "grants-363532": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.688"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "3,500,000",
+  "closeDate": "2027-01-26",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Private institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "County governments",
+   "Small businesses",
+   "Public housing authorities/Indian housing authorities",
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Independent school districts",
+   "Native American tribal governments (Federally recognized)",
+   "Special district governments",
+   "Public and State controlled institutions of higher education",
+   "State governments",
+   "For profit organizations other than small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+  ],
+  "estimatedFunding": "3,500,000",
+  "floor": "0",
+  "id": "grants-363532",
+  "instrument": "Cooperative Agreement",
+  "number": "HRSA-27-027",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-17",
+  "sourceId": "363532",
+  "summary": "The purpose of the Alliance for Innovation on Maternal Health (AIM) program is to provide technical assistance to support all 50 states, the District of Columbia (D.C.), jurisdictions, U.S. territories, tribal communities, and birthing facilities that are participating in the AIM program. AIM is a quality improvement initiative to support best practices that make birth safer, improve maternal health outcomes, and save lives.",
+  "title": "Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center"
+ },
+ "grants-363533": {
+  "agency": "Health Resources and Services Administration",
+  "alns": [
+   "93.110"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "75,000",
+  "closeDate": "2027-02-15",
+  "eligibility": [
+   "State governments",
+   "Public housing authorities/Indian housing authorities",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal governments (Federally recognized)",
+   "County governments",
+   "City or township governments",
+   "Independent school districts",
+   "For profit organizations other than small businesses",
+   "Small businesses",
+   "Special district governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Native American tribal organizations (other than Federally recognized tribal governments)",
+   "Public and State controlled institutions of higher education",
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\"",
+   "Private institutions of higher education"
+  ],
+  "estimatedFunding": "375,000",
+  "floor": "75,000",
+  "id": "grants-363533",
+  "instrument": "Grant",
+  "number": "HRSA-27-033",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-17",
+  "sourceId": "363533",
+  "summary": "The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to care.",
+  "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)"
+ },
  "grants-363777": {
   "agency": "Health Resources and Services Administration",
   "alns": [
@@ -2069,6 +2183,31 @@
   "sourceId": "363777",
   "summary": "The FY 2027 Health Center Program Service Area Competition (SAC) funding improves the health of medically underserved communities and populations by providing grants to support the delivery of comprehensive, high-quality preventive and primary health care services in the United States and its territories. For each SAC Notice of Funding Opportunity (NOFO), service areas available for competition are announced in the Service Area Announcement Table (SAAT). Throughout the year, we may announce additional service areas in a Service Area Competition-Additional Area (SAC-AA) if an awarded health center cannot continue to provide services in the funded service area.",
   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)"
+ },
+ "grants-363826": {
+  "agency": "National Institutes of Health",
+  "alns": [
+   "93.2RE"
+  ],
+  "categories": [
+   "Health"
+  ],
+  "ceiling": "2,000,000",
+  "closeDate": "2027-05-28",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education"
+  ],
+  "estimatedFunding": "12,000,000",
+  "floor": null,
+  "id": "grants-363826",
+  "instrument": "Grant",
+  "number": "RFA-MD-28-001",
+  "numberOfAwards": "6",
+  "postedDate": "2026-12-17",
+  "sourceId": "363826",
+  "summary": "The purpose of the John Lewis NIMHD Research Endowment Program is to strengthen the research infrastructure and training capacity at eligible institutions of higher education to facilitate health outcomes disparities research. Specific strategic objectives include: 1) improving the institutional physical infrastructure and acquisition of research equipment; 2) developing research-enabling technical expertise; 3) expansion of academic science programs relevant to scientific research; and 4) merit-based recruitment of highly accomplished researchers for open faculty positions. The John Lewis NIMHD Research Endowment Program does not directly support research projects.",
+  "title": "Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed)"
  },
  "grants-363861": {
   "agency": "National Institutes of Health",
@@ -3149,6 +3288,31 @@
   "summary": "To meet the future needs of the nuclear field, the nuclear energy workforce is estimated to require 375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet. The Nuclear Reactor Safety Training and Workforce Development Program round 2 targets university-led partnerships with industry, technical colleges, community colleges, and universities, with a special emphasis on academic institutions within 50 miles of an active nuclear power plant. All applications submitted under this NOFO must demonstrate a strong tie to at least one of the mission goals and highlight how it supports the program’s intended purpose to 1)Enable continued operation of existing U.S. nuclear reactors, 2) Enable deployment of advanced nuclear reactors, 3)Develop advanced nuclear fuel cycles and 4)Maintain U.S. leadership in nuclear energy technology",
   "title": "Nuclear Reactor Safety Training and Workforce Development Program"
  },
+ "grants-364422": {
+  "agency": "Michael  Johnson\nGrantor",
+  "alns": [
+   "12.300"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "450,000",
+  "closeDate": "2027-01-30",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education"
+  ],
+  "estimatedFunding": null,
+  "floor": "300,000",
+  "id": "grants-364422",
+  "instrument": "Grant",
+  "number": "N00178-27-0001",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-17",
+  "sourceId": "364422",
+  "summary": "This NOFO is open only to colleges and universities. On behalf of the Naval Sea Systems Command (NAVSEA) Warfare Centers, NSWC DD is soliciting research of interest in support of the NEEC. The topics of interest are listed in the NSWCDD NEEC NOFO N00178-27-0001 Document under Related Documents.",
+  "title": "NSWCDD NEEC NOFO N00178-27-0001"
+ },
  "grants-364424": {
   "agency": "Maria Aguiniga\nGrantor",
   "alns": [
@@ -3232,5 +3396,66 @@
   "sourceId": "364426",
   "summary": "Questions regarding this Funding Opportunity Announcement may be emailed to upwardbound@ed.gov . We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.",
   "title": "Upward Bound Program (UB)"
+ },
+ "grants-364432": {
+  "agency": "Nasreddine Lazghem\nGrantor",
+  "alns": [
+   "19.040"
+  ],
+  "categories": [
+   "Community Development"
+  ],
+  "ceiling": "50,000",
+  "closeDate": "2027-02-16",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Individuals"
+  ],
+  "estimatedFunding": null,
+  "floor": "25,000",
+  "id": "grants-364432",
+  "instrument": "Cooperative Agreement",
+  "number": "PAS-MOROCCO-FY27-02",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-17",
+  "sourceId": "364432",
+  "summary": "The Public Diplomacy Section (PDS) at the U.S. Consulate General in Casablanca invites creative and engaging proposals for projects that advance the America First agenda, strengthen ties between the United States and Morocco, highlight shared values, and promote bilateral cooperation in ways that make America safer, stronger, and more prosperous. Please see Section C, Program Description for more information. This NOFO outlines our funding priorities and the strategic themes we will focus on in fiscal year (FY) 2027, and the procedures for submitting requests for funding. Based on availability of funding, PDS Casablanca will award grants, fixed amount awards, or cooperative agreements between a minimum of $25,000 and up to a maximum of $50,000 (U.S. dollars) each for projects that advance the priorities outlined in this NOFO. Please carefully follow all instructions below. Proposals that fail to conform to the requirements outlined in this NOFO will not be considered.",
+  "title": "Celebrating 250 years of bilateral U.S. &ndash; Morocco relations"
+ },
+ "grants-364440": {
+  "agency": "U.S. National Science Foundation",
+  "alns": [
+   "47.041",
+   "47.049",
+   "47.050",
+   "47.070",
+   "47.074",
+   "47.075",
+   "47.076",
+   "47.078",
+   "47.079",
+   "47.083",
+   "47.084"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": null,
+  "closeDate": null,
+  "eligibility": [
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-364440",
+  "instrument": "Grant",
+  "number": "PD-25-345Y",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-17",
+  "sourceId": "364440",
+  "summary": "Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to transform our understanding of wildland fire is urgently needed. In an era of rapid change, our society needs forward-looking research built on new frameworks that will realign our relationship with wildland fire. The Fire Science Innovations through Research and Education (FIRE) program invites innovative multidisciplinary and multisector investigations focused on convergent research and education activities in wildland fire. All areas of science, engineering, and education supported by the U.S. National Science Foundation are included in this program. Projects developed by a wide array of groups including, for example, academics, educators, scientists, community members, students, industry partners, practitioners, resource managers, and Tribal representatives, working together to generate new knowledge of the interactions among biological, social, geoscientific, and engineering processes encompassing multiple fields, scales, and perspectives on wildland fire are encouraged. To advance convergent research and education in wildland fire science, FIRE proposals should demonstrate strengt",
+  "title": "Fire Science Innovations through Research and Education (FIRE)"
  }
 }
