@@ -1,7 +1,11 @@
 {
- "checked": "2026-12-18T09:44:59+00:00",
- "new": 146,
- "rss_failed": {},
- "rss_ok": 82,
- "sec": 2
+ "checked": "2026-12-19T09:36:28+00:00",
+ "new": 111,
+ "rss_failed": {
+  "caeb": "https://ecf.caeb.uscourts.gov/cgi-bin/rss_outside.pl: HTTP Error 500: Internal Server Error",
+  "dcb": "https://ecf.dcb.uscourts.gov/cgi-bin/rss_outside.pl: Remote end closed connection without response",
+  "okeb": "https://ecf.okeb.uscourts.gov/cgi-bin/rss_outside.pl: Remote end closed connection without response"
+ },
+ "rss_ok": 79,
+ "sec": 1
 }

@@ -3397,6 +3397,31 @@
   "summary": "Questions regarding this Funding Opportunity Announcement may be emailed to upwardbound@ed.gov . We encourage prospective applicants and interested parties to use the Grants.gov subscription option to register for future updates provided for this particular FOA.",
   "title": "Upward Bound Program (UB)"
  },
+ "grants-364431": {
+  "agency": "Mariano  Almonte\nGrantor",
+  "alns": [
+   "97.164"
+  ],
+  "categories": [
+   "Disaster Prevention and Relief",
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "900,000,000",
+  "closeDate": "2027-02-01",
+  "eligibility": [
+   "State governments"
+  ],
+  "estimatedFunding": "1,000,000,000",
+  "floor": "8,823,529",
+  "id": "grants-364431",
+  "instrument": "Grant",
+  "number": "DHS-27-GPD-164-00-99",
+  "numberOfAwards": "6",
+  "postedDate": "2026-12-18",
+  "sourceId": "364431",
+  "summary": "Fiscal Year 2027 2028 Summer Olympics and Paralympics (2028 Olympic Games) Grant Programis a standalone grant program designed to provide targeted federal funding to enhance law enforcement, public safety, and security preparedness for the 2028 Summer Olympic and Paralympic Games hosted in Los Angeles and other participating U.S. jurisdictions. In Los Angeles, the Olympic events were recognized as a National Special Security Event (NSSE) in 2024, the furthest in advance such a designated has ever been granted, this was based “in part on the event's significance, size, and anticipated attendance, allowing for significant resources from the federal government, as well as from state and local partners, to be utilized in a comprehensive security plan.” While the United States Secret Service is the lead federal agency responsible for implementing security for NSSEs through the Presidential Threat Protection Act of 2000, State and Local Governments remain responsible for their conduct and require support from their federal partners. Applicants can submit applications for this funding opportunity through FEMA Grants Outcomes (GO). Access the system at https://go.fema.gov/.",
+  "title": "2028 Summer Olympics and Paralympics (2028 Olympic Games) Games Grant Program"
+ },
  "grants-364432": {
   "agency": "Nasreddine Lazghem\nGrantor",
   "alns": [
@@ -3423,6 +3448,54 @@
   "sourceId": "364432",
   "summary": "The Public Diplomacy Section (PDS) at the U.S. Consulate General in Casablanca invites creative and engaging proposals for projects that advance the America First agenda, strengthen ties between the United States and Morocco, highlight shared values, and promote bilateral cooperation in ways that make America safer, stronger, and more prosperous. Please see Section C, Program Description for more information. This NOFO outlines our funding priorities and the strategic themes we will focus on in fiscal year (FY) 2027, and the procedures for submitting requests for funding. Based on availability of funding, PDS Casablanca will award grants, fixed amount awards, or cooperative agreements between a minimum of $25,000 and up to a maximum of $50,000 (U.S. dollars) each for projects that advance the priorities outlined in this NOFO. Please carefully follow all instructions below. Proposals that fail to conform to the requirements outlined in this NOFO will not be considered.",
   "title": "Celebrating 250 years of bilateral U.S. &ndash; Morocco relations"
+ },
+ "grants-364434": {
+  "agency": "Holly Clark\nManagement and Program Analyst",
+  "alns": [
+   "84.305"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "ceiling": "7,500,000",
+  "closeDate": "2027-03-04",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-364434",
+  "instrument": "Grant",
+  "number": "ED-GRANTS-121826-001",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-18",
+  "sourceId": "364434",
+  "summary": "Through the Education Evidence Hubs program, IES seeks to support a centralized mechanism to systematically document evidence gaps within high-priority topic areas relevant to improving learner outcomes and create a structure and process for IES grantees funded to work on similar topics to align research efforts synergistically. Hubs funded under this program will support IES by (a) gathering input from relevant stakeholders, ensuring that the evidence needs of state and local education policymakers and practitioners are assessed; (b) conducting syntheses and portfolio analyses to identify gaps in the existing evidence base related to those needs; (c) facilitating collaboration among IES grantees working within a specific topic area; and (d) disseminating relevant research findings to state and local education policymakers and practitioners, researchers, and other stakeholders. In Fiscal Year (FY) 2027, the Education Evidence Hubs program will focus on four topic areas: Literacy Science, Technology, Engineering, and Math (STEM) Strengthening Systems for Evidence-Based Practice Transitions from Secondary Education to the Workforce",
+  "title": "Institute of Education Sciences (IES): National Center for Education Research (NCER): Education Evidence Hubs, Assistance Listing Number (ALN) 84.305E"
+ },
+ "grants-364435": {
+  "agency": "Holly Clark\nManagement and Program Analyst",
+  "alns": [
+   "84.324"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "ceiling": "7,500,000",
+  "closeDate": "2027-03-04",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": null,
+  "id": "grants-364435",
+  "instrument": "Grant",
+  "number": "ED-GRANTS-121826-002",
+  "numberOfAwards": "4",
+  "postedDate": "2026-12-18",
+  "sourceId": "364435",
+  "summary": "Through the Special Education Evidence Hubs program, IES seeks to support a centralized mechanism to systematically document evidence gaps within high-priority topic areas relevant to improving outcomes of learners with or at risk for disabilities and create a structure and process for IES grantees funded to work on similar topics to align research efforts synergistically. Hubs funded under this program will support IES by (a) gathering input from relevant stakeholders, ensuring that the evidence needs of state and local education policymakers and practitioners are assessed; (b) conducting syntheses and portfolio analyses to identify gaps in the existing evidence base related to those needs; (c) facilitating collaboration among IES grantees working within a specific topic area; and (d) disseminating relevant research findings to state and local education policymakers and practitioners, researchers, and other stakeholders. In Fiscal Year (FY) 2027, the Special Education Evidence Hubs program will focus on four topic areas: Language and Literacy in Special Education Science, Technology, Engineering, and Math (STEM) in Special Education Special Education Workforce Low-Incidence Disabilities",
+  "title": "Institute of Education Sciences (IES): National Center for Special Education Research (NCSER): Special Education Evidence Hubs, Assistance Listing Number (ALN) 84.324E"
  },
  "grants-364440": {
   "agency": "U.S. National Science Foundation",
@@ -3457,5 +3530,84 @@
   "sourceId": "364440",
   "summary": "Wildland fire is a powerful force on the planet, one that is rapidly accelerating in complexity beyond our current understanding. A new approach is needed. This approach requires a proactive and scalable perspective that recognizes the variety and connectedness of components of wildland fire. Coordinated scientific research and education that enables large-scale, cross-cutting breakthroughs to transform our understanding of wildland fire is urgently needed. In an era of rapid change, our society needs forward-looking research built on new frameworks that will realign our relationship with wildland fire. The Fire Science Innovations through Research and Education (FIRE) program invites innovative multidisciplinary and multisector investigations focused on convergent research and education activities in wildland fire. All areas of science, engineering, and education supported by the U.S. National Science Foundation are included in this program. Projects developed by a wide array of groups including, for example, academics, educators, scientists, community members, students, industry partners, practitioners, resource managers, and Tribal representatives, working together to generate new knowledge of the interactions among biological, social, geoscientific, and engineering processes encompassing multiple fields, scales, and perspectives on wildland fire are encouraged. To advance convergent research and education in wildland fire science, FIRE proposals should demonstrate strengt",
   "title": "Fire Science Innovations through Research and Education (FIRE)"
+ },
+ "grants-364455": {
+  "agency": "Dooyoung Kim\nGrantor",
+  "alns": [
+   "43.012"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "750,000",
+  "closeDate": "2027-01-19",
+  "eligibility": [
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364455",
+  "instrument": "Cooperative Agreement",
+  "number": "NNH26ZTR001N-26ESI-B8",
+  "numberOfAwards": "3",
+  "postedDate": "2026-12-18",
+  "sourceId": "364455",
+  "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”. The solicitation is available by opening the NSPIRES homepage at https://nspires.nasaprs.com/ , selecting “Open” under \"Solicitations,\" and searching \" Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly via https://solicitation.nasaprs.com/NNH26ZTR001N-26ESI_B8 . Through ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U.S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA. Proposals are sought on specific space technologies that are currently at low Technology Readiness Levels (TRLs). The solicitation exclusively seeks proposals that are primarily responsive to civil-space needs and use cases and not terrestrial and/or non-civil-space applications. The solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond. Only U.S. IHEs are eligible to submit proposals to this Appendix. The Principal",
+  "title": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)"
+ },
+ "grants-364458": {
+  "agency": "Bureau of Justice Assistance",
+  "alns": [
+   "16.043"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "2,000,000",
+  "closeDate": "2027-02-08",
+  "eligibility": [
+   "Private institutions of higher education",
+   "For profit organizations other than small businesses",
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Small businesses",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": "0",
+  "id": "grants-364458",
+  "instrument": "Cooperative Agreement",
+  "number": "O-BJA-2026-172844",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-18",
+  "sourceId": "364458",
+  "summary": "This is a notice of funding opportunity (NOFO) for the BJA FY 2026 Veterans Treatment Court Training and Technical Assistance (VTC TTA) Program. This opportunity will support Veterans Treatment Court (VTC) grantees’ efforts to address technical operational challenges that directly affect their ability to improve outcomes for veterans who have substance use disorder (SUD) and/or co-occurring mental health disorder in four core areas: • Court Operations and Accountability: Support VTC grantees with operational challenges related to veteran identification, multidisciplinary team coordination, accountability responses, supervision, participant monitoring, drug testing, sanctions and incentives, and appropriate, consistent court decision-making. • Clinical Coordination and Access to Treatment: Assistance with coordinated case planning that integrates criminogenic, behavioral health, and substance use needs; improved access to clinically appropriate medications and treatment; and support for veterans who require community‑based care outside Department of Veterans Affairs (VA) services. • Privacy-Compliant Information Sharing: Guidance on federal and state confidentiality requirements affecting information exchange among criminal justice agencies and healthcare providers, including 42 CFR Part 2, HIPAA, and VA privacy regulations; resolution of operational conflicts between provider confidentiality obligations and supervision needs; and development of compliant information‑sharing p",
+  "title": "BJA FY 2026 Veterans Treatment Court Training and Technical Assistance Program"
+ },
+ "grants-364459": {
+  "agency": "Fish and Wildlife Service",
+  "alns": [
+   "15.671"
+  ],
+  "categories": [
+   "Natural Resources"
+  ],
+  "ceiling": "100,000",
+  "closeDate": "2027-02-16",
+  "eligibility": [
+   "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+  ],
+  "estimatedFunding": "260,000",
+  "floor": "0",
+  "id": "grants-364459",
+  "instrument": "Grant",
+  "number": "F27AS00034",
+  "numberOfAwards": "5",
+  "postedDate": "2026-12-18",
+  "sourceId": "364459",
+  "summary": "The Yukon River Salmon Research and Management Assistance (R&M Fund) is administered by the Fisheries Program of Region 7. The U.S. Fish and Wildlife Service (Service) receives funds for implementation of the Yukon River Salmon Agreement of 2000 (Agreement) with Canada. The Agreement authorizes funds for the implementation of the Agreement including funds for cooperative research and management projects on the Alaska Portion of the Yukon River. The Service administers these funds through financial assistance on a competitive basis for projects, studies, and events that advance the scientific and public community's understanding of the biology and management of salmon, with focus on Yukon River Chinook and Chum salmon stocks in Alaska. The following is a request for Detailed Project Proposal of one year in length addressing the needs of the priority general Categories and Factors and specific near-term needs listed below. Funding will support work beginning in May 2027 with project activities completed in 2028. Applicants are strongly encouraged to develop projects that incorporate local capacity with members of Yukon River communities in which they may be working. Coordinating projects with state and federal regulatory agencies is also recommended, but not mandatory. Executive Order Alignment: Sections 1 and 2 of Executive Order (EO) 14276, \"Restoring American Seafood Competitiveness\" , call for the United States to be the world's dominant seafood producer and support America",
+  "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance"
  }
 }
