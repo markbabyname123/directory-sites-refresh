@@ -1,14 +1,14 @@
 {
- "built_at": "2026-12-20T09:34:29.670593+00:00",
+ "built_at": "2026-12-21T09:57:38.904734+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 3655,
+   "count": 3619,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 364,
+   "count": 361,
    "state": "DC"
   },
   {
@@ -18,7 +18,7 @@
   },
   {
    "city": "Austin",
-   "count": 24,
+   "count": 53,
    "state": "TX"
   },
   {
@@ -32,14 +32,14 @@
    "state": "NY"
   },
   {
-   "city": "Bronx",
-   "count": 6,
-   "state": "NY"
+   "city": "Culpeper",
+   "count": 7,
+   "state": "VA"
   },
   {
-   "city": "Culpeper",
-   "count": 4,
-   "state": "VA"
+   "city": "Bronx",
+   "count": 3,
+   "state": "NY"
   },
   {
    "city": "Staten Island",
@@ -48,43 +48,43 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 24,
-  "chicago-public-library": 3655,
+  "austin-public-library": 53,
+  "chicago-public-library": 3619,
   "library-of-congress": 368,
-  "nyc-parks": 90
+  "nyc-parks": 87
  },
  "country": "US",
- "editorial_date": "2026-12-20",
- "event_count": 4137,
+ "editorial_date": "2026-12-21",
+ "event_count": 4127,
  "rejected": {
-  "cancelled": 7,
-  "duplicate": 2,
-  "past": 213
+  "cancelled": 9,
+  "duplicate": 3,
+  "past": 62
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 3682 upcoming rows from the open-data API.",
+   "detail": "Read 3646 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 3655,
+   "parsed": 3619,
    "status": "live"
   },
   {
-   "detail": "Read 502 rows. Kept those whose text says the event is free.",
+   "detail": "Read 434 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 116,
+   "parsed": 95,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (219 items).",
+   "detail": "Read the public RSS feed (119 items).",
    "id": "austin-public-library",
-   "parsed": 219,
+   "parsed": 119,
    "status": "live"
   },
   {
-   "detail": "Read 385 event records across 12 requests, waiting 5 seconds between them.",
+   "detail": "Read 384 event records across 12 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 369,
+   "parsed": 368,
    "status": "live"
   },
   {
@@ -107,6 +107,7 @@
   }
  ],
  "weekend": [
-  "2026-12-20"
+  "2026-12-26",
+  "2026-12-27"
  ]
 }
