@@ -1982,6 +1982,41 @@
   "summary": "The Office of Early Childhood Development (ECD) within the Administration for Children and Families (ACF) will be soliciting applications for the Fiscal Year 2027 Tribal Maternal, Infant, and Early Childhood Home Visiting (MIECHV) Program: Development and Implementation Grants. Funds will support 5-year cooperative agreements between ACF and federally recognized Indian tribes (or a consortium of Indian tribes), tribal organizations, or urban Indian organizations interested in developing and implementing an evidence-based home visiting program serving expectant families and families with young children aged birth to kindergarten. Awards will support development and implementation of high-quality, culturally grounded, evidence-based home visiting services to American Indian and Alaska Native (AI/AN) children and families; implementation of performance measurement and continuous quality improvement systems; and development of early childhood systems. Home visiting programs are intended to promote outcomes such as improved maternal and prenatal health, infant health, and child health and development; reduced child maltreatment; improved parenting practices related to child development outcomes; improved school readiness; improved family socio-economic status; improved coordination of referrals to community resources and supports; and reduced incidence of injuries, crime, and domestic violence.",
   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants"
  },
+ "grants-363242": {
+  "agency": "Thy H Nguyen\nGrantor",
+  "alns": [
+   "20.765"
+  ],
+  "categories": [
+   "Community Development",
+   "Consumer Protection",
+   "Disaster Prevention and Relief",
+   "Employment, Labor and Training",
+   "Information and Statistics",
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)",
+   "Science and Technology and other Research and Development",
+   "Transportation"
+  ],
+  "ceiling": "4,500,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "County governments",
+   "Native American tribal governments (Federally recognized)",
+   "City or township governments",
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)",
+   "State governments"
+  ],
+  "estimatedFunding": "9,000,000",
+  "floor": "250,000",
+  "id": "grants-363242",
+  "instrument": "Grant",
+  "number": "DOT-HASS-FY26-DIIG",
+  "numberOfAwards": "15",
+  "postedDate": "2026-12-21",
+  "sourceId": "363242",
+  "summary": "The Drone Infrastructure Inspection Grants (DIIG) Program will provide grants to eligible government entities to facilitate the use of small Unmanned Aircraft Systems (UAS), referred to herein as drones, in critical infrastructure inspection. The objective is to increase the widespread adoption of drones and relevant technologies in support of more efficient Inspection, Operation, Construction, Maintenance, and Repair (IOCMR) of critical infrastructure to improve worker safety related to critical infrastructure projects. The program is established by Section 912 of Public Law 118-63 and Public Law 119-75. Eligible uses of grant funds include purchasing, leasing, or enhancing drone systems; contracting for services when internal expertise is lacking in the government entities; and supporting program management for these systems and operations. The DIIG Program prioritizes projects that create and utilize innovative drone inspection technologies and systems, address inspection data management and data platform interoperability, and streamline inspection workflows and processes while accounting for the complexities inherent in multi-jurisdictional regions. Total available funds of $9,000,000 in the DIIG Program (Fiscal Year 2026) are to be awarded on a competitive basis. In selecting applications, the Department will prioritize projects carried out in a variety of communities and projects that address safety risks in the IOCMR of critical infrastructure. The Federal share of the",
+  "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program"
+ },
  "grants-363275": {
   "agency": "Health Resources and Services Administration",
   "alns": [
@@ -2151,6 +2186,65 @@
   "sourceId": "363533",
   "summary": "The purpose of the Healthy Tomorrows Partnership for Children Program (HTPCP) is to support community-based projects that promote access to preventive clinical and public health services for children. The projects should address mental health, nutrition/health education, and/or physical activity to improve childhood chronic disease prevention in rural areas and communities with limited access to care.",
   "title": "Healthy Tomorrows Partnership for Children Program (HTPCP)"
+ },
+ "grants-363737": {
+  "agency": "Daniel  Dressler\nGrantor",
+  "alns": [
+   "10.664"
+  ],
+  "categories": [
+   "Natural Resources"
+  ],
+  "ceiling": "600,000",
+  "closeDate": "2027-04-05",
+  "eligibility": [
+   "State governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "City or township governments",
+   "Native American tribal governments (Federally recognized)",
+   "County governments"
+  ],
+  "estimatedFunding": "11,350,000",
+  "floor": "50,000",
+  "id": "grants-363737",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "USDA-FS-2026-GLRI-FR",
+  "numberOfAwards": "40",
+  "postedDate": "2026-12-22",
+  "sourceId": "363737",
+  "summary": "The interagency Great Lakes Restoration Initiative (GLRI) targets improvements to address the most significant environmental problems within the Great Lakes Basin. Through an agreement with the Environmental Protection Agency (EPA), the United States Department of Agriculture (USDA) Forest Service receives funds for competitive grant programs. This program supports projects that implement strategic, priority actions within USDA Forest Service authorities to restore, protect, and maintain the Great Lakes ecosystems. The GLRI Forest Restoration grant program helps achieve the objectives of GLRI Action Plan IV by providing grants for periods of up to two years in three program areas to State Forestry or equivalent State agencies, Tribes, non-profits, and municipalities to: 1. Minimize invasive forest insect and disease impacts on watersheds through targeted reforestation and forest protection actions. 2. Capture or treat stormwater runoff by planting trees and other vegetation as an integral component of green infrastructure. 3. Protect, restore, and enhance high-quality coastal zone and connecting riparian ecosystems where trees are an important component.",
+  "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program"
+ },
+ "grants-363753": {
+  "agency": "Daniel  Dressler\nGrantor",
+  "alns": [
+   "10.664",
+   "10.693"
+  ],
+  "categories": [
+   "Natural Resources"
+  ],
+  "ceiling": "250,000",
+  "closeDate": "2027-04-05",
+  "eligibility": [
+   "Native American tribal governments (Federally recognized)",
+   "State governments",
+   "Public and State controlled institutions of higher education",
+   "Private institutions of higher education",
+   "City or township governments",
+   "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "County governments"
+  ],
+  "estimatedFunding": "2,000,000",
+  "floor": "25,000",
+  "id": "grants-363753",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "USDA-FS-2026-GLRI-CWMA",
+  "numberOfAwards": "15",
+  "postedDate": "2026-12-22",
+  "sourceId": "363753",
+  "summary": "The interagency Great Lakes Restoration Initiative (GLRI) targets improvements to address the most significant environmental problems within the Great Lakes Basin. Through an agreement with the Environmental Protection Agency (EPA), the United States Department of Agriculture (USDA) Forest Service receives funds for competitive grant programs. This program supports projects that implement strategic, priority actions within USDA Forest Service authorities to restore, protect, and maintain the Great Lakes ecosystems. The GLRI Cooperative Weed Management Area (CWMA) grant program helps achieve the objectives of GLRI Action Plan IV by providing grants for periods of up to 2 years to CWMAs and other partnerships with the same key characteristics and invasive plant management objectives for detecting, preventing, eradicating, and/or controlling invasive plant species that pose significant ecological threats to the Great Lakes Basin.",
+  "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program"
  },
  "grants-363777": {
   "agency": "Health Resources and Services Administration",
@@ -3163,6 +3257,30 @@
   "summary": "The Cultural Heritage Center (CHC) in the Bureau of Educational and Cultural Affairs (ECA) is pleased to announce the start of the 2027 program cycle for Cultural Property Agreement Implementation Grants (CPAIG). U.S. embassies in countries with cultural property agreements or emergency import restrictions may submit applications for projects to protect cultural property from looting, theft, and trafficking, or other security threats. The following countries are eligible under this opportunity: Afghanistan*, Albania, Algeria, Belize, Bolivia, Bulgaria, Cambodia, Chile, China, Colombia, Costa Rica, Cyprus, Ecuador, Egypt, El Salvador, Greece, Guatemala, Honduras, India, Iraq, Italy, Jordan, Lebanon, Libya, Mali, Mexico, Morocco, Nepal, Nigeria, Pakistan, Peru, Syria, Tunisia, Türkiye, Ukraine, Uzbekistan, and Yemen. *Note: Eligibility restricted to U.S.-based nonprofits or institutions of higher education working outside of Afghanistan to support the emergency import restrictions unilaterally imposed by the United States on archaeological and ethnological material from Afghanistan. Full implementation of the CPAIG 2027 program is pending the availability of Fiscal Year 2027 funds. Application deadlines vary by U.S. embassy. Contact the U.S. embassy directly for application deadlines.",
   "title": "Cultural Property Agreement Implementation Grants"
  },
+ "grants-364394": {
+  "agency": "Martin Perschler\nGrantor",
+  "alns": [
+   "19.025"
+  ],
+  "categories": [
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": "500,000",
+  "closeDate": "2027-06-30",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "6,000,000",
+  "floor": "50,000",
+  "id": "grants-364394",
+  "instrument": "Cooperative Agreement, Grant",
+  "number": "USAFCP2027",
+  "numberOfAwards": "35",
+  "postedDate": "2026-12-21",
+  "sourceId": "364394",
+  "summary": "The AFCP program supports the preservation of archaeological sites, historic buildings and monuments, museum collections, and forms of traditional cultural expression, such as indigenous languages and crafts. Proposed projects may involve visits and interchanges between the United States and other countries of leaders, experts in fields of specialized knowledge or skill, and other influential or distinguished persons in the field of cultural preservation. ECA seeks proposals that advance U.S. policies and influence, including those that highlight enduring cultural and historical ties between the United States and the country or in the community in which the project is located. In the following countries, which have sometimes had other resources available for preservation efforts, the U.S. connection will have increased weight in the evaluation, and the overall justification must be especially strong: Andorra, Australia, Austria, Bahrain, Belgium, Canada, China, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Holy See, Hungary, Iceland, Ireland, Israel, Italy, Japan, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Monaco, Netherlands, New Zealand, Norway, Poland, Portugal, Qatar, San Marino, Saudi Arabia, Singapore, Slovakia, Slovenia, South Korea, Spain, Sweden, Switzerland, United Arab Emirates, United Kingdom. See the USAFCP2027 NOFO file (PDF) on the Related Documents tab for details. NOTE: Application deadlines vary by U.S. embassy. Cont",
+  "title": "U.S. Ambassadors Fund for Cultural Preservation 2027"
+ },
  "grants-364395": {
   "agency": "Employment and Training Administration",
   "alns": [
@@ -3609,5 +3727,149 @@
   "sourceId": "364459",
   "summary": "The Yukon River Salmon Research and Management Assistance (R&M Fund) is administered by the Fisheries Program of Region 7. The U.S. Fish and Wildlife Service (Service) receives funds for implementation of the Yukon River Salmon Agreement of 2000 (Agreement) with Canada. The Agreement authorizes funds for the implementation of the Agreement including funds for cooperative research and management projects on the Alaska Portion of the Yukon River. The Service administers these funds through financial assistance on a competitive basis for projects, studies, and events that advance the scientific and public community's understanding of the biology and management of salmon, with focus on Yukon River Chinook and Chum salmon stocks in Alaska. The following is a request for Detailed Project Proposal of one year in length addressing the needs of the priority general Categories and Factors and specific near-term needs listed below. Funding will support work beginning in May 2027 with project activities completed in 2028. Applicants are strongly encouraged to develop projects that incorporate local capacity with members of Yukon River communities in which they may be working. Coordinating projects with state and federal regulatory agencies is also recommended, but not mandatory. Executive Order Alignment: Sections 1 and 2 of Executive Order (EO) 14276, \"Restoring American Seafood Competitiveness\" , call for the United States to be the world's dominant seafood producer and support America",
   "title": "F27AS00034 Yukon River Salmon Research and Management (R&amp;M) Assistance"
+ },
+ "grants-364463": {
+  "agency": "Bureau of Justice Assistance",
+  "alns": [
+   "16.812"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "605,000",
+  "closeDate": "2027-01-04",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364463",
+  "instrument": "Cooperative Agreement",
+  "number": "O-BJA-2026-172846",
+  "numberOfAwards": null,
+  "postedDate": "2026-12-21",
+  "sourceId": "364463",
+  "summary": "This is a notice of funding opportunity (NOFO) for the BJA FY26 Invited to Apply - Second Chance Act Training and Technical Assistance Program. This opportunity will support Second Chance Act (SCA) grantees, with a particular focus on Smart Reentry Program grantees, in assessing community reentry strategies and implementing or expanding interventions to address identified gaps, reduce recidivism, and improve public safety, including through technology adoption, data sharing and analysis, and formalized partnerships between justice agencies and reentry service providers.",
+  "title": "BJA FY 2026 Invited to Apply - Second Chance Act Training and Technical Assistance Program"
+ },
+ "grants-364464": {
+  "agency": "Bureau of Justice Assistance",
+  "alns": [
+   "16.738"
+  ],
+  "categories": [
+   "Law, Justice and Legal Services"
+  ],
+  "ceiling": "1,000,000",
+  "closeDate": "2027-01-13",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "0",
+  "id": "grants-364464",
+  "instrument": "Cooperative Agreement",
+  "number": "O-BJA-2026-172848",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-21",
+  "sourceId": "364464",
+  "summary": "This is a notice of funding opportunity (NOFO) for the BJA FY26 Invited to Apply - Crime Gun Intelligence Center Training and Technical Assistance Initiative. This opportunity is intended for the National Policing Institute to continue delivering specialized training and technical assistance (TTA) to FY25 and FY26 Crime Gun Intelligence Center (CGIC) Initiative grantees to address known implementation barriers that prevent successful compliance with mandatory the Bureau of Alcohol, Tobacco, Firearms and Explosives certification standards and achievement of timely ballistic evidence processing. This support addresses technical operational challenges that grantees cannot reasonably resolve independently, including: (1) establishing multi-agency operational frameworks for real-time crime gun intelligence collection and analysis; (2) implementing complex technology systems; (3) developing cross-system coordination protocols across law enforcement, forensics, prosecution, and federal partners; and (4) designing metrics tracking and case management systems to meet ATF's 7-step workflow requirements. The supplemental award will also provide funds to support the 170 agencies eligible to purchase and implement new machines under the DOJ FY 2026 National Integrated Ballistic Information (NIBIN) Modernization Program.",
+  "title": "BJA FY 2026 Invited to Apply- Crime Gun Intelligence Center Training and Technical Assistance Initiative"
+ },
+ "grants-364465": {
+  "agency": "Christopher Smith\nGrants Management Specialist",
+  "alns": [
+   "16.601"
+  ],
+  "categories": [
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": "250,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "250,000",
+  "floor": "0",
+  "id": "grants-364465",
+  "instrument": "Cooperative Agreement",
+  "number": "27JD30",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-21",
+  "sourceId": "364465",
+  "summary": "The most fundamental goal of every jail is to maintain a safe and secure environment for incarcerated individuals, staff, and visitors. To support this mandate, the National Institute of Corrections (NIC) offers Strategic Inmate Management (SIM), a comprehensive operational philosophy that local jails use to proactively manage the behavior of incarcerated individuals. SIM intentionally integrates the principles and strategies of direct supervision and the elements of Inmate Behavior Management (IBM) into a unified operational philosophy. It is an evolution of the direct supervision and IBM training and assistance that NIC once offered. Since its development in 2018 and initial piloting in 2019, the SIM curriculum has not been updated, despite the evolving complexities of the correctional landscape. This cooperative agreement will modernize SIM: The Administrator’s Role curriculum to address the current needs of local jails, pilot the revised curriculum, and provide related SIM assistance, so that jail leaders and staff are equipped with current evidence-based communication and management tools.",
+  "title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision"
+ },
+ "grants-364468": {
+  "agency": "Christopher Smith\nGrants Management Specialist",
+  "alns": [
+   "16.603"
+  ],
+  "categories": [
+   "Other (see text field entitled \"Explanation of Other Category of Funding Activity\" for clarification)"
+  ],
+  "ceiling": "150,000",
+  "closeDate": "2027-02-19",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": "150,000",
+  "floor": "0",
+  "id": "grants-364468",
+  "instrument": "Cooperative Agreement",
+  "number": "27CS31",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-21",
+  "sourceId": "364468",
+  "summary": "The mission of the National Institute of Corrections (NIC) is to advance public safety by shaping and enhancing correctional policies and practices through leadership, learning, and innovation (https://www.nicic.gov/). One way that NIC pursued its mission was through the publication of a series of documents on the implementation of evidence-based practices (EBPs) in the early 2000s. These documents addressed multiple aspects of EBPs and remain relevant and influential today; however, some of the content is outdated and does not embrace the implementation of science approaches and other significant research that has emerged since the creation of these documents. The previous cooperative agreement deliverables for this work included adding new research content on EBPs, incorporating insights from implementation science and the input of practitioners and academics involved with the implementation of EBPs in community supervision agencies. The scope of work will include using the previously developed restructuring plan to guide content development, resource selection, and organization with the goal of making the NIC Evidence-Based Practices (EBP) publications updated content more accessible, approachable, and actionable. Key activities will include building out the content for the digital resource, titled the “CAPS Standard” (connection, assessment, planning and supervision) resource model) that was previously developed. The resources will be housed the on-NIC’s website and conta",
+  "title": "Re-thinking Evidence-Based Practice Publications"
+ },
+ "grants-364469": {
+  "agency": "Sundii R Johnson\nGrants Management Specialist",
+  "alns": [
+   "10.473"
+  ],
+  "categories": [
+   "Agriculture"
+  ],
+  "ceiling": "260,000",
+  "closeDate": "2027-01-20",
+  "eligibility": [
+   "State governments"
+  ],
+  "estimatedFunding": "797,928",
+  "floor": "2,000",
+  "id": "grants-364469",
+  "instrument": "Grant",
+  "number": "USDA-FSA-SND-AMA-26-NOFO0001462",
+  "numberOfAwards": "9",
+  "postedDate": "2026-12-21",
+  "sourceId": "364469",
+  "summary": "FSA is announcing the opportunity for State agencies to apply for grant awards to administer the Organic Certification Cost Share Program (OCCSP). OCCSP provides cost share assistance to producers and handlers of agricultural products for the costs of obtaining or maintaining organic certification under the National Organic Program. Fiscal year (FY) 2026 awards will provide cost share assistance for allowable certification costs paid by producers and handlers during the 2025 and 2026 program years. Participating State agencies will provide reimbursements to certified organic operators for 75 percent of the certified operation’s total allowable costs, up to a maximum of $750 per eligible scope (see Section C.4) per program year. As used in this NOFO, “States” include the 50 United States, the District of Columbia, and 5 U.S. Territories including the Commonwealth of Puerto Rico, Guam, American Samoa, the United States Virgin Islands, and the Commonwealth of the Northern Mariana Islands. Key Dates Application deadline: Submit via Grants.gov by 11:59 pm Eastern Time on January 20, 2027. FSA expects to execute awards within 30 days of the closing date. This date is an estimate and is subject to change. State agencies must submit requests for reimbursements and annual reports by July 29, 2027. State agencies may accept applications from producers and handlers prior to receiving a fully executed award. Once such applications are processed and approved after award execution, produce",
+  "title": "Organic Certification Cost Share Program"
+ },
+ "grants-364470": {
+  "agency": "Sundii R Johnson\nGrants Management Specialist",
+  "alns": [
+   "10.473"
+  ],
+  "categories": [
+   "Agriculture"
+  ],
+  "ceiling": "4,000,000",
+  "closeDate": "2027-01-20",
+  "eligibility": [
+   "State governments"
+  ],
+  "estimatedFunding": "11,577,835",
+  "floor": "3,000",
+  "id": "grants-364470",
+  "instrument": "Grant",
+  "number": "USDA-FSA-SND-NOCCSP-26-NOFO0001463",
+  "numberOfAwards": "30",
+  "postedDate": "2026-12-21",
+  "sourceId": "364470",
+  "summary": "FSA is announcing the opportunity for State agencies to apply for grant awards to administer the Organic Certification Cost Share Program (OCCSP). OCCSP provides cost share assistance to producers and handlers of agricultural products for the costs of obtaining or maintaining organic certification under the National Organic Program. Fiscal year (FY) 2026 awards will provide cost share assistance for allowable certification costs paid by producers and handlers during the 2025 and 2026 program years. Participating State agencies will provide reimbursements to certified organic operators for 75 percent of the certified operation’s total allowable costs, up to a maximum of $750 per eligible scope (see Section C.4) per program year. As used in this NOFO, “States” include the 50 United States, the District of Columbia, and 5 U.S. Territories including the Commonwealth of Puerto Rico, Guam, American Samoa, the United States Virgin Islands, and the Commonwealth of the Northern Mariana Islands. Key Dates Application deadline: Submit via Grants.gov by 11:59 pm Eastern Time on January 21, 2027. FSA expects to execute awards within 30 days of the closing date. This date is an estimate and is subject to change. State agencies must submit requests for reimbursements and annual reports by July 29, 2027. State agencies may accept applications from producers and handlers prior to receiving a fully executed award. Once such applications are processed and approved after award execution, produce",
+  "title": "Organic Certification Cost Share Program"
  }
 }

@@ -1,36 +1,36 @@
 {
  "http://sos.alabama.gov/alabama-votes": {
-  "changed": "2026-12-20",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "c9fb0da1b001",
+  "hash": "0148398626c2",
   "status": "ok"
  },
  "http://www.co.mckinley.nm.us/190/County-Clerk": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "28ea02a6d3a9",
   "status": "ok"
  },
  "https://app.sos.nh.gov/clerkinformation": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "hash": "e3fde5127d34",
   "status": "robots_blocked"
  },
  "https://arc-sos.state.al.us/cgi/contrsrh.mbr/input": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://azsos.gov/county-election-info": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "eb9c814e4e9f",
@@ -38,133 +38,142 @@
  },
  "https://azsos.gov/elections": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "44d026edfa66",
   "status": "ok"
  },
  "https://bergencountynj.gov/election-officials/about-the-superintendent-of-elections/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e71d3bafde8a",
   "status": "ok"
  },
  "https://dcboe.org/candidates": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e7d1aa7cb917",
   "status": "ok"
  },
  "https://dcboe.org/candidates/anc-advisory-neighborhood-commissioners": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6de3656822ab",
   "status": "ok"
  },
  "https://dcboe.org/candidates/candidate-ballot-access-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7a93cb03c2f7",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "19946ac6828d",
+  "hash": "3b96177dfe1d",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/candidates-committees/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "07e1e222c58f",
+  "hash": "20a0b9128f82",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/candidates-committees/campaign-finance/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "f8af63b953a0",
+  "hash": "ce9fe1a89b01",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/candidates-committees/qualifying/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "367ca6628723",
+  "hash": "a8de8a0caab1",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/contacts/frequently-asked-questions/faq-candidates": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1198b65dd879",
+  "hash": "9568d3e663a3",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/contacts/supervisor-of-elections/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "e4be4b53fcad",
+  "hash": "8db2a0213565",
   "status": "ok"
  },
  "https://dos.fl.gov/elections/for-voters/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a8b8b91fcb8d",
+  "hash": "3762f33f7bea",
   "status": "ok"
  },
  "https://dos.myflorida.com/elections/contacts/supervisor-of-elections/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "e4be4b53fcad",
+  "hash": "8db2a0213565",
   "status": "ok"
  },
  "https://dos.myflorida.com/elections/for-voters/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a8b8b91fcb8d",
+  "hash": "3762f33f7bea",
   "status": "ok"
  },
  "https://elect.ky.gov/About-Us/Pages/County-Clerks.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b1ada48c7006",
   "status": "ok"
  },
  "https://elect.ky.gov/Candidates/Pages/Candidate-Filing.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4a4e0ad3d757",
   "status": "ok"
  },
  "https://elect.ky.gov/Candidates/Pages/Qualifications-and-Filing-Fees.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4285263af76e",
   "status": "ok"
  },
  "https://elect.ky.gov/Candidates/Pages/Request-Voter-Registration-Data.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7153426ee6ce",
   "status": "ok"
  },
  "https://elect.ky.gov/Candidates/Pages/default.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6150a0d03b6a",
@@ -172,42 +181,42 @@
  },
  "https://elect.ky.gov/Pages/default.aspx": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "51d2d31e2633",
   "status": "ok"
  },
  "https://elections.delaware.gov/candidates/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "513b7da80478",
   "status": "ok"
  },
  "https://elections.delaware.gov/candidates/campaignfinance/cf_annual.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "73d01955be4a",
   "status": "ok"
  },
  "https://elections.delaware.gov/candidates/campaignfinance/filingfees2020.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e8670778985e",
   "status": "ok"
  },
  "https://elections.delaware.gov/candidates/index.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "513b7da80478",
   "status": "ok"
  },
  "https://elections.delaware.gov/candidates/regtotals.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "07c736b1de89",
@@ -215,7 +224,7 @@
  },
  "https://elections.delaware.gov/index.html": {
   "changed": "2026-12-17",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "be19638048ca",
@@ -223,7 +232,7 @@
  },
  "https://elections.delaware.gov/index.shtml": {
   "changed": "2026-12-17",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "be19638048ca",
@@ -231,7 +240,7 @@
  },
  "https://elections.delaware.gov/locations.html": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "129ff3969b62",
@@ -239,7 +248,7 @@
  },
  "https://elections.delaware.gov/locations.shtml": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "129ff3969b62",
@@ -247,7 +256,7 @@
  },
  "https://elections.delaware.gov/municipality/index.html": {
   "changed": "2026-12-17",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "82212a0d5fa1",
@@ -255,7 +264,7 @@
  },
  "https://elections.hawaii.gov/": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "3694034ec989",
@@ -263,7 +272,7 @@
  },
  "https://elections.hawaii.gov/candidates/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "db4dd9736487",
@@ -271,7 +280,7 @@
  },
  "https://elections.hawaii.gov/candidates/candidate-filing/": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9e8a41e40aa3",
@@ -279,7 +288,7 @@
  },
  "https://elections.hawaii.gov/candidates/candidate-reports/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "d3ab828f61a3",
@@ -287,7 +296,7 @@
  },
  "https://elections.hawaii.gov/candidates/nonpartisan-candidates-in-partisan-contests/": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "228e1cb66d8b",
@@ -295,7 +304,7 @@
  },
  "https://elections.hawaii.gov/news-release/candidate-filing-for-2026-elections-begins-february-2/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e0909e757603",
@@ -303,14 +312,14 @@
  },
  "https://elections.hawaii.gov/resources/county-election-divisions/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "5204186cdea8",
   "status": "ok"
  },
  "https://elections.hawaii.gov/wp-content/uploads/2026-Candidates-Manual.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b28ba95258e9",
@@ -318,516 +327,528 @@
  },
  "https://elections.maryland.gov/": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "2719ffe063f5",
   "status": "ok"
  },
  "https://elections.maryland.gov/about/county_boards.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "5fcf53b9ccce",
   "status": "ok"
  },
  "https://elections.maryland.gov/candidacy/documents/local_candidate_filing_packages.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "56915e163dca",
   "status": "ok"
  },
  "https://elections.maryland.gov/candidacy/index.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "cca5e0cb8a1a",
   "status": "ok"
  },
  "https://elections.maryland.gov/candidacy/qualifications.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "541d2dadc46f",
   "status": "ok"
  },
  "https://elections.maryland.gov/candidacy/requirements.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "981d7acbc35b",
   "status": "ok"
  },
  "https://elections.maryland.gov/elections/municipal/index.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e2b84adef171",
   "status": "ok"
  },
  "https://elections.maryland.gov/petitions/index.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "80620fc6ae9e",
   "status": "ok"
  },
  "https://elections.ri.gov/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a68bb9f8e951",
+  "hash": "4e9c1cace841",
   "status": "ok"
  },
  "https://elections.ri.gov/canvassers/": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "dba26813a06f",
+  "hash": "4c566bbd0105",
   "status": "ok"
  },
  "https://elections.wi.gov/clerks/directory": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "status": "blocked"
  },
  "https://elections.wi.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "status": "blocked"
  },
  "https://forms.in.gov/Download.aspx?id=9780": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ed15ab904cf7",
   "status": "ok"
  },
  "https://forms.in.gov/Download.aspx?id=9782": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "229ce91081c2",
   "status": "ok"
  },
  "https://idahovotes.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "77df134b5799",
   "status": "ok"
  },
  "https://indianavoters.in.gov/CountyContact/Index": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "17c5b559491f",
   "status": "ok"
  },
  "https://mvic.sos.state.mi.us/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://mvic.sos.state.mi.us/Voter/Index/#yourclerk": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://oklahoma.gov/elections.html": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e1f4b88b193b",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/about-us/county-election-boards/county-election-board-directory.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a5485b72b841",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/candidates.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "710d6bb57f1b",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/candidates/2026-candidate-filing-information.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 404,
-  "gone_days": 16,
+  "gone_days": 17,
   "status": "gone"
  },
  "https://oklahoma.gov/elections/candidates/campaign-finance.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "43679c92d490",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/candidates/candidate-filing.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e0b5c6815c28",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/candidates/district-and-precinct-maps.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "dcfe12b9809c",
   "status": "ok"
  },
  "https://oklahoma.gov/elections/candidates/state-and-county-officer-roster-archive.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6603ccffdbd0",
   "status": "ok"
  },
  "https://portal.ct.gov/SOTS/Common-Elements/V5-Template---Redesign/Elections--Voting--Home-Page": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "3aae501583f3",
+  "hash": "5a4126f056ff",
   "status": "ok"
  },
  "https://portal.ct.gov/SOTS/Election-Services/Find-Your-Town-Clerk-Registrar-and-Elected-Officials/Find-Your-Town-Clerk-Registrar-of-Voters-and-Elected-Officials": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "16804e27ae6e",
+  "hash": "165bed7855fa",
   "status": "ok"
  },
  "https://portal.ct.gov/en/404error/?item=%2fsots%2felection-services%2fcandidate-services&amp;user=extranet%5cAnonymous&amp;site=website": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "295c75238d2e",
+  "hash": "15815687e439",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/audio-files/conference-calls-for-election-officials?archived=true": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "dcaefe028dfc",
+  "hash": "0eb1718e66ec",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/candidate-information/candidate-ballot-access": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "22c8826060a8",
+  "hash": "8d4f6224ad53",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/early-voting/early-voting-information---election-officials": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "ddc57f046fb8",
+  "hash": "d99fb242f63e",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/v5-side-navigation/ele---candidate-information": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "d50899fb3b6c",
+  "hash": "604e2b476218",
   "status": "ok"
  },
  "https://portal.ct.gov/sots/election-services/webinars-for-election-officials/webinars-for-election-officials": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "2ccf9f26cedc",
+  "hash": "fd6ae2cd4037",
   "status": "ok"
  },
  "https://press.voteidaho.gov/press-release/secretary-of-state-phil-mcgrane-and-idahos-county-clerks-affirm-commitment-to-secure-and-accessible-elections/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "64ae7cc78668",
   "status": "ok"
  },
  "https://s1.sos.mo.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c13848adbe0f",
   "status": "ok"
  },
  "https://scvotes.gov/candidates/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a2d9c041291a",
+  "hash": "7d454fb44963",
   "status": "ok"
  },
  "https://scvotes.gov/candidates/campaign-finance-ethics/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "5ebe58a0278c",
+  "hash": "b668e6e5bb62",
   "status": "ok"
  },
  "https://scvotes.gov/candidates/certified-political-parties-of-south-carolina/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "b08dab775737",
+  "hash": "62239f705df8",
   "status": "ok"
  },
  "https://scvotes.gov/contact/county-voter-registration-election-offices/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "2e78bf704cc1",
+  "hash": "762049b29c4a",
   "status": "ok"
  },
  "https://scvotes.gov/elections-statistics/municipal-elections/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "b7e6fa230a28",
+  "hash": "5edadb83189e",
   "status": "ok"
  },
  "https://sdsos.gov/404.aspx?aspxerrorpath=/elections-voting/running-for-office.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "887ef20ab9d4",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c5e13ea4cac8",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-Independent-Candidate-Information.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0484e8e90a24",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-candidate-calendar.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b0a505c413c9",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026-signature-requirements-candidates.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4b862664dd93",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/Circulate-2026-nominating-petitions-candidates.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "8d752c7038fa",
   "status": "ok"
  },
  "https://sdsos.gov/elections-voting/upcoming-elections/general-information/office-term-limits-and-qualifications.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1d710e3294f2",
   "status": "ok"
  },
  "https://sos.ga.gov/county-elections-offices": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.ga.gov/index.php/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.iowa.gov/elections/auditors/auditorslist.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "status": "blocked"
  },
  "https://sos.iowa.gov/elections/voterinformation/index.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "status": "blocked"
  },
  "https://sos.ks.gov/elections/candidate-information.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "27028bf2076e",
+  "hash": "22793ac57c96",
   "status": "ok"
  },
  "https://sos.ks.gov/elections/elections.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "4e3489a7f4df",
+  "hash": "5b70235fa431",
   "status": "ok"
  },
  "https://sos.ks.gov/elections/elections_upcoming_candidate.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "hash": "b5a824e77ee4",
   "status": "blocked"
  },
  "https://sos.ks.gov/elections/substantial-interest-center.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "74204975a92b",
+  "hash": "e2a169c3f121",
   "status": "ok"
  },
  "https://sos.ks.gov/general-services/cemetery-filings.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "df9c5bdaa7a6",
+  "hash": "10c17df67543",
   "status": "ok"
  },
  "https://sos.ks.gov/general-services/professional-employer-organization.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "566709f5ce9a",
+  "hash": "9aecf869f924",
   "status": "ok"
  },
  "https://sos.ks.gov/general-services/ucc-filing-information.html": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "73080fb460dc",
+  "hash": "bc8ecf275c11",
   "status": "ok"
  },
  "https://sos.nebraska.gov/business-services/uccefs-search-and-filing-center": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "db7d94bea8e5",
   "status": "ok"
  },
  "https://sos.nebraska.gov/current-petitions-circulation": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "221d20555b1b",
   "status": "ok"
  },
  "https://sos.nebraska.gov/election-officials-contact-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "81eebfbae4f3",
   "status": "ok"
  },
  "https://sos.nebraska.gov/elections/election-officials-contact-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "81eebfbae4f3",
   "status": "ok"
  },
  "https://sos.nebraska.gov/elections/general-voter-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "43cfc79d4026",
   "status": "ok"
  },
  "https://sos.nebraska.gov/elections/information-candidates": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a011e1bc609e",
   "status": "ok"
  },
  "https://sos.nebraska.gov/new-online-business-filing-system": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9e2e4f0ca86b",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/Documents/federal-minor-political-party.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f5da6e43a714",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/Documents/federal-nonaffiliated-candidates.pdf": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1442b93a35d9",
+  "hash": "2ed3db68a061",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/Documents/statewide-minor-political-party.pdf": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "4b7f6751c261",
+  "hash": "2549bedcb354",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/Documents/statewide-nonaffiliated-candidates.pdf": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "c1a7ef3895d6",
+  "hash": "b8c41405149c",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/Pages/Candidate-Filings-Local-Measures.aspx": {
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "e35b09b0486c",
+  "hash": "d3ae41aa1a5e",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/pages/county-officials.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "39b063a41e3e",
   "status": "ok"
  },
  "https://sos.oregon.gov/elections/pages/countyofficials.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "39b063a41e3e",
@@ -835,7 +856,7 @@
  },
  "https://sos.oregon.gov/elections/pages/default.aspx": {
   "changed": "2026-12-12",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ca69b9565d2b",
@@ -843,157 +864,157 @@
  },
  "https://sos.oregon.gov/voting-elections/Pages/default.aspx": {
   "changed": "2026-12-12",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ca69b9565d2b",
   "status": "ok"
  },
  "https://sos.tn.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/guides": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/guides/qualifications-for-all-elected-offices": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-president-of-the-united-states": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/guides/qualifying-procedures-for-running-for-political-offices": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.tn.gov/elections/press-releases/notice-of-revised-congressional-districts-and-special-qualifying-period": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sos.vermont.gov/elections": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "fe8ec839aba1",
+  "hash": "dfd34db6a0bf",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "fe8ec839aba1",
+  "hash": "dfd34db6a0bf",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/candidates": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "b07a80efbd5c",
+  "hash": "700e87e35d33",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/candidates/local-office-candidates": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "d78ea42d1e88",
+  "hash": "78b44dc1d84e",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/candidates/local-office-descriptions": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "699417fae331",
+  "hash": "51107ca25c78",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/candidates/presidential-candidates": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "9c17ff50d4e5",
+  "hash": "4097b5b754cd",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/faqs": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "843596135d36",
+  "hash": "93892aae6b9d",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/election-info-resources/town-meeting-local-elections": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "8c7ad7a9d07f",
+  "hash": "8f8c094ad3c0",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/town-clerks": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "8fe3a17bc3d3",
+  "hash": "6ec2827bb697",
   "status": "ok"
  },
  "https://sos.vermont.gov/elections/town-clerks/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "8fe3a17bc3d3",
+  "hash": "6ec2827bb697",
   "status": "ok"
  },
  "https://sos.wv.gov/administrative-law/rules/electronic-filing-rules": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1e8ffd3f65ef",
   "status": "ok"
  },
  "https://sos.wv.gov/business/registration-and-waivers/land-reuse-agenciesmunicipal-land-banks": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "49a88d0e51f0",
   "status": "ok"
  },
  "https://sos.wv.gov/business/service-process/service-process-filing-procedures": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "314c793709a5",
   "status": "ok"
  },
  "https://sos.wv.gov/business/uniform-commercial-code-ucc/ucc-xml-filing-service-sign-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "de886e21647c",
@@ -1001,116 +1022,116 @@
  },
  "https://sos.wv.gov/elections": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "11f68a1d4f5a",
   "status": "ok"
  },
  "https://sos.wv.gov/elections/Pages/CountyClerkDirectory.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1482e51fb7b2",
   "status": "ok"
  },
  "https://sos.wv.gov/licensing/trademarks-and-service-marks/other-trademark-and-service-mark-filings": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6358e0cc49ff",
   "status": "ok"
  },
  "https://sos.wv.gov/media/202/download?inline=": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "aad7925fe3ec",
   "status": "ok"
  },
  "https://sos.wv.gov/west-virginia-county-clerk-directory": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1482e51fb7b2",
   "status": "ok"
  },
  "https://sos.wyo.gov/Business/ReportFraud/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6cc63d0b35f0",
   "status": "ok"
  },
  "https://sos.wyo.gov/Elections/CandidateInformation.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "75e98a058a15",
   "status": "ok"
  },
  "https://sos.wyo.gov/Elections/Default.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f2a68c6ad983",
   "status": "ok"
  },
  "https://sos.wyo.gov/Elections/Docs/WYCountyClerks.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "d76e0b3709f0",
   "status": "ok"
  },
  "https://sosmt.gov/elections/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://sosmt.gov/wp-admin/admin-ajax.php?juwpfisadmin=false&amp;amp;action=wpfd&amp;amp;task=file.download&amp;amp;wpfd_category_id=23&amp;amp;wpfd_file_id=57492&amp;amp;token=396efffc86fba262c7b589671481d694&amp;amp;preview=1": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://tnsos.org/elections/election_commissions.php": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://vip.sdsos.gov/CountyAuditors.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c89627ba200d",
   "status": "ok"
  },
  "https://vote.elections.virginia.gov/VoterInformation/PublicContactLookup": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b157411ce863",
   "status": "ok"
  },
  "https://vote.utah.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "597586d44759",
   "status": "ok"
  },
  "https://vote.utah.gov/contact-your-county-election-officials/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1fa963cbc08b",
   "status": "ok"
  },
  "https://voteidaho.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "77df134b5799",
@@ -1118,85 +1139,85 @@
  },
  "https://voteidaho.gov/candidate-filing/": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "685d77986868",
   "status": "ok"
  },
  "https://voteidaho.gov/county-clerk/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7e6e2cab2101",
   "status": "ok"
  },
  "https://voteidaho.gov/county-clerks/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7e6e2cab2101",
   "status": "ok"
  },
  "https://voter.votewa.gov/ScheduledRaces.aspx?y=2026&amp;amp;c=99": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1ccfe0604ffe",
+  "hash": "66077a8213c1",
   "status": "ok"
  },
  "https://voterportal.sos.la.gov/registrar": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "cad20136a687",
   "status": "ok"
  },
  "https://vrems.scvotes.sc.gov/Candidate/SelectElection": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "72a8afe38344",
   "status": "ok"
  },
  "https://vt.ncsbe.gov/BOEInfo/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b41a2d2f74aa",
   "status": "ok"
  },
  "https://www.dcboe.org/candidates": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e7d1aa7cb917",
   "status": "ok"
  },
  "https://www.dcboe.org/candidates/anc-advisory-neighborhood-commissioners": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6de3656822ab",
   "status": "ok"
  },
  "https://www.dcboe.org/candidates/campaign-finance": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f80b27213080",
   "status": "ok"
  },
  "https://www.dcboe.org/candidates/candidate-ballot-access-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7a93cb03c2f7",
   "status": "ok"
  },
  "https://www.dcboe.org/candidates/petition-challenge-process": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "80c3cdc34d75",
@@ -1204,7 +1225,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18156": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a00a67eccd33",
@@ -1212,7 +1233,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18161": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "8fc1ea89de95",
@@ -1220,7 +1241,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18166": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "21a594bb964b",
@@ -1228,7 +1249,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18171": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "98b7c846dd86",
@@ -1236,7 +1257,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18176": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7ee132fa8dab",
@@ -1244,7 +1265,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18181": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b2a8fb0c0ad0",
@@ -1252,7 +1273,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18186": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e0abba509851",
@@ -1260,7 +1281,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18191": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7c4788d9a4a2",
@@ -1268,7 +1289,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18196": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ee6ad29e5953",
@@ -1276,7 +1297,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18201": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "00d554168237",
@@ -1284,7 +1305,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18206": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9d0fb67104d1",
@@ -1292,7 +1313,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18211": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "89ecd5714328",
@@ -1300,7 +1321,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18216": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f9362c6d1182",
@@ -1308,7 +1329,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18221": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "dc41c357a603",
@@ -1316,7 +1337,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18226": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0545e85820df",
@@ -1324,7 +1345,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18231": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e345c9bf23d6",
@@ -1332,7 +1353,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18236": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "51212e0a3a59",
@@ -1340,7 +1361,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18241": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6a5cc8acd60c",
@@ -1348,7 +1369,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18246": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7c1c2e506c14",
@@ -1356,7 +1377,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18251": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "edb7874749f8",
@@ -1364,7 +1385,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18256": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f7004c5c2972",
@@ -1372,7 +1393,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18261": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b36ce8c9286e",
@@ -1380,7 +1401,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18266": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ce257378c384",
@@ -1388,7 +1409,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18271": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9f72dc1345e2",
@@ -1396,7 +1417,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18276": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e3e04ac54015",
@@ -1404,7 +1425,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18281": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9733297dadeb",
@@ -1412,7 +1433,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18286": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4283ef65d2b6",
@@ -1420,7 +1441,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18291": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "acc1b40e08e4",
@@ -1428,7 +1449,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18296": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "3e930bcdc2c8",
@@ -1436,7 +1457,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18301": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "200080dff48b",
@@ -1444,7 +1465,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18306": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6b2ff2fb0251",
@@ -1452,7 +1473,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18311": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9ca25c7f1fb3",
@@ -1460,7 +1481,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18316": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1e73520c87c7",
@@ -1468,7 +1489,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18321": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "22359f95fe8a",
@@ -1476,7 +1497,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18326": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "af43734c12bb",
@@ -1484,7 +1505,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18331": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4d965919177a",
@@ -1492,7 +1513,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18336": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "756754117cf5",
@@ -1500,7 +1521,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18341": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "675865d07191",
@@ -1508,7 +1529,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18346": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1214c38a3b05",
@@ -1516,7 +1537,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18351": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a33b7aba12ee",
@@ -1524,7 +1545,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18356": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9bcae19cfff9",
@@ -1532,7 +1553,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18361": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "26f4067fde40",
@@ -1540,7 +1561,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18366": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "34814a0b79e0",
@@ -1548,7 +1569,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18371": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b67cb541c661",
@@ -1556,7 +1577,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18376": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "dc4f2c7a8c02",
@@ -1564,7 +1585,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18381": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "23155446bdc1",
@@ -1572,7 +1593,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18386": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "5b0b4e53e8c9",
@@ -1580,7 +1601,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18391": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "bda4e2aa938a",
@@ -1588,7 +1609,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18396": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "d28c96ac736a",
@@ -1596,7 +1617,7 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18401": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4239ad91c32f",
@@ -1604,14 +1625,14 @@
  },
  "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18406": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "805d72d15610",
   "status": "ok"
  },
  "https://www.eddycountynm.gov/185/County-Clerk": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9b9e2d528c73",
@@ -1619,94 +1640,94 @@
  },
  "https://www.elections.alaska.gov/": {
   "changed": "2026-12-12",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c85ed6435e4a",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/Core/contactusandsitemap.php": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 405,
   "gone_days": 0,
   "status": "error"
  },
  "https://www.elections.alaska.gov/candidates/?election=26genr": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e5c2692674e8",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/candidates/file-for-candidacy/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c99998ca0508",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/doc/forms/H05.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "25f4b68a12b2",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/election-candidates/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "00c29bdb2588",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/petitions-and-ballot-measures/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7f4c19fa197d",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/reaa/file-for-an-reaa-election/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ca6588298653",
   "status": "ok"
  },
  "https://www.elections.alaska.gov/reaa/reaa-candidates/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b81e0ca81e72",
   "status": "ok"
  },
  "https://www.elections.il.gov/": {
-  "changed": "2026-12-20",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "8634c28a8061",
+  "hash": "af08d9f16576",
   "status": "ok"
  },
  "https://www.elections.il.gov/CandidateFilingAndResults.aspx?MID=kvB0px3%2bckA%3d": {
   "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "44caa9c2ec9e",
   "status": "ok"
  },
  "https://www.elections.il.gov/ElectionOperations/ElectionAuthorities.aspx?T=637854683538357993": {
-  "changed": "2026-12-20",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "932b61823299",
+  "hash": "2e2176812ede",
   "status": "ok"
  },
  "https://www.elections.il.gov/Main/CalendarEventDetail.aspx?Date=Z6Ojuy2%2bnF47w89Yn6lhKmzEi4sNBi8x": {
   "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "bb2cdff24a1e",
@@ -1714,49 +1735,49 @@
  },
  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=5wk8w%2fc%2b1Xs%3d": {
   "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "83f228b70cb6",
   "status": "ok"
  },
  "https://www.elections.il.gov/Main/NewsDetail.aspx?ID=pFyTcYF7F08%3d": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "079affcbd9ec",
+  "hash": "de154f09be1d",
   "status": "ok"
  },
  "https://www.elections.il.gov/RunningForOffice.aspx?MID=rOlNCTNZd9A%3d": {
-  "changed": "2026-12-17",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a3a3674e7eb8",
+  "hash": "99b4ddce803b",
   "status": "ok"
  },
  "https://www.elections.ny.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.elections.ny.gov/CountyBoards.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.elections.virginia.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "70503cf62fb1",
   "status": "ok"
  },
  "https://www.elections.virginia.gov/candidatepac-info/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b59c8538d1ef",
@@ -1764,14 +1785,14 @@
  },
  "https://www.elections.virginia.gov/candidatepac-info/becoming-a-candidate/": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "473ed43bf9f1",
   "status": "ok"
  },
  "https://www.elections.virginia.gov/candidatepac-info/campaign-finance-disclosure-forms/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a8842ada4e2d",
@@ -1779,21 +1800,21 @@
  },
  "https://www.elections.virginia.gov/candidatepac-info/candidate-bulletins/": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "d10f629a6197",
   "status": "ok"
  },
  "https://www.elections.virginia.gov/candidatepac-info/regulation-and-policies/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "2151469db6d7",
   "status": "ok"
  },
  "https://www.in.gov/dA/1eada35c3e/2026-Candidate-Guide.FINAL.pdf?language_id=1": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f75030ca220f",
@@ -1801,7 +1822,7 @@
  },
  "https://www.in.gov/sos/elections/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "5df3f40c8fd7",
@@ -1809,78 +1830,78 @@
  },
  "https://www.in.gov/sos/elections/candidate-information/": {
   "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "8035170d6f38",
   "status": "ok"
  },
  "https://www.in.gov/sos/elections/files/2026-Candidate-Guide.FINAL.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f75030ca220f",
   "status": "ok"
  },
  "https://www.maine.gov/sos/bmv/municipal-and-agent-services": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/bmv/municipal-and-agent-services/meet-the-team": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/bmv/municipal-and-agent-services/training-and-workshops": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/cec/elec/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/cec/elec/munic.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/elections-voting": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/elections-voting/becoming-a-candidate": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.maine.gov/sos/elections-voting/find-a-municipal-clerk-or-registrar": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.ncsbe.gov/": {
-  "changed": "2026-12-12",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "5dbbceb3c2f7",
+  "hash": "ff9853922660",
   "status": "ok"
  },
  "https://www.ncsbe.gov/candidates": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "02b85f33849c",
@@ -1888,31 +1909,31 @@
  },
  "https://www.ncsbe.gov/candidates/candidate-challenges": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c8ea364334a4",
   "status": "ok"
  },
  "https://www.ncsbe.gov/candidates/filing-candidacy": {
-  "changed": "2026-12-15",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "70d86e0819f5",
+  "hash": "c98f701affad",
   "status": "ok"
  },
  "https://www.ncsbe.gov/candidates/running-office": {
-  "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "b832754d4180",
+  "hash": "5c196e70e2f1",
   "status": "ok"
  },
  "https://www.ncsbe.gov/candidates/terms-office": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "2c9c44cbe2e9",
@@ -1920,81 +1941,81 @@
  },
  "https://www.ncsbe.gov/candidates/withdrawal-candidacy": {
   "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7dc786f5643c",
   "status": "ok"
  },
  "https://www.nebraska.gov/apps-sos-edocs/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7330c79433e8",
   "status": "ok"
  },
  "https://www.nj.gov/state/elections/candidate-information.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1bbbff58d258",
   "status": "ok"
  },
  "https://www.nj.gov/state/elections/candidate-petition-challenge.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c0fd35e3b3e8",
   "status": "ok"
  },
  "https://www.nj.gov/state/elections/candidate-petition-filing.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "b8db3900e6b5",
   "status": "ok"
  },
  "https://www.nj.gov/state/elections/candidate-recall-election-process.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1d8d35d141dc",
   "status": "ok"
  },
  "https://www.nj.gov/state/elections/vote-county-election-officials.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "70efc66736c8",
   "status": "ok"
  },
  "https://www.nvsos.gov/sos/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.nvsos.gov/sos/elections/voters/county-clerk-contact-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.ohiosos.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.ohiosos.gov/elections/elections-officials/county-boards-of-elections-directory/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.ok.gov/elections/": {
   "changed": "2026-12-11",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e1f4b88b193b",
@@ -2002,7 +2023,7 @@
  },
  "https://www.pa.gov/agencies/dos/programs/business/filing-guidelines": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "af09c1f98a8a",
@@ -2010,7 +2031,7 @@
  },
  "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c32ab2dc9d0b",
@@ -2018,7 +2039,7 @@
  },
  "https://www.pa.gov/agencies/dos/programs/voting-and-elections/running-for-office": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0c9dfcd9af37",
@@ -2026,7 +2047,7 @@
  },
  "https://www.pa.gov/agencies/vote": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "81a268a82428",
@@ -2034,137 +2055,137 @@
  },
  "https://www.pa.gov/agencies/vote/contact-us/contact-your-election-officials": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "3282ea0b8ed9",
   "status": "ok"
  },
  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e18abf0d7bec",
   "status": "ok"
  },
  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/2027-election-calendar.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "1beb3b6923cb",
   "status": "ok"
  },
  "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2027/declarations%20of%20candidacy%20tracking%20web.pdf": {
-  "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "65239c36fa79",
+  "hash": "faf610bdcf1c",
   "status": "ok"
  },
  "https://www.scvotes.gov/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "f5ddea4ab070",
+  "hash": "6fc3dfd57c14",
   "status": "ok"
  },
  "https://www.scvotes.gov/candidates/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "a2d9c041291a",
+  "hash": "7d454fb44963",
   "status": "ok"
  },
  "https://www.sec.state.ma.us/divisions/elections/voter-resources/find-my-local-election-office.htm": {
-  "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "ada48b735ee5",
+  "hash": "79849fdf98db",
   "status": "ok"
  },
  "https://www.sec.state.ma.us/ele/eleidx.htm": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.alabama.gov/alabama-votes": {
-  "changed": "2026-12-20",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "c9fb0da1b001",
+  "hash": "0148398626c2",
   "status": "ok"
  },
  "https://www.sos.alabama.gov/alabama-votes/candidates/candidate-resources": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "4cbb2fde125f",
   "status": "ok"
  },
  "https://www.sos.alabama.gov/business-services/filing-fees": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "5fe67bc90806",
   "status": "ok"
  },
  "https://www.sos.alabama.gov/city-county-lookup": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c71093a8ad21",
   "status": "ok"
  },
  "https://www.sos.alabama.gov/index.php/city-county-lookup": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c71093a8ad21",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "62e4de1ba7ce",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/elections/elected-officials/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c9fadc606f68",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/elections/for-candidates": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "fd74f8fe5242",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/elections/for-ethics-filings": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "37ee09c101d6",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/petitionfraud": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9b4b07d31ba0",
   "status": "ok"
  },
  "https://www.sos.arkansas.gov/rules-regulations": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "08ea5e6203ce",
@@ -2172,7 +2193,7 @@
  },
  "https://www.sos.ca.gov/elections": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "36884f8e21d1",
@@ -2180,7 +2201,7 @@
  },
  "https://www.sos.ca.gov/elections/": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "36884f8e21d1",
@@ -2188,7 +2209,7 @@
  },
  "https://www.sos.ca.gov/elections/ballot-measures/how-qualify-initiative": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c51b5f123bc1",
@@ -2196,7 +2217,7 @@
  },
  "https://www.sos.ca.gov/elections/candidate-statements": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "65899eb4cf0a",
@@ -2204,7 +2225,7 @@
  },
  "https://www.sos.ca.gov/elections/frequently-asked-questions": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0ba57ec88db2",
@@ -2212,7 +2233,7 @@
  },
  "https://www.sos.ca.gov/elections/upcoming-elections": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "f5a250e21b17",
@@ -2220,108 +2241,108 @@
  },
  "https://www.sos.ca.gov/elections/upcoming-elections/candidate-information": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "531b3e84ec69",
   "status": "ok"
  },
  "https://www.sos.ca.gov/elections/voting-resources/county-elections-offices": {
-  "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "7eaffbf68e5e",
+  "hash": "22400469b962",
   "status": "ok"
  },
  "https://www.sos.ks.gov/elections/county_election_officers.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 403,
   "gone_days": 0,
   "hash": "fcdda4f54424",
   "status": "blocked"
  },
  "https://www.sos.la.gov/business-services/search-business-filings": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.la.gov/elections-voting": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.la.gov/elections-voting/become-a-candidate": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.la.gov/elections-voting/how-candidates-are-elected": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.la.gov/elections-voting/qualify-for-an-election": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "status": "robots_blocked"
  },
  "https://www.sos.mo.gov/elections/goVoteMissouri/localelectionauthority": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "3fa62ae092dc",
   "status": "ok"
  },
  "https://www.sos.ms.gov/elections-and-voting/candidate-referenda-information/candidate-qualifying-forms": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "c7645f444cf7",
   "status": "ok"
  },
  "https://www.sos.ms.gov/elections-voting/candidate-qualifying-list": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "fbef64438190",
   "status": "ok"
  },
  "https://www.sos.ms.gov/elections-voting/candidate-referenda-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "7dd20df1a728",
   "status": "ok"
  },
  "https://www.sos.ms.gov/elections-voting/candidate-referenda-information/referenda-petitions": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "036d054bf54d",
   "status": "ok"
  },
  "https://www.sos.ms.gov/elections-voting/elections-officials-training/municipal-elections-training-and-certification": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "bebfceea6da6",
   "status": "ok"
  },
  "https://www.sos.ms.gov/index.php/elections-voting/county-election-information": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "768c6c840eb9",
   "status": "ok"
  },
  "https://www.sos.ms.gov/yall-vote": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "24e45001f0cc",
@@ -2329,7 +2350,7 @@
  },
  "https://www.sos.nd.gov/business/lien-filings-ucc": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "e851e14d0e87",
@@ -2337,7 +2358,7 @@
  },
  "https://www.sos.nd.gov/business/lien-filings-ucc/filing-lien": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "ee3445cb047c",
@@ -2345,15 +2366,15 @@
  },
  "https://www.sos.nd.gov/business/lien-filings-ucc/filing-lien/lien-types-and-fees": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
-  "code": 403,
+  "checked": "2026-12-22",
+  "code": 200,
   "gone_days": 0,
   "hash": "fb948a6a8c57",
-  "status": "blocked"
+  "status": "ok"
  },
  "https://www.sos.nd.gov/business/lien-filings-ucc/lien-searches": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "a485fdde062d",
@@ -2361,7 +2382,7 @@
  },
  "https://www.sos.nd.gov/elections": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "cd206e1da891",
@@ -2369,7 +2390,7 @@
  },
  "https://www.sos.nd.gov/elections/candidate": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "036303c94dc5",
@@ -2377,7 +2398,7 @@
  },
  "https://www.sos.nd.gov/elections/election-official": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "bc98ac5f82ab",
@@ -2385,109 +2406,109 @@
  },
  "https://www.sos.nd.gov/elections/voter/current-officials/county-election-officials": {
   "changed": "2026-12-10",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "41a9ff481ec2",
   "status": "ok"
  },
  "https://www.sos.nh.gov/elections": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "hash": "d4181ea39f0a",
   "status": "robots_blocked"
  },
  "https://www.sos.nm.gov/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1c3f3d56d24a",
+  "hash": "193299d58d81",
   "status": "ok"
  },
  "https://www.sos.nm.gov/candidate-and-campaigns/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "527d9065995a",
+  "hash": "c9a87872f04d",
   "status": "ok"
  },
  "https://www.sos.nm.gov/candidate-and-campaigns/how-to-become-a-candidate/campaign-contribution-limits/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1df62757ca39",
+  "hash": "9fe0039039eb",
   "status": "ok"
  },
  "https://www.sos.nm.gov/voting-and-elections/county-clerk-information/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "5f69fdf62b8c",
+  "hash": "cd19bc91e0f1",
   "status": "ok"
  },
  "https://www.sos.nm.gov/voting-and-elections/local-election-act-information/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "44e3dafaf2b2",
+  "hash": "5c251a9e2a8a",
   "status": "ok"
  },
  "https://www.sos.state.co.us/pubs/elections/": {
   "changed": "2026-12-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "bb543b325966",
   "status": "ok"
  },
  "https://www.sos.state.co.us/pubs/elections/Resources/CountyElectionOffices.html": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "9a44f3ee3a7c",
   "status": "ok"
  },
  "https://www.sos.state.mn.us/elections-voting/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "4369b0a7e423",
+  "hash": "85445494c813",
   "status": "ok"
  },
  "https://www.sos.state.mn.us/elections-voting/find-county-election-office/": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "7288cbbf964f",
+  "hash": "ec064fbda5ae",
   "status": "ok"
  },
  "https://www.sos.state.nm.us/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "1c3f3d56d24a",
+  "hash": "193299d58d81",
   "status": "ok"
  },
  "https://www.sos.state.nm.us/voting-and-elections/voter-information-portal/county-clerk-information/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "5f69fdf62b8c",
+  "hash": "cd19bc91e0f1",
   "status": "ok"
  },
  "https://www.sos.state.tx.us/elections/candidates/candidates-guide-for-local-political-subdivisions.shtml": {
   "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0061b0b9825c",
@@ -2495,124 +2516,124 @@
  },
  "https://www.sos.state.tx.us/elections/voter/votregduties.shtml": {
   "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "da659316ab8d",
   "status": "ok"
  },
  "https://www.sos.texas.gov/corp/options.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 404,
-  "gone_days": 16,
+  "gone_days": 17,
   "status": "gone"
  },
  "https://www.sos.texas.gov/corp/sosda/index.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 404,
-  "gone_days": 16,
+  "gone_days": 17,
   "status": "gone"
  },
  "https://www.sos.texas.gov/elections/candidates/candidates-guide-for-local-political-subdivisions.shtml": {
   "changed": "2026-12-16",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0061b0b9825c",
   "status": "ok"
  },
  "https://www.sos.texas.gov/elections/candidates/guide/2024/index.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 404,
-  "gone_days": 16,
+  "gone_days": 17,
   "status": "gone"
  },
  "https://www.sos.texas.gov/elections/candidates/index.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 404,
-  "gone_days": 16,
+  "gone_days": 17,
   "status": "gone"
  },
  "https://www.sos.wa.gov/elections": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "ea5495554127",
+  "hash": "e0ede55b5c0a",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections#candidates": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "ea5495554127",
+  "hash": "e0ede55b5c0a",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "ea5495554127",
+  "hash": "e0ede55b5c0a",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/auditors/": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "9ffc62487ee7",
+  "hash": "8141bd3007f8",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/candidates/filing-resources/file-office": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "e652d8317ced",
+  "hash": "37e62b3ae91e",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/candidates/filing-resources/running-president-united-states": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "332128708de9",
+  "hash": "bcc7e0c0edcb",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/candidates/information/descriptions-elected-offices": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "5040efc92a16",
+  "hash": "863013ca0311",
   "status": "ok"
  },
  "https://www.sos.wa.gov/elections/voters/voter-registration/county-elections-offices": {
-  "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "9ffc62487ee7",
+  "hash": "8141bd3007f8",
   "status": "ok"
  },
  "https://www.sos.wa.gov/sites/default/files/2026-11/StateCandidatesGuide2027.pdf": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "6d98cad9311f",
   "status": "ok"
  },
  "https://www.state.nj.us/state/elections/index.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "172d8670cb4b",
   "status": "ok"
  },
  "https://www.state.nj.us/state/elections/vote-county-election-officials.shtml": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "70efc66736c8",
@@ -2620,7 +2641,7 @@
  },
  "https://www.vote.pa.gov/Pages/default.aspx": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "81a268a82428",
@@ -2628,28 +2649,28 @@
  },
  "https://www.vote.pa.gov/Resources/Pages/Contact-Your-Election-Officials.aspx": {
   "changed": "2026-12-19",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "3282ea0b8ed9",
   "status": "ok"
  },
  "https://www.votetexas.gov/": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 405,
   "gone_days": 0,
   "hash": "3a7c2e2d5333",
   "status": "error"
  },
  "https://www.wycampaignfinance.gov/WYCFWebApplication/Reports/ResearchToolsAndLists.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
   "hash": "0496f2343754",
   "status": "ok"
  },
  "https://wyobiz.wyo.gov/Business/AnnualReport.aspx": {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "hash": "255f07e76775",
@@ -2657,18 +2678,18 @@
  },
  "https://wyobiz.wyo.gov/Business/Default.aspx": {
   "changed": "2026-12-20",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "code": null,
   "gone_days": 0,
   "hash": "af9b3da10069",
   "status": "error"
  },
  "https://wyobiz.wyo.gov/Business/FilingSearch.aspx": {
-  "changed": "2026-12-21",
-  "checked": "2026-12-21",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
   "code": 200,
   "gone_days": 0,
-  "hash": "0558a1b65177",
+  "hash": "0a735a16e63e",
   "status": "ok"
  }
 }
