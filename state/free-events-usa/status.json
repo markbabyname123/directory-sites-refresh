@@ -1,25 +1,20 @@
 {
- "built_at": "2026-12-22T09:50:55.363896+00:00",
+ "built_at": "2026-12-23T09:51:12.616601+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4072,
+   "count": 4209,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 423,
+   "count": 417,
    "state": "DC"
   },
   {
    "city": "Manhattan",
    "count": 58,
    "state": "NY"
-  },
-  {
-   "city": "Austin",
-   "count": 15,
-   "state": "TX"
   },
   {
    "city": "Queens",
@@ -37,6 +32,11 @@
    "state": "VA"
   },
   {
+   "city": "Austin",
+   "count": 4,
+   "state": "TX"
+  },
+  {
    "city": "Bronx",
    "count": 4,
    "state": "NY"
@@ -48,43 +48,42 @@
   }
  ],
  "by_source": {
-  "austin-public-library": 15,
-  "chicago-public-library": 4072,
-  "library-of-congress": 433,
+  "austin-public-library": 4,
+  "chicago-public-library": 4209,
+  "library-of-congress": 427,
   "nyc-parks": 88
  },
  "country": "US",
- "editorial_date": "2026-12-22",
- "event_count": 4608,
+ "editorial_date": "2026-12-23",
+ "event_count": 4728,
  "rejected": {
-  "cancelled": 6,
-  "duplicate": 2,
-  "past": 161
+  "cancelled": 7,
+  "past": 220
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4101 upcoming rows from the open-data API.",
+   "detail": "Read 4238 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4072,
+   "parsed": 4209,
    "status": "live"
   },
   {
-   "detail": "Read 422 rows. Kept those whose text says the event is free.",
+   "detail": "Read 430 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 92,
+   "parsed": 95,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (180 items).",
+   "detail": "Read the public RSS feed (224 items).",
    "id": "austin-public-library",
-   "parsed": 180,
+   "parsed": 224,
    "status": "live"
   },
   {
-   "detail": "Read 450 event records across 14 requests, waiting 5 seconds between them.",
+   "detail": "Read 444 event records across 13 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 433,
+   "parsed": 427,
    "status": "live"
   },
   {

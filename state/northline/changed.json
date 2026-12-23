@@ -1,8 +1,5 @@
 {
  "days": {
-  "2026-12-20": [
-   "/new-grants/"
-  ],
   "2026-12-21": [
    "/new-grants/"
   ],
@@ -19,6 +16,12 @@
    "/opportunities/grants-364468/",
    "/opportunities/grants-364469/",
    "/opportunities/grants-364470/"
+  ],
+  "2026-12-23": [
+   "/new-grants/",
+   "/opportunities/grants-364471/",
+   "/opportunities/grants-364473/",
+   "/opportunities/grants-364474/"
   ]
  }
 }
