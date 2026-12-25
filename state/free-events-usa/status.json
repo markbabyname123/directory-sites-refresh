@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-24T16:20:14.921527+00:00",
+ "built_at": "2026-12-25T16:27:47.848039+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4347,
+   "count": 4339,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 411,
+   "count": 406,
    "state": "DC"
   },
   {
    "city": "Manhattan",
-   "count": 57,
+   "count": 58,
    "state": "NY"
   },
   {
@@ -40,45 +40,50 @@
    "city": "Staten Island",
    "count": 2,
    "state": "NY"
+  },
+  {
+   "city": "New York",
+   "count": 1,
+   "state": "NY"
   }
  ],
  "by_source": {
-  "chicago-public-library": 4347,
-  "library-of-congress": 421,
-  "nyc-parks": 88
+  "chicago-public-library": 4339,
+  "library-of-congress": 416,
+  "nyc-parks": 90
  },
  "country": "US",
- "editorial_date": "2026-12-24",
- "event_count": 4856,
+ "editorial_date": "2026-12-25",
+ "event_count": 4845,
  "rejected": {
-  "cancelled": 8,
-  "past": 240
+  "cancelled": 6,
+  "past": 238
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4375 upcoming rows from the open-data API.",
+   "detail": "Read 4367 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4347,
+   "parsed": 4339,
    "status": "live"
   },
   {
-   "detail": "Read 449 rows. Kept those whose text says the event is free.",
+   "detail": "Read 464 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 96,
+   "parsed": 91,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (240 items).",
+   "detail": "Read the public RSS feed (238 items).",
    "id": "austin-public-library",
-   "parsed": 240,
+   "parsed": 238,
    "status": "live"
   },
   {
-   "detail": "Read 438 event records across 13 requests, waiting 5 seconds between them.",
+   "detail": "HTTPError: HTTP Error 525: <none> Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
-   "parsed": 421,
-   "status": "live"
+   "parsed": 0,
+   "status": "error"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",

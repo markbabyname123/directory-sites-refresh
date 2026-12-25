@@ -63557,6 +63557,15 @@
   "title": "NYRR Open Run: Flushing Meadows Corona Park",
   "venue": "Flushing Meadows Corona Park"
  },
+ "nyc-2097385": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-07T18:45:00-05:00",
+  "state": "NY",
+  "time": "6:45 p.m.–8 p.m.",
+  "title": "NYRR Open Run: Flushing Meadows Corona Park",
+  "venue": "Flushing Meadows Corona Park"
+ },
  "nyc-2097694": {
   "city": "Queens",
   "start": "2026-12-05T08:45:00-05:00",
@@ -63881,6 +63890,15 @@
   "title": "Forest Fitness",
   "venue": "Fort Tryon Park"
  },
+ "nyc-2218055": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-07T07:30:00-05:00",
+  "state": "NY",
+  "time": "7:30 a.m.–8:30 a.m.",
+  "title": "Forest Fitness",
+  "venue": "Fort Tryon Park"
+ },
  "nyc-2219117": {
   "city": "Manhattan",
   "start": "2026-12-05T08:30:00-05:00",
@@ -64144,6 +64162,15 @@
   "title": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
   "venue": "Williamsbridge Oval"
  },
+ "nyc-2312528": {
+  "city": "New York",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-07T18:50:00-05:00",
+  "state": "NY",
+  "time": "6:50 p.m.–7:35 p.m.",
+  "title": "Dance Fitness Thursdays",
+  "venue": "Brooklyn Public Library - New Utrecht"
+ },
  "nyc-2312631": {
   "city": "New York",
   "source": "NYC Parks via NYC Open Data",
@@ -64152,6 +64179,15 @@
   "time": "6:50 p.m.–7:35 p.m.",
   "title": "Dance Fitness Thursdays",
   "venue": "Brooklyn Public Library - New Utrecht"
+ },
+ "nyc-2314949": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-07T18:30:00-05:00",
+  "state": "NY",
+  "time": "6:30 p.m.–7:30 p.m.",
+  "title": "Full Body Circuit Training",
+  "venue": "Chelsea Recreation Center"
  },
  "nyc-2314992": {
   "city": "Manhattan",
@@ -65167,6 +65203,15 @@
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-30T15:00:00-05:00",
+  "state": "NY",
+  "time": "3 p.m.–5 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 11-12)",
+  "venue": "Constance Baker Motley Recreation Center"
+ },
+ "nyc-2331638": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-08T15:00:00-05:00",
   "state": "NY",
   "time": "3 p.m.–5 p.m.",
   "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 11-12)",
