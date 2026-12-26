@@ -63196,6 +63196,15 @@
   "title": "NYRR Open Run: Canarsie Park",
   "venue": "Canarsie Park"
  },
+ "nyc-2094566": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–10 a.m.",
+  "title": "NYRR Open Run: Canarsie Park",
+  "venue": "Canarsie Park"
+ },
  "nyc-2095189": {
   "city": "Staten Island",
   "start": "2026-12-06T08:45:00-05:00",
@@ -63328,6 +63337,15 @@
   "title": "NYRR Open Run: Inwood Hill Park",
   "venue": "Inwood Hill Park"
  },
+ "nyc-2095821": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–10:30 a.m.",
+  "title": "NYRR Open Run: Inwood Hill Park",
+  "venue": "Inwood Hill Park"
+ },
  "nyc-2096129": {
   "city": "Queens",
   "start": "2026-12-05T08:45:00-05:00",
@@ -63370,6 +63388,15 @@
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Astoria Park",
+  "venue": "Astoria Park"
+ },
+ "nyc-2096134": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run Hot Chocolate Runs: Astoria Park",
   "venue": "Astoria Park"
  },
  "nyc-2096442": {
@@ -63416,6 +63443,15 @@
   "title": "NYRR Open Run: Baisley Pond Park",
   "venue": "Baisley Pond Park"
  },
+ "nyc-2096447": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run Hot Chocolate Runs: Baisley Pond Park",
+  "venue": "Baisley Pond Park"
+ },
  "nyc-2096755": {
   "city": "Queens",
   "start": "2026-12-05T08:45:00-05:00",
@@ -63455,6 +63491,15 @@
   "city": "Queens",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-02T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Crocheron Park",
+  "venue": "John Golden Park"
+ },
+ "nyc-2096760": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Crocheron Park",
@@ -63610,6 +63655,15 @@
   "title": "NYRR Open Run: Highland Park",
   "venue": "Highland Park"
  },
+ "nyc-2097699": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Highland Park",
+  "venue": "Highland Park"
+ },
  "nyc-2098007": {
   "city": "Brooklyn",
   "start": "2026-12-05T08:45:00-05:00",
@@ -63649,6 +63703,15 @@
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-02T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Shore Road Park",
+  "venue": "Shore Park and Parkway"
+ },
+ "nyc-2098012": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Shore Road Park",
@@ -63737,6 +63800,15 @@
   "city": "Bronx",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-02T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Soundview Park",
+  "venue": "Soundview Park"
+ },
+ "nyc-2098638": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Soundview Park",
@@ -63943,6 +64015,15 @@
   "title": "Forest Fitness",
   "venue": "Fort Tryon Park"
  },
+ "nyc-2219122": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T08:30:00-05:00",
+  "state": "NY",
+  "time": "8:30 a.m.–9:30 a.m.",
+  "title": "Forest Fitness",
+  "venue": "Fort Tryon Park"
+ },
  "nyc-2261428": {
   "city": "New York",
   "source": "NYC Parks via NYC Open Data",
@@ -64044,6 +64125,15 @@
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-12T10:00:00-05:00",
+  "state": "NY",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Walking group",
+  "venue": "East River Waterfront Esplanade"
+ },
+ "nyc-2301196": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T10:00:00-05:00",
   "state": "NY",
   "time": "10 a.m.–11 a.m.",
   "title": "Walking group",
@@ -64334,6 +64424,15 @@
   "time": "1 p.m.–4 p.m.",
   "title": "It's My Park at Brookville Park",
   "venue": "Brookville Park"
+ },
+ "nyc-2323360": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T11:00:00-05:00",
+  "state": "NY",
+  "time": "11 a.m.–1 p.m.",
+  "title": "Peppermint Land",
+  "venue": "St. James Park"
  },
  "nyc-2324239": {
   "city": "Manhattan",
@@ -64704,6 +64803,15 @@
   "title": "Jr. Knicks Basketball Clinic at Alfred E Smith Recreation Center (Ages: 8 to 10)",
   "venue": "Alfred E. Smith Playground"
  },
+ "nyc-2325820": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T15:15:00-05:00",
+  "state": "NY",
+  "time": "3:15 p.m.–4:15 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Alfred E Smith Recreation Center (Ages: 8 to 10)",
+  "venue": "Alfred E. Smith Playground"
+ },
  "nyc-2325839": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -64848,10 +64956,28 @@
   "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 5-7)",
   "venue": "Constance Baker Motley Recreation Center"
  },
+ "nyc-2330596": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T09:00:00-05:00",
+  "state": "NY",
+  "time": "9 a.m.–10 a.m.",
+  "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 5-7)",
+  "venue": "Constance Baker Motley Recreation Center"
+ },
  "nyc-2330597": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-02T10:00:00-05:00",
+  "state": "NY",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 8-10)",
+  "venue": "Constance Baker Motley Recreation Center"
+ },
+ "nyc-2330624": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T10:00:00-05:00",
   "state": "NY",
   "time": "10 a.m.–11 a.m.",
   "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 8-10)",
@@ -64883,6 +65009,15 @@
   "time": "5 p.m.–6 p.m.",
   "title": "Jr. Knicks Basketball Clinic at Chelsea Recreation Center (Ages: 11-14)",
   "venue": "Chelsea Recreation Center"
+ },
+ "nyc-2331139": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T14:00:00-05:00",
+  "state": "NY",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Highbridge Recreation Center (Ages: 11 to 12)",
+  "venue": "Highbridge Park"
  },
  "nyc-2331141": {
   "city": "Manhattan",
@@ -64983,6 +65118,15 @@
   "title": "Jr. Knicks Basketball Clinic at Chelsea Recreation Center (Ages: 11-14)",
   "venue": "Chelsea Recreation Center"
  },
+ "nyc-2331160": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T11:00:00-05:00",
+  "state": "NY",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Jr Knicks Clinic at Jackie Robinson Recreation Center Ages 5-7",
+  "venue": "Jackie Robinson Park"
+ },
  "nyc-2331163": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -65010,6 +65154,15 @@
   "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 11-12)",
   "venue": "Gertrude Ederle Recreation Center"
  },
+ "nyc-2331168": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T14:30:00-05:00",
+  "state": "NY",
+  "time": "2:30 p.m.–3:30 p.m.",
+  "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 8-10)",
+  "venue": "Gertrude Ederle Recreation Center"
+ },
  "nyc-2331180": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -65018,6 +65171,15 @@
   "time": "12:30 p.m.–1:30 p.m.",
   "title": "Jr Knicks Clinic at Jackie Robinson Recreation center ages 8 to 10.",
   "venue": "Jackie Robinson Park"
+ },
+ "nyc-2331182": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T13:00:00-05:00",
+  "state": "NY",
+  "time": "1 p.m.–2 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Highbridge Recreation Center (Ages: 8 to 10)",
+  "venue": "Highbridge Park"
  },
  "nyc-2331186": {
   "city": "Manhattan",
@@ -65064,6 +65226,15 @@
   "title": "Jr. Knicks Basketball Clinic at Chelsea Recreation Center (Ages: 8-10)",
   "venue": "Chelsea Recreation Center"
  },
+ "nyc-2331197": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T13:30:00-05:00",
+  "state": "NY",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 5-7)",
+  "venue": "Gertrude Ederle Recreation Center"
+ },
  "nyc-2331201": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -65073,6 +65244,15 @@
   "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 8-10)",
   "venue": "Gertrude Ederle Recreation Center"
  },
+ "nyc-2331203": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T12:30:00-05:00",
+  "state": "NY",
+  "time": "12:30 p.m.–1:30 p.m.",
+  "title": "Jr Knicks Clinic at Jackie Robinson Recreation center ages 8 to 10.",
+  "venue": "Jackie Robinson Park"
+ },
  "nyc-2331210": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -65081,6 +65261,15 @@
   "time": "12:30 p.m.–1:30 p.m.",
   "title": "Jr. Knicks Basketball Clinic at Chelsea Recreation Center (Ages: 11-12)",
   "venue": "Chelsea Recreation Center"
+ },
+ "nyc-2331212": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T12:00:00-05:00",
+  "state": "NY",
+  "time": "12 p.m.–1 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Highbridge Recreation Center (Ages: 5 to 7)",
+  "venue": "Highbridge Park"
  },
  "nyc-2331214": {
   "city": "Manhattan",
@@ -65243,5 +65432,14 @@
   "time": "6 p.m.–7 p.m.",
   "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 8-10)",
   "venue": "Constance Baker Motley Recreation Center"
+ },
+ "nyc-2334996": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-09T10:00:00-05:00",
+  "state": "NY",
+  "time": "10 a.m.–4:30 p.m.",
+  "title": "Wellness Weekend",
+  "venue": "Wave Hill"
  }
 }

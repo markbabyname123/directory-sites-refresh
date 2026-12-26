@@ -1,16 +1,16 @@
 {
  "days": {
-  "2026-12-23": [
-   "/source-checks/",
-   "/states/oklahoma/",
-   "/states/texas/"
-  ],
   "2026-12-24": [
    "/source-checks/",
    "/states/oklahoma/",
    "/states/texas/"
   ],
   "2026-12-25": [
+   "/source-checks/",
+   "/states/oklahoma/",
+   "/states/texas/"
+  ],
+  "2026-12-26": [
    "/source-checks/",
    "/states/oklahoma/",
    "/states/texas/"

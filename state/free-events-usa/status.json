@@ -1,9 +1,9 @@
 {
- "built_at": "2026-12-25T16:27:47.848039+00:00",
+ "built_at": "2026-12-26T15:40:13.107332+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4339,
+   "count": 4338,
    "state": "IL"
   },
   {
@@ -13,17 +13,17 @@
   },
   {
    "city": "Manhattan",
-   "count": 58,
+   "count": 68,
    "state": "NY"
   },
   {
    "city": "Queens",
-   "count": 13,
+   "count": 17,
    "state": "NY"
   },
   {
    "city": "Brooklyn",
-   "count": 11,
+   "count": 12,
    "state": "NY"
   },
   {
@@ -33,7 +33,7 @@
   },
   {
    "city": "Bronx",
-   "count": 5,
+   "count": 8,
    "state": "NY"
   },
   {
@@ -48,39 +48,39 @@
   }
  ],
  "by_source": {
-  "chicago-public-library": 4339,
+  "chicago-public-library": 4338,
   "library-of-congress": 416,
-  "nyc-parks": 90
+  "nyc-parks": 108
  },
  "country": "US",
- "editorial_date": "2026-12-25",
- "event_count": 4845,
+ "editorial_date": "2026-12-26",
+ "event_count": 4862,
  "rejected": {
   "cancelled": 6,
-  "past": 238
+  "past": 240
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4367 upcoming rows from the open-data API.",
+   "detail": "Read 4366 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4339,
+   "parsed": 4338,
    "status": "live"
   },
   {
-   "detail": "Read 464 rows. Kept those whose text says the event is free.",
+   "detail": "Read 523 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 91,
+   "parsed": 113,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (238 items).",
+   "detail": "Read the public RSS feed (241 items).",
    "id": "austin-public-library",
-   "parsed": 238,
+   "parsed": 241,
    "status": "live"
   },
   {
-   "detail": "HTTPError: HTTP Error 525: <none> Kept the previous upcoming rows from this source.",
+   "detail": "HTTPError: HTTP Error 520: <none> Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
    "parsed": 0,
    "status": "error"
