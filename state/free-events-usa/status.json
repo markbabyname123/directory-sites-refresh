@@ -1,29 +1,29 @@
 {
- "built_at": "2026-12-26T15:40:13.107332+00:00",
+ "built_at": "2026-12-27T16:02:01.251372+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4338,
+   "count": 4309,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 406,
+   "count": 400,
    "state": "DC"
   },
   {
    "city": "Manhattan",
-   "count": 68,
+   "count": 55,
    "state": "NY"
   },
   {
    "city": "Queens",
-   "count": 17,
+   "count": 14,
    "state": "NY"
   },
   {
    "city": "Brooklyn",
-   "count": 12,
+   "count": 10,
    "state": "NY"
   },
   {
@@ -48,29 +48,29 @@
   }
  ],
  "by_source": {
-  "chicago-public-library": 4338,
-  "library-of-congress": 416,
-  "nyc-parks": 108
+  "chicago-public-library": 4309,
+  "library-of-congress": 410,
+  "nyc-parks": 90
  },
  "country": "US",
- "editorial_date": "2026-12-26",
- "event_count": 4862,
+ "editorial_date": "2026-12-27",
+ "event_count": 4809,
  "rejected": {
   "cancelled": 6,
-  "past": 240
+  "past": 245
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4366 upcoming rows from the open-data API.",
+   "detail": "Read 4337 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4338,
+   "parsed": 4309,
    "status": "live"
   },
   {
-   "detail": "Read 523 rows. Kept those whose text says the event is free.",
+   "detail": "Read 482 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 113,
+   "parsed": 94,
    "status": "live"
   },
   {
@@ -80,7 +80,7 @@
    "status": "live"
   },
   {
-   "detail": "HTTPError: HTTP Error 520: <none> Kept the previous upcoming rows from this source.",
+   "detail": "IncompleteRead: IncompleteRead(164444 bytes read, 521701 more expected) Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
    "parsed": 0,
    "status": "error"
@@ -105,7 +105,6 @@
   }
  ],
  "weekend": [
-  "2026-12-26",
   "2026-12-27"
  ]
 }

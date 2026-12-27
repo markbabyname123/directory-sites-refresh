@@ -63249,6 +63249,15 @@
   "title": "NYRR Open Run: Conference House Park",
   "venue": "Conference House Park"
  },
+ "nyc-2095194": {
+  "city": "Staten Island",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-10T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run Hot Chocolate Runs: Conference House Park",
+  "venue": "Conference House Park"
+ },
  "nyc-2095503": {
   "city": "Brooklyn",
   "start": "2026-12-06T08:45:00-05:00",
@@ -63288,6 +63297,15 @@
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-03T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Marine Park",
+  "venue": "Marine Park"
+ },
+ "nyc-2095508": {
+  "city": "Brooklyn",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-10T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Marine Park",
@@ -63756,6 +63774,15 @@
   "city": "Queens",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-03T08:45:00-05:00",
+  "state": "NY",
+  "time": "8:45 a.m.–11 a.m.",
+  "title": "NYRR Open Run: Cunningham Park",
+  "venue": "Cunningham Park"
+ },
+ "nyc-2098325": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-10T08:45:00-05:00",
   "state": "NY",
   "time": "8:45 a.m.–11 a.m.",
   "title": "NYRR Open Run: Cunningham Park",
@@ -64577,6 +64604,15 @@
   "time": "11:30 a.m.–12:30 p.m.",
   "title": "Jr. Knicks Basketball Clinic at Chelsea Recreation Center (Ages: 8-10)",
   "venue": "Chelsea Recreation Center"
+ },
+ "nyc-2324392": {
+  "city": "Queens",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-10T13:00:00-05:00",
+  "state": "NY",
+  "time": "1 p.m.–3 p.m.",
+  "title": "Second Sunday Castle Tours",
+  "venue": "Fort Totten Park"
  },
  "nyc-2324395": {
   "city": "Bronx",
@@ -65437,6 +65473,15 @@
   "city": "Bronx",
   "source": "NYC Parks via NYC Open Data",
   "start": "2027-01-09T10:00:00-05:00",
+  "state": "NY",
+  "time": "10 a.m.–4:30 p.m.",
+  "title": "Wellness Weekend",
+  "venue": "Wave Hill"
+ },
+ "nyc-2334997": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-10T10:00:00-05:00",
   "state": "NY",
   "time": "10 a.m.–4:30 p.m.",
   "title": "Wellness Weekend",

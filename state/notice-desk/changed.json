@@ -1,14 +1,14 @@
 {
  "days": {
-  "2026-12-24": [
-   "/records/f38a8e2f00999c25/",
-   "/status/"
-  ],
   "2026-12-25": [
    "/records/afb99ab02ad1eafb/",
    "/status/"
   ],
   "2026-12-26": [
+   "/status/"
+  ],
+  "2026-12-27": [
+   "/records/1a07c813358ef735/",
    "/status/"
   ]
  }
