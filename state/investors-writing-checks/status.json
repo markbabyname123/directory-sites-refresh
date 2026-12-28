@@ -1,7 +1,7 @@
 {
  "errors": 0,
- "kept": 0,
- "listed": 380,
- "parsed": 0,
- "pulledAt": "2026-12-27T16:02:45.000Z"
+ "kept": 25,
+ "listed": 64,
+ "parsed": 64,
+ "pulledAt": "2026-12-28T20:01:10.000Z"
 }

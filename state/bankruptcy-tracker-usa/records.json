@@ -48037,5 +48037,32 @@
   "_docket": "https://ecf.mdb.uscourts.gov/cgi-bin/DktRpt.pl?769083",
   "_feed": "https://ecf.mdb.uscourts.gov/cgi-bin/rss_outside.pl",
   "_seen": "2026-12-26"
+ },
+ {
+  "id": "sec-0001213900-26-132781",
+  "debtor": "CID Holdco, Inc.",
+  "chapter": "7",
+  "subchapter_v": false,
+  "receivership": false,
+  "state": "NV",
+  "state_name": "Nevada",
+  "court_id": null,
+  "district_name": null,
+  "district_slug": null,
+  "sort_date": "2026-12-28",
+  "date_label": "8-K filed",
+  "filing_date": "2026-12-28",
+  "case_number": null,
+  "industry": "Services-computer integrated systems design",
+  "sic": "7373",
+  "liabilities": null,
+  "source": "sec_edgar",
+  "source_label": "SEC EDGAR 8-K Item 1.03",
+  "petition_seen": false,
+  "_doc": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/ea0316651-8k_cidhold.htm",
+  "_index_url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/0001213900-26-132781-index.html",
+  "_court": "",
+  "_sentence": "Voluntary Petition for Bankruptcy On December 27, 2026 (the “Petition Date”), CID HoldCo, Inc. (the “Company”) filed a voluntary petition to commence a proceeding under chapter 7 (the “Proceeding”) of title 11 of the United States Code (the “Bankruptcy Code”) in the U.S.",
+  "_seen": "2026-12-28"
  }
 ]

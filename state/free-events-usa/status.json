@@ -1,9 +1,9 @@
 {
- "built_at": "2026-12-27T16:02:01.251372+00:00",
+ "built_at": "2026-12-28T19:58:23.863272+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4309,
+   "count": 4284,
    "state": "IL"
   },
   {
@@ -13,17 +13,17 @@
   },
   {
    "city": "Manhattan",
-   "count": 55,
+   "count": 57,
    "state": "NY"
+  },
+  {
+   "city": "Austin",
+   "count": 28,
+   "state": "TX"
   },
   {
    "city": "Queens",
    "count": 14,
-   "state": "NY"
-  },
-  {
-   "city": "Brooklyn",
-   "count": 10,
    "state": "NY"
   },
   {
@@ -32,8 +32,13 @@
    "state": "VA"
   },
   {
+   "city": "Brooklyn",
+   "count": 9,
+   "state": "NY"
+  },
+  {
    "city": "Bronx",
-   "count": 8,
+   "count": 9,
    "state": "NY"
   },
   {
@@ -48,42 +53,44 @@
   }
  ],
  "by_source": {
-  "chicago-public-library": 4309,
+  "austin-public-library": 28,
+  "chicago-public-library": 4284,
   "library-of-congress": 410,
-  "nyc-parks": 90
+  "nyc-parks": 92
  },
  "country": "US",
- "editorial_date": "2026-12-27",
- "event_count": 4809,
+ "editorial_date": "2026-12-28",
+ "event_count": 4814,
  "rejected": {
-  "cancelled": 6,
-  "past": 245
+  "cancelled": 8,
+  "duplicate": 1,
+  "past": 72
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4337 upcoming rows from the open-data API.",
+   "detail": "Read 4320 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4309,
+   "parsed": 4292,
    "status": "live"
   },
   {
-   "detail": "Read 482 rows. Kept those whose text says the event is free.",
+   "detail": "Read 488 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 94,
+   "parsed": 93,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (241 items).",
+   "detail": "Read the public RSS feed (100 items).",
    "id": "austin-public-library",
-   "parsed": 241,
+   "parsed": 100,
    "status": "live"
   },
   {
-   "detail": "IncompleteRead: IncompleteRead(164444 bytes read, 521701 more expected) Kept the previous upcoming rows from this source.",
+   "detail": "Read 426 event records across 13 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 0,
-   "status": "error"
+   "parsed": 410,
+   "status": "live"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",
@@ -105,6 +112,7 @@
   }
  ],
  "weekend": [
-  "2026-12-27"
+  "2027-01-02",
+  "2027-01-03"
  ]
 }

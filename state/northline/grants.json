@@ -3953,5 +3953,55 @@
   "sourceId": "364474",
   "summary": "The Abandoned Hardrock Mine Reclamation (AHMR) Grant Program will provide resources to Tribes impacted by abandoned non-coal mining. The grant program will provide funds to Tribes to inventory, assess, decommission, reclaim, respond to hazardous substance releases on, and remediate abandoned hardrock mine lands and will create jobs in these communities to help repair damage from these legacy activities. These efforts will also improve the environment, restore water quality, and make the community safer for those who live in areas dependent on mining production while restoring natural resources and creating future recreational opportunities. Grants are subject to funding availability. This Directed Announcement is administered by the U.S. Department of the Interior (Department), Office of the Secretary, Interior Business Center (IBC), Acquisition Services Directorate (AQD) as part of the U.S. Government Interagency Agreement between the Department’s Office of Environmental Policy and Compliance and AQD. Public Law 117-58 Infrastructure Investment and Jobs Act (IIJA) (also known as the Bipartisan Infrastructure Law), Title VII, Abandoned Mine Land [AML] Reclamation, Section 40704, 30 U.S.C. § 1245 and the Consolidated Appropriations Acts of 2024 and 2025. The Office of Environmental Policy and Compliance (OEPC) serves as a leader in resource stewardship and management of the Department’s resources. The OEPC fosters partnerships to enhance resource use and protection as well as ",
   "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program"
+ },
+ "grants-364480": {
+  "agency": "Jeffrey  McIlvenna\nGrantor",
+  "alns": [
+   "19.022"
+  ],
+  "categories": [
+   "Education"
+  ],
+  "ceiling": "150,000",
+  "closeDate": "2027-02-01",
+  "eligibility": [
+   "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education",
+   "Private institutions of higher education",
+   "Public and State controlled institutions of higher education"
+  ],
+  "estimatedFunding": "150,000",
+  "floor": "150,000",
+  "id": "grants-364480",
+  "instrument": "Cooperative Agreement",
+  "number": "OFOP0004052",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-28",
+  "sourceId": "364480",
+  "summary": "The Regional English Language Office (RELO) in the Public Diplomacy Section of the U.S. Embassy in the Philippines announces an open competition for organizations to implement the English Access Scholarship Program (Access), a nine-month academic English program preparing Grade 12 students for university study, in five Philippine regions. The program will deliver 120 hours of academic English instruction over approximately nine months to 150-180 high-merit senior high school students bound for university in five regions: Davao City, Bicol, Negros, Cagayan Valley, and Palawan. Students will build the academic reading, writing, reasoning, and speaking skills that English-medium university study requires, through an Embassy-designed curriculum that combines university skills, an academic English textbook, American young adult literature, and American culture. The program will train 10 Filipino instructors and enroll every graduate in the Access alumni network. Eligible applicants are U.S. and Philippine not-for-profit organizations and public and private educational institutions. RELO anticipates awarding one cooperative agreement of up to $150,000.",
+  "title": "Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028"
+ },
+ "grants-364482": {
+  "agency": "Maria Valadez-Lopez\nGrantor",
+  "alns": [
+   "12.005"
+  ],
+  "categories": [
+   "Science and Technology and other Research and Development"
+  ],
+  "ceiling": "1,925,000",
+  "closeDate": "2027-01-28",
+  "eligibility": [
+   "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+  ],
+  "estimatedFunding": null,
+  "floor": "300,000",
+  "id": "grants-364482",
+  "instrument": "Cooperative Agreement",
+  "number": "W9126G272SOI9598",
+  "numberOfAwards": "1",
+  "postedDate": "2026-12-28",
+  "sourceId": "364482",
+  "summary": "Note: A full study proposal and proposed budget are NOT requested at this time. Project Title: Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida Brief Description of Anticipated Work: See attached SOO for this information. Period of Performance: The base period of the agreement will extend 12 months from date of award. There may be up to four 12-month Follow-On Periods based on availability of funding. Please send responses or direct questions to: Maria Lopez Grants Specialist USACE, Fort Worth District Email: Maria.E.Lopez@usace.army.mil AND Emily Woodruff Project Manager USACE, Fort Worth District Email: Emily.T.Woodruff@usace.army.mil Timeline for Review of Statements of Interest: RSOIs are required to be posted on www.Grants.gov for 30 days prior to the Government making a decision and requesting full proposals.",
+  "title": "Aquatic Fauna Response to Ecosystem Restoration in Southwest Florida"
  }
 }
