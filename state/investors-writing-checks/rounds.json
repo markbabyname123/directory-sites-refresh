@@ -2902,6 +2902,60 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1959660/000156611426000113/primary_doc.xml"
  },
+ "021-468823": {
+  "accession": "0001955825-26-000001",
+  "amountOffered": 100000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 72574516,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001955825",
+  "city": "San Diego",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-468823",
+  "filed": "2026-12-30",
+  "firstSale": "2023-01-01",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-468823",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 154,
+  "isAmendment": true,
+  "issuer": "Innovative Capital Income Fund LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 100000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Dema Zlotin",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Travis Likert",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1955825/000195582526000001/0001955825-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1955825/000195582526000001/primary_doc.xml"
+ },
  "021-472220": {
   "accession": "0001953520-26-000006",
   "amountOffered": null,
@@ -3413,6 +3467,82 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1982778/000198277826000003/0001982778-26-000003-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1982778/000198277826000003/primary_doc.xml"
+ },
+ "021-490063": {
+  "accession": "0001898407-26-000001",
+  "amountOffered": 4730000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2964500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001898407",
+  "city": "Los Angeles",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-490063",
+  "filed": "2026-12-29",
+  "firstSale": "2023-07-31",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-490063",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 25,
+  "isAmendment": true,
+  "issuer": "Roundtable Entertainment Holdings, Inc.",
+  "issuerSize": "$1 - $1,000,000",
+  "minimumInvestment": 5000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Dominic Ianno",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Alexander Dundas",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Robert Norton",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "James Fields",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Erick Opeka",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Kevin Khanna",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1898407/000189840726000001/0001898407-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1898407/000189840726000001/primary_doc.xml"
  },
  "021-490970": {
   "accession": "0001376474-26-000750",
@@ -6305,6 +6435,66 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2046480/000204648026000001/primary_doc.xml"
  },
+ "021-532039": {
+  "accession": "0002047108-26-000005",
+  "amountOffered": null,
+  "amountOfferedDisclosure": "indefinite",
+  "amountSold": 350000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002047108",
+  "city": "Waco",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-532039",
+  "filed": "2026-12-29",
+  "firstSale": "2025-02-13",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-532039",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 6,
+  "isAmendment": true,
+  "issuer": "BRIXRAE Ltd",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Brian Fabian",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Jacqueline Fabian",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "RAVI RAMDAS",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Debt",
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2047108/000204710826000005/0002047108-26-000005-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2047108/000204710826000005/primary_doc.xml"
+ },
  "021-533785": {
   "accession": "0001746139-26-000003",
   "amountOffered": 42289180,
@@ -7164,6 +7354,88 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2064638/000206463826000001/0002064638-26-000001-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2064638/000206463826000001/primary_doc.xml"
+ },
+ "021-544673": {
+  "accession": "0001981797-26-000003",
+  "amountOffered": 4000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2874967,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001981797",
+  "city": "Golden",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-544673",
+  "filed": "2026-12-29",
+  "firstSale": "2025-04-14",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-544673",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 6,
+  "isAmendment": true,
+  "issuer": "Regis Learning Technology, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Colorado",
+  "regionCode": "CO",
+  "relatedPersons": [
+   {
+    "name": "Michael Vaughan",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Frank Mendicino",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Thomas Dungan",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Michael Kester",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Eric Dingler",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Joel Janov",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Kevin Himmel",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1981797/000198179726000003/0001981797-26-000003-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1981797/000198179726000003/primary_doc.xml"
  },
  "021-544703": {
   "accession": "0002065624-26-000001",
@@ -12264,6 +12536,51 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1785695/000119312526505818/primary_doc.xml"
  },
+ "021-568370": {
+  "accession": "0002043701-26-000001",
+  "amountOffered": 6500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2250000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002043701",
+  "city": "Allen",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-568370",
+  "filed": "2026-12-29",
+  "firstSale": "2025-12-26",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-568370",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 19,
+  "isAmendment": true,
+  "issuer": "Sapient Ventures, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 100000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Robert Cannon",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Other: Membership interests of Sapient Ventures, LLC - Series EcoShield"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2043701/000204370126000001/0002043701-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2043701/000204370126000001/primary_doc.xml"
+ },
  "021-568381": {
   "accession": "0002102952-26-000001",
   "amountOffered": 150000,
@@ -12566,6 +12883,64 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2102616/000210261626000003/primary_doc.xml"
  },
+ "021-569315": {
+  "accession": "0001437749-26-040837",
+  "amountOffered": 2960158,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2626796,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001702709",
+  "city": "Montclair",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-569315",
+  "filed": "2026-12-29",
+  "firstSale": "2025-12-17",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-569315",
+  "industry": "Other Health Care",
+  "industrySlug": "other-health-care",
+  "investorCount": 10,
+  "isAmendment": true,
+  "issuer": "Corfigo, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New Jersey",
+  "regionCode": "NJ",
+  "relatedPersons": [
+   {
+    "name": "Deron B. Siddons",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Jason Sperling",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Stephen Doyle",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1702709/000143774926040837/0001437749-26-040837-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1702709/000143774926040837/primary_doc.xml"
+ },
  "021-569344": {
   "accession": "0002104321-26-000002",
   "amountOffered": 25000000,
@@ -12649,6 +13024,51 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2104321/000210432126000002/0002104321-26-000002-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2104321/000210432126000002/primary_doc.xml"
+ },
+ "021-569531": {
+  "accession": "0002086114-26-000002",
+  "amountOffered": 2875000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2050000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002086114",
+  "city": "Tinton Falls",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-569531",
+  "filed": "2026-12-29",
+  "firstSale": "2025-09-08",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-569531",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 3,
+  "isAmendment": true,
+  "issuer": "Munimatrix, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New Jersey",
+  "regionCode": "NJ",
+  "relatedPersons": [
+   {
+    "name": "Brendan James Gilmartin",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2086114/000208611426000002/0002086114-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2086114/000208611426000002/primary_doc.xml"
  },
  "021-570239": {
   "accession": "0002105471-26-000011",
@@ -12756,6 +13176,51 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2093855/000209385526000005/0002093855-26-000005-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2093855/000209385526000005/primary_doc.xml"
+ },
+ "021-570596": {
+  "accession": "0002103132-26-000004",
+  "amountOffered": 100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 100000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002103132",
+  "city": "New Haven",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-570596",
+  "filed": "2026-12-29",
+  "firstSale": "2026-01-07",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-570596",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 11,
+  "isAmendment": true,
+  "issuer": "Tigerian Corp",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 2500,
+  "purchaserNamesDisclosed": false,
+  "region": "Connecticut",
+  "regionCode": "CT",
+  "relatedPersons": [
+   {
+    "name": "Arinze Colin Agu",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2103132/000210313226000004/0002103132-26-000004-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2103132/000210313226000004/primary_doc.xml"
  },
  "021-570655": {
   "accession": "0001969553-26-000006",
@@ -14649,6 +15114,188 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2123603/000212360326000004/primary_doc.xml"
  },
+ "021-583151": {
+  "accession": "0002126775-26-000009",
+  "amountOffered": 40178939,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 18491643,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002126775",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)",
+   "Investment Company Act Section 3(c)",
+   "Investment Company Act Section 3(c)(5)"
+  ],
+  "fileNumber": "021-583151",
+  "filed": "2026-12-29",
+  "firstSale": "2026-04-15",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-583151",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 52,
+  "isAmendment": true,
+  "issuer": "FREX DB Series I DST",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "N/A Fortress Real Estate Exchange LLC",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "N/A FREX Manager Series I LLC",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "N/A FREX DB Depositor Series I LLC",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "David Hammerman",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "133378",
+    "name": "Orchard Securities, LLC"
+   },
+   {
+    "crd": "4575603",
+    "name": "Richard L. Wagner"
+   },
+   {
+    "crd": "4420782",
+    "name": "Stacey Morimoto"
+   },
+   {
+    "crd": "7140545",
+    "name": "Quinn Morimoto"
+   },
+   {
+    "crd": "7617059",
+    "name": "Bradley Wetherby"
+   },
+   {
+    "crd": "2518425",
+    "name": "Stephen Mark"
+   },
+   {
+    "crd": "3182862",
+    "name": "Michael Bristow"
+   },
+   {
+    "crd": "5255922",
+    "name": "Karl Suess"
+   },
+   {
+    "crd": "5533993",
+    "name": "Reed Haimson"
+   },
+   {
+    "crd": "6640146",
+    "name": "Adam Young"
+   },
+   {
+    "crd": "2829451",
+    "name": "Eric Bicknese"
+   },
+   {
+    "crd": "4716444",
+    "name": "Peter Marzo"
+   },
+   {
+    "crd": "2894063",
+    "name": "Raymond DeWitt"
+   },
+   {
+    "crd": "6225303",
+    "name": "Skyler Stokes"
+   },
+   {
+    "crd": "2588504",
+    "name": "Andrew Lee"
+   },
+   {
+    "crd": "5343430",
+    "name": "Brandon Lytle"
+   },
+   {
+    "crd": "2480135",
+    "name": "Darren Oglesby"
+   },
+   {
+    "crd": "2066018",
+    "name": "Louis Herford"
+   },
+   {
+    "crd": "36673",
+    "name": "DAI Securities, LLC"
+   },
+   {
+    "crd": "1877092",
+    "name": "James Parry"
+   },
+   {
+    "crd": "7824300",
+    "name": "Cameron Rafati"
+   },
+   {
+    "crd": "6909539",
+    "name": "Brandon Burger"
+   },
+   {
+    "crd": "8209858",
+    "name": "Todd May"
+   },
+   {
+    "crd": "1901662",
+    "name": "Adam Wizner"
+   },
+   {
+    "crd": "5739132",
+    "name": "David Gottlieb"
+   },
+   {
+    "crd": "6154131",
+    "name": "Nicholas Headley"
+   },
+   {
+    "crd": "705929",
+    "name": "David Levinson"
+   },
+   {
+    "crd": "4496784",
+    "name": "Karl Sadanaga"
+   },
+   {
+    "crd": "5636479",
+    "name": "Troy Wada"
+   }
+  ],
+  "securities": [
+   "Equity",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2126775/000212677526000009/0002126775-26-000009-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2126775/000212677526000009/primary_doc.xml"
+ },
  "021-583200": {
   "accession": "0002134000-26-000011",
   "amountOffered": 31360817,
@@ -16007,6 +16654,63 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2051998/000205199826000009/primary_doc.xml"
  },
+ "021-591571": {
+  "accession": "0002107143-26-000002",
+  "amountOffered": 4000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1115000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002107143",
+  "city": "Dallas",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-591571",
+  "filed": "2026-12-30",
+  "firstSale": "2026-07-20",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-591571",
+  "industry": "Other Health Care",
+  "industrySlug": "other-health-care",
+  "investorCount": 6,
+  "isAmendment": true,
+  "issuer": "InterAct Therapeutics, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Daniel Hargrove",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Isaac Chan",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Claire Aldridge",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Debt"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2107143/000210714326000002/0002107143-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2107143/000210714326000002/primary_doc.xml"
+ },
  "021-591789": {
   "accession": "0002132911-26-000002",
   "amountOffered": 5000000,
@@ -16123,6 +16827,65 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/0002090458-26-000003-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2090458/000209045826000003/primary_doc.xml"
+ },
+ "021-591840": {
+  "accession": "0002146957-26-000002",
+  "amountOffered": 900000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 450000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002146957",
+  "city": "Miami",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-591840",
+  "filed": "2026-12-30",
+  "firstSale": "2026-07-09",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-591840",
+  "industry": "Other Health Care",
+  "industrySlug": "other-health-care",
+  "investorCount": 9,
+  "isAmendment": true,
+  "issuer": "Langley Health Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "John Patrick Langley",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Jeffrey Boyd Porter",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Alex Sugarman",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Debt",
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2146957/000214695726000002/0002146957-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2146957/000214695726000002/primary_doc.xml"
  },
  "021-591842": {
   "accession": "0002146916-26-000003",
@@ -17005,10 +17768,10 @@
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1277998/000093244026000040/primary_doc.xml"
  },
  "021-594708": {
-  "accession": "0002150777-26-000004",
+  "accession": "0002150777-26-000005",
   "amountOffered": 3000000,
   "amountOfferedDisclosure": "disclosed",
-  "amountSold": 215000,
+  "amountSold": 240000,
   "amountSoldDisclosure": "disclosed",
   "cik": "0002150777",
   "city": "Largo",
@@ -17017,14 +17780,14 @@
    "Rule 506(b)"
   ],
   "fileNumber": "021-594708",
-  "filed": "2026-12-10",
+  "filed": "2026-12-29",
   "firstSale": "2026-06-12",
   "firstSaleDisclosure": "date",
   "form": "D/A",
   "id": "021-594708",
   "industry": "Other Technology",
   "industrySlug": "other-technology",
-  "investorCount": 11,
+  "investorCount": 12,
   "isAmendment": true,
   "issuer": "Polt AI, Inc.",
   "issuerSize": "No Revenues",
@@ -17062,9 +17825,9 @@
   "securities": [
    "Other: Simple Agreement for Future Equity (SAFE)"
   ],
-  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2150777/000215077726000004/0002150777-26-000004-index.html",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2150777/000215077726000005/0002150777-26-000005-index.html",
   "stage": "undisclosed",
-  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2150777/000215077726000004/primary_doc.xml"
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2150777/000215077726000005/primary_doc.xml"
  },
  "021-595300": {
   "accession": "0002150472-26-000002",
@@ -20208,6 +20971,57 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162507/000215406726000004/0002154067-26-000004-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2162507/000215406726000004/primary_doc.xml"
+ },
+ "021-603471": {
+  "accession": "0002163526-26-000002",
+  "amountOffered": 850000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 600000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002163526",
+  "city": "New Orleans",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-603471",
+  "filed": "2026-12-30",
+  "firstSale": "2026-02-11",
+  "firstSaleDisclosure": "date",
+  "form": "D/A",
+  "id": "021-603471",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 2,
+  "isAmendment": true,
+  "issuer": "House Fly Home Services, Inc.",
+  "issuerSize": "$1 - $1,000,000",
+  "minimumInvestment": 100000,
+  "purchaserNamesDisclosed": false,
+  "region": "Louisiana",
+  "regionCode": "LA",
+  "relatedPersons": [
+   {
+    "name": "Christopher Michael Cannizzaro",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Kristie Lauren Cannizzaro",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Other: Simple Agreement for Future Equity (SAFE), converts into preferred stock"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2163526/000216352626000002/0002163526-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2163526/000216352626000002/primary_doc.xml"
  },
  "021-603529": {
   "accession": "0002163630-26-000006",
@@ -38939,10 +39753,10 @@
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1961262/000196126226000002/primary_doc.xml"
  },
  "021-607079": {
-  "accession": "0002167569-26-000002",
+  "accession": "0002167569-26-000003",
   "amountOffered": 50000000,
   "amountOfferedDisclosure": "disclosed",
-  "amountSold": 4405000,
+  "amountSold": 9705000,
   "amountSoldDisclosure": "disclosed",
   "cik": "0002167569",
   "city": "Provo",
@@ -38953,15 +39767,15 @@
    "Investment Company Act Section 3(c)(1)"
   ],
   "fileNumber": "021-607079",
-  "filed": "2026-12-04",
+  "filed": "2026-12-29",
   "firstSale": "2026-11-23",
   "firstSaleDisclosure": "date",
-  "form": "D",
+  "form": "D/A",
   "id": "021-607079",
   "industry": "Other",
   "industrySlug": "other",
   "investorCount": 12,
-  "isAmendment": false,
+  "isAmendment": true,
   "issuer": "Ollin Ventures Atom Fund II LP",
   "issuerSize": "Decline to Disclose",
   "minimumInvestment": 30000,
@@ -38988,9 +39802,9 @@
   "securities": [
    "Pooled investment fund interest"
   ],
-  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167569/000216756926000002/0002167569-26-000002-index.html",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167569/000216756926000003/0002167569-26-000003-index.html",
   "stage": "undisclosed",
-  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167569/000216756926000002/primary_doc.xml"
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167569/000216756926000003/primary_doc.xml"
  },
  "021-607082": {
   "accession": "0002168281-26-000001",
@@ -79311,10 +80125,10 @@
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1483408/000148340826000003/primary_doc.xml"
  },
  "021-608833": {
-  "accession": "0002170868-26-000001",
-  "amountOffered": 155000,
+  "accession": "0002170868-26-000002",
+  "amountOffered": 750000,
   "amountOfferedDisclosure": "disclosed",
-  "amountSold": 155000,
+  "amountSold": 200000,
   "amountSoldDisclosure": "disclosed",
   "cik": "0002170868",
   "city": "Fort Lauderdale",
@@ -79323,18 +80137,18 @@
    "Rule 506(b)"
   ],
   "fileNumber": "021-608833",
-  "filed": "2026-12-18",
+  "filed": "2026-12-29",
   "firstSale": "2026-12-15",
   "firstSaleDisclosure": "date",
-  "form": "D",
+  "form": "D/A",
   "id": "021-608833",
   "industry": "Other Technology",
   "industrySlug": "other-technology",
   "investorCount": 1,
-  "isAmendment": false,
+  "isAmendment": true,
   "issuer": "Pod Connect Inc",
   "issuerSize": "No Revenues",
-  "minimumInvestment": 0,
+  "minimumInvestment": 25000,
   "purchaserNamesDisclosed": false,
   "region": "Florida",
   "regionCode": "FL",
@@ -79357,9 +80171,9 @@
   "securities": [
    "Other: Simple Agreement for Future Equity (SAFE)"
   ],
-  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170868/000217086826000001/0002170868-26-000001-index.html",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170868/000217086826000002/0002170868-26-000002-index.html",
   "stage": "undisclosed",
-  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170868/000217086826000001/primary_doc.xml"
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170868/000217086826000002/primary_doc.xml"
  },
  "021-608834": {
   "accession": "0002170002-26-000001",
@@ -100368,6 +101182,52 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171746/000217174626000001/primary_doc.xml"
  },
+ "021-609673": {
+  "accession": "0002166549-26-000001",
+  "amountOffered": 4000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3375000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166549",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609673",
+  "filed": "2026-12-28",
+  "firstSale": "2018-05-07",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609673",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 25,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Lake Jackson, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 12500,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166549/000216654926000001/0002166549-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166549/000216654926000001/primary_doc.xml"
+ },
  "021-609676": {
   "accession": "0002171958-26-000002",
   "amountOffered": null,
@@ -100532,6 +101392,52 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2078751/000207875126000001/primary_doc.xml"
  },
+ "021-609684": {
+  "accession": "0002166547-26-000001",
+  "amountOffered": 4000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3985000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166547",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609684",
+  "filed": "2026-12-28",
+  "firstSale": "2022-08-31",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609684",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 35,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Mableton, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 15000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166547/000216654726000001/0002166547-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166547/000216654726000001/primary_doc.xml"
+ },
  "021-609688": {
   "accession": "0002139068-26-000001",
   "amountOffered": 27064046,
@@ -100635,6 +101541,52 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171934/000217193426000001/0002171934-26-000001-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171934/000217193426000001/primary_doc.xml"
+ },
+ "021-609691": {
+  "accession": "0002166546-26-000001",
+  "amountOffered": 3500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3482500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166546",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609691",
+  "filed": "2026-12-28",
+  "firstSale": "2024-11-14",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609691",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 22,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Maitland, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 12500,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166546/000216654626000001/0002166546-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166546/000216654626000001/primary_doc.xml"
  },
  "021-609696": {
   "accession": "0001889328-26-000001",
@@ -101212,6 +102164,51 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172009/000217200926000001/0002172009-26-000001-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172009/000217200926000001/primary_doc.xml"
+ },
+ "021-609715": {
+  "accession": "0002167847-26-000001",
+  "amountOffered": null,
+  "amountOfferedDisclosure": "indefinite",
+  "amountSold": 25000000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002167847",
+  "city": "Fayetteville",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-609715",
+  "filed": "2026-12-28",
+  "firstSale": "2026-07-01",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609715",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 0,
+  "isAmendment": false,
+  "issuer": "TPC Legacy LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Georgia",
+  "regionCode": "GA",
+  "relatedPersons": [
+   {
+    "name": "David Marold",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Debt",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167847/000216784726000001/0002167847-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167847/000216784726000001/primary_doc.xml"
  },
  "021-609716": {
   "accession": "0002172040-26-000002",
@@ -102379,6 +103376,63 @@
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000005/primary_doc.xml"
  },
+ "021-609745": {
+  "accession": "0002167688-26-000001",
+  "amountOffered": 1100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1100000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002167688",
+  "city": "Phoenix",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609745",
+  "filed": "2026-12-28",
+  "firstSale": "2026-12-17",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609745",
+  "industry": "Business Services",
+  "industrySlug": "business-services",
+  "investorCount": 4,
+  "isAmendment": false,
+  "issuer": "Aevum Heritage, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 100000,
+  "purchaserNamesDisclosed": false,
+  "region": "Arizona",
+  "regionCode": "AZ",
+  "relatedPersons": [
+   {
+    "name": "Shawn Eric Fehrenbach",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Steven Thomas Karacic",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Kye William Miller",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167688/000216768826000001/0002167688-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167688/000216768826000001/primary_doc.xml"
+ },
  "021-609748": {
   "accession": "0002172040-26-000006",
   "amountOffered": 2500000000,
@@ -102784,6 +103838,52 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000008/0002172040-26-000008-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172040/000217204026000008/primary_doc.xml"
+ },
+ "021-609760": {
+  "accession": "0002166545-26-000001",
+  "amountOffered": 4500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4075000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166545",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609760",
+  "filed": "2026-12-28",
+  "firstSale": "2020-08-26",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609760",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 24,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Mill Creek, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166545/000216654526000001/0002166545-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166545/000216654526000001/primary_doc.xml"
  },
  "021-609761": {
   "accession": "0002170219-26-000001",
@@ -103346,6 +104446,52 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2006254/000200625426000003/0002006254-26-000003-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2006254/000200625426000003/primary_doc.xml"
+ },
+ "021-609771": {
+  "accession": "0002166544-26-000001",
+  "amountOffered": 5000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4212500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166544",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609771",
+  "filed": "2026-12-28",
+  "firstSale": "2021-04-01",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609771",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 43,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare MOB, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166544/000216654426000001/0002166544-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166544/000216654426000001/primary_doc.xml"
  },
  "021-609772": {
   "accession": "0001729104-26-000003",
@@ -107392,5 +108538,3137 @@
   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172285/000217228526000001/0002172285-26-000001-index.html",
   "stage": "undisclosed",
   "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172285/000217228526000001/primary_doc.xml"
+ },
+ "021-609945": {
+  "accession": "0002172320-26-000001",
+  "amountOffered": 65000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 65000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172320",
+  "city": "Westlake",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609945",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-11",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609945",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "ReflexIQ Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Ohio",
+  "regionCode": "OH",
+  "relatedPersons": [
+   {
+    "name": "Demetric Felton",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise",
+   "Other: Simple Agreements for future Equity (SAFEs), convertible into shares of the Company's preferred or common stock"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172320/000217232026000001/0002172320-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172320/000217232026000001/primary_doc.xml"
+ },
+ "021-609946": {
+  "accession": "0002166542-26-000001",
+  "amountOffered": 3000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2997500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166542",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609946",
+  "filed": "2026-12-29",
+  "firstSale": "2021-11-06",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609946",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 23,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Peachtree, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 40000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166542/000216654226000001/0002166542-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166542/000216654226000001/primary_doc.xml"
+ },
+ "021-609947": {
+  "accession": "0002170535-26-000001",
+  "amountOffered": null,
+  "amountOfferedDisclosure": "indefinite",
+  "amountSold": 2150000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170535",
+  "city": "Palm Beach",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609947",
+  "filed": "2026-12-29",
+  "firstSale": "2026-10-22",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609947",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 3,
+  "isAmendment": false,
+  "issuer": "TCP TACOPPS 4 L.P.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 200000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Ben Topor",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Omer Schloss",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170535/000217053526000001/0002170535-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170535/000217053526000001/primary_doc.xml"
+ },
+ "021-609949": {
+  "accession": "0002166541-26-000001",
+  "amountOffered": 4100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4100000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166541",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609949",
+  "filed": "2026-12-29",
+  "firstSale": "2022-04-19",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609949",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 34,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Reserve, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166541/000216654126000001/0002166541-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166541/000216654126000001/primary_doc.xml"
+ },
+ "021-609950": {
+  "accession": "0002151397-26-000001",
+  "amountOffered": 7680000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 7680000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002151397",
+  "city": "Dallas",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-609950",
+  "filed": "2026-12-29",
+  "firstSale": "2026-03-16",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609950",
+  "industry": "Lodging and Conventions",
+  "industrySlug": "lodging-and-conventions",
+  "investorCount": 33,
+  "isAmendment": false,
+  "issuer": "Sea Oats Investors, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Webb McCann Sowden",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Brad Webb",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Greg Olivier Perry",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Brad Busby",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2151397/000215139726000001/0002151397-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2151397/000215139726000001/primary_doc.xml"
+ },
+ "021-609951": {
+  "accession": "0002165739-26-000001",
+  "amountOffered": 100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 100000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002165739",
+  "city": "El Lago",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609951",
+  "filed": "2026-12-29",
+  "firstSale": "2026-05-08",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609951",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "Mercator Subsea LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Michael Macke",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2165739/000216573926000001/0002165739-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2165739/000216573926000001/primary_doc.xml"
+ },
+ "021-609952": {
+  "accession": "0002163731-26-000001",
+  "amountOffered": 5000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 250000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002163731",
+  "city": "Canton",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609952",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-25",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609952",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Training Twin, Inc.",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 250000,
+  "purchaserNamesDisclosed": false,
+  "region": "Mississippi",
+  "regionCode": "MS",
+  "relatedPersons": [
+   {
+    "name": "Robert Hester",
+    "roles": [
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Ray Grubbs",
+    "roles": [
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Dalion Duncan Welch",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "William Pruett",
+    "roles": [
+     "Executive Officer",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Other: Simple Agreement for Future Equity (SAFE)"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2163731/000216373126000001/0002163731-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2163731/000216373126000001/primary_doc.xml"
+ },
+ "021-609954": {
+  "accession": "0002172376-26-000002",
+  "amountOffered": 11680000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 11680000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172376",
+  "city": "Rome",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609954",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-14",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609954",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 21,
+  "isAmendment": false,
+  "issuer": "175 Main Street Investors, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Georgia",
+  "regionCode": "GA",
+  "relatedPersons": [
+   {
+    "name": "N/A N/A 175 Main Street Sponsors, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Joseph C. Holmes, III",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "None",
+    "name": "N/A"
+   }
+  ],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172376/000217237626000002/0002172376-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172376/000217237626000002/primary_doc.xml"
+ },
+ "021-609955": {
+  "accession": "0001997772-26-000005",
+  "amountOffered": 660000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 0,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001997772",
+  "city": "Trona",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-609955",
+  "filed": "2026-12-29",
+  "firstSale": null,
+  "firstSaleDisclosure": "yet-to-occur",
+  "form": "D",
+  "id": "021-609955",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 0,
+  "isAmendment": false,
+  "issuer": "Munee Mills(TM) for E.V. BATTERY REAGENTS Company, Inc.",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Anthony Eladio Ramos",
+    "roles": [
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Debt"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1997772/000199777226000005/0001997772-26-000005-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1997772/000199777226000005/primary_doc.xml"
+ },
+ "021-609956": {
+  "accession": "0002166540-26-000001",
+  "amountOffered": 3094000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3094000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166540",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609956",
+  "filed": "2026-12-29",
+  "firstSale": "2019-07-26",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609956",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 24,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Savannah, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 40000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166540/000216654026000001/0002166540-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166540/000216654026000001/primary_doc.xml"
+ },
+ "021-609957": {
+  "accession": "0002166539-26-000001",
+  "amountOffered": 10000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4855000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166539",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609957",
+  "filed": "2026-12-29",
+  "firstSale": "2023-05-09",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609957",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 39,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Sugar Hill Renewal, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166539/000216653926000001/0002166539-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166539/000216653926000001/primary_doc.xml"
+ },
+ "021-609959": {
+  "accession": "0002100795-26-000006",
+  "amountOffered": 100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 75000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002100795",
+  "city": "Los Angeles",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609959",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-15",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609959",
+  "industry": "Business Services",
+  "industrySlug": "business-services",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "FMG Publishing Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 5000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Matt Geffen",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100795/000210079526000006/0002100795-26-000006-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2100795/000210079526000006/primary_doc.xml"
+ },
+ "021-609960": {
+  "accession": "0002100796-26-000005",
+  "amountOffered": 100000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 75000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002100796",
+  "city": "Los Angeles",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609960",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-15",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609960",
+  "industry": "Business Services",
+  "industrySlug": "business-services",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "FMG Management Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 5000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Matt Geffen",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2100796/000210079626000005/0002100796-26-000005-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2100796/000210079626000005/primary_doc.xml"
+ },
+ "021-609961": {
+  "accession": "0002166537-26-000001",
+  "amountOffered": 4000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4000000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166537",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609961",
+  "filed": "2026-12-29",
+  "firstSale": "2022-01-19",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609961",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 10,
+  "isAmendment": false,
+  "issuer": "Mainstay Healthcare Winter Haven, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 200000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166537/000216653726000001/0002166537-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166537/000216653726000001/primary_doc.xml"
+ },
+ "021-609963": {
+  "accession": "0002166555-26-000001",
+  "amountOffered": 12500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 10169000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002166555",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609963",
+  "filed": "2026-12-29",
+  "firstSale": "2018-04-02",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609963",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 134,
+  "isAmendment": false,
+  "issuer": "Mainstay Financial Services Mortgage Fund X, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 12500,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2166555/000216655526000001/0002166555-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2166555/000216655526000001/primary_doc.xml"
+ },
+ "021-609966": {
+  "accession": "0002169920-26-000001",
+  "amountOffered": 10000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2750000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002169920",
+  "city": "Auburndale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609966",
+  "filed": "2026-12-29",
+  "firstSale": "2021-10-05",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609966",
+  "industry": "Manufacturing",
+  "industrySlug": "manufacturing",
+  "investorCount": 6,
+  "isAmendment": false,
+  "issuer": "Mainstay Financial Services Mortgage Fund XI, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Louis F Garrard, V.",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2169920/000216992026000001/0002169920-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169920/000216992026000001/primary_doc.xml"
+ },
+ "021-609971": {
+  "accession": "0002170320-26-000001",
+  "amountOffered": 10529313,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4529319,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170320",
+  "city": "Lehi",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609971",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-15",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609971",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "Paycode, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Utah",
+  "regionCode": "UT",
+  "relatedPersons": [
+   {
+    "name": "Gabriel Ruhan",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Marty Smuin",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Grant Haarhoff",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Ralph Pecker",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Tanner Potter",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170320/000217032026000001/0002170320-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170320/000217032026000001/primary_doc.xml"
+ },
+ "021-609983": {
+  "accession": "0001872372-26-000003",
+  "amountOffered": 3000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2999975,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001872372",
+  "city": "Reno",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609983",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-02",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609983",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 57,
+  "isAmendment": false,
+  "issuer": "CRYTICA SECURITY, INC.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Nevada",
+  "regionCode": "NV",
+  "relatedPersons": [
+   {
+    "name": "C.Kerry Nemovicher",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "C. Lloyd Mahaffey",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Grant Stevens",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Terrell B. Jones",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Kenneth Bible",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "William Conner",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Option, warrant, or other right to acquire another security",
+   "Other: SAFE"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1872372/000187237226000003/0001872372-26-000003-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1872372/000187237226000003/primary_doc.xml"
+ },
+ "021-609987": {
+  "accession": "0002170710-26-000001",
+  "amountOffered": 500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 172500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170710",
+  "city": "Bedford",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609987",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-09",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609987",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 5,
+  "isAmendment": false,
+  "issuer": "Vestige Defense Inc",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Cade Ryan Bear Dalton",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Joshua David Rosser",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Other: Simple agreement for future equity (SAFE)"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170710/000217071026000001/0002170710-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170710/000217071026000001/primary_doc.xml"
+ },
+ "021-609988": {
+  "accession": "0002170093-26-000002",
+  "amountOffered": 125000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 118000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170093",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)",
+   "Investment Company Act Section 3(c)(7)",
+   "Investment Company Act Section 3(c)"
+  ],
+  "fileNumber": "021-609988",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609988",
+  "industry": "REITS and Finance",
+  "industrySlug": "reits-and-finance",
+  "investorCount": 118,
+  "isAmendment": false,
+  "issuer": "GID Credit Fund REIT LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 1000,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Jeffrey Thompson",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "N/A GID Credit Investment Management LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "3071551",
+    "name": "Charles Harrison"
+   },
+   {
+    "crd": "4899271",
+    "name": "Lori Mayfield"
+   },
+   {
+    "crd": "5389090",
+    "name": "Patrick Whelchel"
+   },
+   {
+    "crd": "4981070",
+    "name": "Scott Harrison"
+   }
+  ],
+  "securities": [
+   "Equity",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170093/000217009326000002/0002170093-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170093/000217009326000002/primary_doc.xml"
+ },
+ "021-609990": {
+  "accession": "0002172423-26-000001",
+  "amountOffered": 14335000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 14335000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172423",
+  "city": "San Jose",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609990",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-16",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609990",
+  "industry": "Residential",
+  "industrySlug": "residential",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "1510 North First LP",
+  "issuerSize": "$5,000,001 - $25,000,000",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "1510 North First LLC 1510 North First LLC",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Villa Garcia, Inc. Villa Garcia, Inc.",
+    "roles": [
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "None",
+    "name": "N/A"
+   }
+  ],
+  "securities": [
+   "Other: limited partnership interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172423/000217242326000001/0002172423-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172423/000217242326000001/primary_doc.xml"
+ },
+ "021-609991": {
+  "accession": "0002134407-26-000002",
+  "amountOffered": 1574784,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1574784,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002134407",
+  "city": "Carlisle",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-609991",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-21",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609991",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 6,
+  "isAmendment": false,
+  "issuer": "Aarogya Tech, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Pennsylvania",
+  "regionCode": "PA",
+  "relatedPersons": [
+   {
+    "name": "Lokendra Thakur",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Hasu P. Shah",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2134407/000213440726000002/0002134407-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2134407/000213440726000002/primary_doc.xml"
+ },
+ "021-609992": {
+  "accession": "0002170880-26-000001",
+  "amountOffered": 125000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 118000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170880",
+  "city": "Charleston",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)",
+   "Investment Company Act Section 3(c)(7)",
+   "Investment Company Act Section 3(c)"
+  ],
+  "fileNumber": "021-609992",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609992",
+  "industry": "REITS and Finance",
+  "industrySlug": "reits-and-finance",
+  "investorCount": 118,
+  "isAmendment": false,
+  "issuer": "Greystar 2026-FL1 Sub-REIT, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 1000,
+  "purchaserNamesDisclosed": false,
+  "region": "South Carolina",
+  "regionCode": "SC",
+  "relatedPersons": [
+   {
+    "name": "J. Derek Ramsey",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Robert A. Faith",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "A. Joshua Carper",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Wesley H. Fuller",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Jason Cohan",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Brett Lashley",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "3071551",
+    "name": "Charles Harrison"
+   },
+   {
+    "crd": "4899271",
+    "name": "Lori Mayfield"
+   },
+   {
+    "crd": "5389090",
+    "name": "Patrick Whelchel"
+   },
+   {
+    "crd": "4981070",
+    "name": "Scott Harrison"
+   }
+  ],
+  "securities": [
+   "Equity",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170880/000217088026000001/0002170880-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170880/000217088026000001/primary_doc.xml"
+ },
+ "021-609999": {
+  "accession": "0002171948-26-000001",
+  "amountOffered": 125000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 118000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171948",
+  "city": "Beverly Hills",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)",
+   "Investment Company Act Section 3(c)(7)",
+   "Investment Company Act Section 3(c)"
+  ],
+  "fileNumber": "021-609999",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-609999",
+  "industry": "REITS and Finance",
+  "industrySlug": "reits-and-finance",
+  "investorCount": 118,
+  "isAmendment": false,
+  "issuer": "528 Boylston REIT, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 1000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "n/a n/a 528 Boylston REIT Manager, LLC",
+    "roles": [
+     "Promoter",
+     "Director"
+    ]
+   },
+   {
+    "name": "Matthew Windisch",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "3071551",
+    "name": "Charles Harrison"
+   },
+   {
+    "crd": "4899271",
+    "name": "Lori Mayfield"
+   },
+   {
+    "crd": "5389090",
+    "name": "Patrick Whelchel"
+   },
+   {
+    "crd": "4981070",
+    "name": "Scott Harrison"
+   }
+  ],
+  "securities": [
+   "Equity",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171948/000217194826000001/0002171948-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171948/000217194826000001/primary_doc.xml"
+ },
+ "021-610000": {
+  "accession": "0002171725-26-000001",
+  "amountOffered": 300000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 160000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171725",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610000",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-17",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610000",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 5,
+  "isAmendment": false,
+  "issuer": "Veriflow Technologies, Inc.",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Jordan Daniel Mazza",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Samuel Darrow Dincin",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Option, warrant, or other right to acquire another security"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171725/000217172526000001/0002171725-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171725/000217172526000001/primary_doc.xml"
+ },
+ "021-610002": {
+  "accession": "0002171965-26-000001",
+  "amountOffered": 125000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 122000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171965",
+  "city": "San Mateo",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610002",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610002",
+  "industry": "REITS and Finance",
+  "industrySlug": "reits-and-finance",
+  "investorCount": 122,
+  "isAmendment": false,
+  "issuer": "Vintage Portfolio REIT, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 1000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "N/A N/A VINTAGE PORTFOLIO REIT MANAGER, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "N/A N/A VINTAGE PORTFOLIO JV, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "N/A N/A PREG Vintage Portfolio Member, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "3071551",
+    "name": "Charles Harrison"
+   },
+   {
+    "crd": "4899271",
+    "name": "Lori Mayfield"
+   },
+   {
+    "crd": "5389090",
+    "name": "Patrick Whelchel"
+   },
+   {
+    "crd": "4981070",
+    "name": "Scott Harrison"
+   }
+  ],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171965/000217196526000001/0002171965-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171965/000217196526000001/primary_doc.xml"
+ },
+ "021-610003": {
+  "accession": "0002172163-26-000001",
+  "amountOffered": 3200000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3200000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172163",
+  "city": "Floresville",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610003",
+  "filed": "2026-12-29",
+  "firstSale": "2025-10-26",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610003",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 4,
+  "isAmendment": false,
+  "issuer": "DNJ'S EB-5 Investment Fund, LP",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 800000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Niraj Patel",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Sejal Patel",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172163/000217216326000001/0002172163-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172163/000217216326000001/primary_doc.xml"
+ },
+ "021-610006": {
+  "accession": "0002167944-26-000001",
+  "amountOffered": 141400,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 141400,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002167944",
+  "city": "Boise",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610006",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-23",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610006",
+  "industry": "Investing",
+  "industrySlug": "investing",
+  "investorCount": 5,
+  "isAmendment": false,
+  "issuer": "SeaAhead Ventures DisperseBio I, LLC",
+  "issuerSize": "Not Applicable",
+  "minimumInvestment": 11712,
+  "purchaserNamesDisclosed": false,
+  "region": "Idaho",
+  "regionCode": "ID",
+  "relatedPersons": [
+   {
+    "name": "Alissa SeaAhead, Inc. - Peterson",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167944/000216794426000001/0002167944-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167944/000216794426000001/primary_doc.xml"
+ },
+ "021-610007": {
+  "accession": "0001894153-26-000001",
+  "amountOffered": 10000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1260310,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001894153",
+  "city": "Miami",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610007",
+  "filed": "2026-12-29",
+  "firstSale": "2021-10-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610007",
+  "industry": "Biotechnology",
+  "industrySlug": "biotechnology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Metallomix, Inc",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 1000000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Max Temnik",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Sergey Gurin",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1894153/000189415326000001/0001894153-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1894153/000189415326000001/primary_doc.xml"
+ },
+ "021-610008": {
+  "accession": "0002170564-26-000001",
+  "amountOffered": 8149313,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 4174760,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170564",
+  "city": "Chicago",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610008",
+  "filed": "2026-12-29",
+  "firstSale": "2026-07-31",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610008",
+  "industry": "Biotechnology",
+  "industrySlug": "biotechnology",
+  "investorCount": 91,
+  "isAmendment": false,
+  "issuer": "Tesa Medical, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 3000,
+  "purchaserNamesDisclosed": false,
+  "region": "Illinois",
+  "regionCode": "IL",
+  "relatedPersons": [
+   {
+    "name": "Sean Cogan",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Richard Babb",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Howard Edelman",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Scott Parazynski",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Joseph Lovett",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170564/000217056426000001/0002170564-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170564/000217056426000001/primary_doc.xml"
+ },
+ "021-610009": {
+  "accession": "0002171614-26-000001",
+  "amountOffered": 1000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 50000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171614",
+  "city": "Seattle",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610009",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-11",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610009",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "General Intelligence Systems, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Washington",
+  "regionCode": "WA",
+  "relatedPersons": [
+   {
+    "name": "Jose Torres",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171614/000217161426000001/0002171614-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171614/000217161426000001/primary_doc.xml"
+ },
+ "021-610017": {
+  "accession": "0002156501-26-000001",
+  "amountOffered": 2000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1059035,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002156501",
+  "city": "Las Vegas",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610017",
+  "filed": "2026-12-29",
+  "firstSale": "2021-11-11",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610017",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 20,
+  "isAmendment": false,
+  "issuer": "Airplate LLC",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Nevada",
+  "regionCode": "NV",
+  "relatedPersons": [
+   {
+    "name": "Christopher Curtis Mitchell",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2156501/000215650126000001/0002156501-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2156501/000215650126000001/primary_doc.xml"
+ },
+ "021-610019": {
+  "accession": "0002171981-26-000001",
+  "amountOffered": 1800000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 1800000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171981",
+  "city": "San Diego",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610019",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-15",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610019",
+  "industry": "Commercial",
+  "industrySlug": "commercial",
+  "investorCount": 4,
+  "isAmendment": false,
+  "issuer": "NGGS V, LP",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 10000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "David Trakman",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171981/000217198126000001/0002171981-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171981/000217198126000001/primary_doc.xml"
+ },
+ "021-610023": {
+  "accession": "0002169665-26-000001",
+  "amountOffered": 200000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 12760000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002169665",
+  "city": "Windermere",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-610023",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-17",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610023",
+  "industry": "Other Banking and Financial Services",
+  "industrySlug": "other-banking-and-financial-services",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Fiesta Financial Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "Florida",
+  "regionCode": "FL",
+  "relatedPersons": [
+   {
+    "name": "Wilton Alonzo Whitcomb",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "John Darrell Thedford",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Joseph Anthony Genovese",
+    "roles": [
+     "Executive Officer",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Rebecca Vieira Cox",
+    "roles": [
+     "Executive Officer",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Karl Schledwitz",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Jeremiah Cole",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Bryan Matthews",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2169665/000216966526000001/0002169665-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169665/000216966526000001/primary_doc.xml"
+ },
+ "021-610025": {
+  "accession": "0001803782-26-000004",
+  "amountOffered": 3323449600,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 2179249400,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001803782",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610025",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-15",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610025",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 72,
+  "isAmendment": false,
+  "issuer": "Ramp Business Corp",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Eric Glyman",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Karim Atiyeh",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Zachary Frankel",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Keith Rabois",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1803782/000180378226000004/0001803782-26-000004-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1803782/000180378226000004/primary_doc.xml"
+ },
+ "021-610027": {
+  "accession": "0002130624-26-000001",
+  "amountOffered": 1000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 65000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002130624",
+  "city": "Cincinnati",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610027",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-10",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610027",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "EmpathEQ Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Ohio",
+  "regionCode": "OH",
+  "relatedPersons": [
+   {
+    "name": "Alex von Rosenberg",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Jon Monahan",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Lucas Consoli",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Other: Simple Agreement for Future Equity (SAFE)"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130624/000213062426000001/0002130624-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2130624/000213062426000001/primary_doc.xml"
+ },
+ "021-610028": {
+  "accession": "0002101164-26-000001",
+  "amountOffered": 18880000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 18665306,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002101164",
+  "city": "Atlanta",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-610028",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-21",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610028",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 232,
+  "isAmendment": false,
+  "issuer": "Howell Fork Coal Opportunity Fund, L.P.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 15000,
+  "purchaserNamesDisclosed": false,
+  "region": "Georgia",
+  "regionCode": "GA",
+  "relatedPersons": [
+   {
+    "name": "HFCOF Manager, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Sandy Bay Partners, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Sandy Bay Manager, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "David Johnson",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   }
+  ],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2101164/000210116426000001/0002101164-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2101164/000210116426000001/primary_doc.xml"
+ },
+ "021-610030": {
+  "accession": "0002172069-26-000001",
+  "amountOffered": 14900000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3045000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172069",
+  "city": "San Diego",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610030",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-14",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610030",
+  "industry": "Commercial",
+  "industrySlug": "commercial",
+  "investorCount": 4,
+  "isAmendment": false,
+  "issuer": "TNG Festival Investors, LP",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 10000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "David Trakman",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172069/000217206926000001/0002172069-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172069/000217206926000001/primary_doc.xml"
+ },
+ "021-610031": {
+  "accession": "0002162720-26-000001",
+  "amountOffered": 6500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 6049138,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002162720",
+  "city": "Amenia",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610031",
+  "filed": "2026-12-29",
+  "firstSale": "2026-02-05",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610031",
+  "industry": "Commercial",
+  "industrySlug": "commercial",
+  "investorCount": 7,
+  "isAmendment": false,
+  "issuer": "Country Road Hospitality LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 25000,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Thomas Buttacavoli",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162720/000216272026000001/0002162720-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2162720/000216272026000001/primary_doc.xml"
+ },
+ "021-610033": {
+  "accession": "0002171960-26-000001",
+  "amountOffered": 2975000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 400000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171960",
+  "city": "San Diego",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610033",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-16",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610033",
+  "industry": "Commercial",
+  "industrySlug": "commercial",
+  "investorCount": 2,
+  "isAmendment": false,
+  "issuer": "TNG Madison Investors, LP",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 10000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "David Trakman",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171960/000217196026000001/0002171960-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171960/000217196026000001/primary_doc.xml"
+ },
+ "021-610034": {
+  "accession": "0002172362-26-000001",
+  "amountOffered": 1000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 950000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172362",
+  "city": "Detroit",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610034",
+  "filed": "2026-12-29",
+  "firstSale": "2026-11-29",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610034",
+  "industry": "Residential",
+  "industrySlug": "residential",
+  "investorCount": 9,
+  "isAmendment": false,
+  "issuer": "2411 14th Street LLC",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Michigan",
+  "regionCode": "MI",
+  "relatedPersons": [
+   {
+    "name": "Lukas Andrew Bondy",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Zachary Thomas Schossau",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Jeremy Schossau",
+    "roles": [
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Debt"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172362/000217236226000001/0002172362-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172362/000217236226000001/primary_doc.xml"
+ },
+ "021-610036": {
+  "accession": "0002171743-26-000002",
+  "amountOffered": 13850000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 9623688,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171743",
+  "city": "Atlanta",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)"
+  ],
+  "fileNumber": "021-610036",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-26",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610036",
+  "industry": "Other Real Estate",
+  "industrySlug": "other-real-estate",
+  "investorCount": 110,
+  "isAmendment": false,
+  "issuer": "Wolf Creek Coal Opportunity Fund, L.P.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 20000,
+  "purchaserNamesDisclosed": false,
+  "region": "Georgia",
+  "regionCode": "GA",
+  "relatedPersons": [
+   {
+    "name": "WCC Manager, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Sandy Bay Partners, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Sandy Bay Manager, LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "David Johnson",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   },
+   {
+    "crd": "293630",
+    "name": "Green Vista Capital, LLC"
+   }
+  ],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171743/000217174326000002/0002171743-26-000002-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171743/000217174326000002/primary_doc.xml"
+ },
+ "021-610038": {
+  "accession": "0002031093-26-000004",
+  "amountOffered": 970000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 970000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002031093",
+  "city": "Potomac",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610038",
+  "filed": "2026-12-29",
+  "firstSale": "2024-08-03",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610038",
+  "industry": "Biotechnology",
+  "industrySlug": "biotechnology",
+  "investorCount": 17,
+  "isAmendment": false,
+  "issuer": "Praetorian Bio Inc.",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 20000,
+  "purchaserNamesDisclosed": false,
+  "region": "Maryland",
+  "regionCode": "MD",
+  "relatedPersons": [
+   {
+    "name": "Armando Cuesta Diaz",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Francisco Leon Prieto",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Ivo Ploemen",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Dinja Oosterhoff",
+    "roles": [
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise",
+   "Other: Simple Agreements for Future Equity (SAFEs)"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2031093/000203109326000004/0002031093-26-000004-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2031093/000203109326000004/primary_doc.xml"
+ },
+ "021-610039": {
+  "accession": "0002172366-26-000001",
+  "amountOffered": 75000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 0,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172366",
+  "city": "Scottsdale",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610039",
+  "filed": "2026-12-29",
+  "firstSale": null,
+  "firstSaleDisclosure": "yet-to-occur",
+  "form": "D",
+  "id": "021-610039",
+  "industry": "Other Health Care",
+  "industrySlug": "other-health-care",
+  "investorCount": 0,
+  "isAmendment": false,
+  "issuer": "Integrated Medical Professionals Advancing Cardiovascular Treatment, LLC",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 3000,
+  "purchaserNamesDisclosed": false,
+  "region": "Arizona",
+  "regionCode": "AZ",
+  "relatedPersons": [
+   {
+    "name": "MAULIK SHAH",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172366/000217236626000001/0002172366-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172366/000217236626000001/primary_doc.xml"
+ },
+ "021-610040": {
+  "accession": "0002170764-26-000001",
+  "amountOffered": 200000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 53000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170764",
+  "city": "Wilseyville",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610040",
+  "filed": "2026-12-29",
+  "firstSale": "2025-09-10",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610040",
+  "industry": "Agriculture",
+  "industrySlug": "agriculture",
+  "investorCount": 6,
+  "isAmendment": false,
+  "issuer": "Early Bird Farm & Mill LLC",
+  "issuerSize": "$1 - $1,000,000",
+  "minimumInvestment": 5000,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Drew Charland Speroni",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Other: Revenue Share Investment Agreement"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170764/000217076426000001/0002170764-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170764/000217076426000001/primary_doc.xml"
+ },
+ "021-610041": {
+  "accession": "0002170528-26-000001",
+  "amountOffered": 30000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 11999990,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002170528",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610041",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610041",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Aniai, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "Gunpil Hwang",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Option, warrant, or other right to acquire another security"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2170528/000217052826000001/0002170528-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2170528/000217052826000001/primary_doc.xml"
+ },
+ "021-610042": {
+  "accession": "0002172244-26-000001",
+  "amountOffered": 421808511,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 0,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002172244",
+  "city": "New York",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610042",
+  "filed": "2026-12-29",
+  "firstSale": null,
+  "firstSaleDisclosure": "yet-to-occur",
+  "form": "D",
+  "id": "021-610042",
+  "industry": "Commercial",
+  "industrySlug": "commercial",
+  "investorCount": 0,
+  "isAmendment": false,
+  "issuer": "BXREX Portfolio IV DST",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 250000,
+  "purchaserNamesDisclosed": false,
+  "region": "New York",
+  "regionCode": "NY",
+  "relatedPersons": [
+   {
+    "name": "N/A Blackstone Real Estate Exchange LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "N/A BXREX Portfolio IV Manager, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "N/A BXREX Portfolio IV Depositor, LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [
+   {
+    "crd": "17917",
+    "name": "Blackstone Securities Partners L.P."
+   }
+  ],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2172244/000217224426000001/0002172244-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2172244/000217224426000001/primary_doc.xml"
+ },
+ "021-610043": {
+  "accession": "0002169020-26-000001",
+  "amountOffered": 1500000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 872500,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002169020",
+  "city": "Frederick",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610043",
+  "filed": "2026-12-29",
+  "firstSale": "2026-10-13",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610043",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 9,
+  "isAmendment": false,
+  "issuer": "Verros Robotics, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Maryland",
+  "regionCode": "MD",
+  "relatedPersons": [
+   {
+    "name": "Chiming Wang",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Tarun Malarvasan",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2169020/000216902026000001/0002169020-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2169020/000216902026000001/primary_doc.xml"
+ },
+ "021-610046": {
+  "accession": "0002171702-26-000001",
+  "amountOffered": 871545,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 871545,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171702",
+  "city": "Cary",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610046",
+  "filed": "2026-12-29",
+  "firstSale": "2026-11-30",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610046",
+  "industry": "Other Health Care",
+  "industrySlug": "other-health-care",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Deep Light Vision, Inc",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "North Carolina",
+  "regionCode": "NC",
+  "relatedPersons": [
+   {
+    "name": "Anders Sjogren",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Per Johan Kroll",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Stefan Kroll",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Alan Harris",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Johannes Swartling",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Amit Krishnatry",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Tomas Kramar",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171702/000217170226000001/0002171702-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171702/000217170226000001/primary_doc.xml"
+ },
+ "021-610060": {
+  "accession": "0002171430-26-000001",
+  "amountOffered": 280000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 56000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002171430",
+  "city": "Austin",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610060",
+  "filed": "2026-12-29",
+  "firstSale": "2026-11-11",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610060",
+  "industry": "Other Technology",
+  "industrySlug": "other-technology",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "BEASE INC.",
+  "issuerSize": "No Revenues",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "Elias Louis Alexander DELSAUX",
+    "roles": [
+     "Executive Officer",
+     "Director",
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/0002171430-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2171430/000217143026000001/primary_doc.xml"
+ },
+ "021-610073": {
+  "accession": "0002150580-26-000001",
+  "amountOffered": null,
+  "amountOfferedDisclosure": "indefinite",
+  "amountSold": 845000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002150580",
+  "city": "Dallas",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(c)",
+   "Investment Company Act Section 3(c)",
+   "Investment Company Act Section 3(c)(5)"
+  ],
+  "fileNumber": "021-610073",
+  "filed": "2026-12-29",
+  "firstSale": "2026-02-01",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610073",
+  "industry": "Residential",
+  "industrySlug": "residential",
+  "investorCount": 7,
+  "isAmendment": false,
+  "issuer": "CL Big Sky Medical Access Fund LP",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Texas",
+  "regionCode": "TX",
+  "relatedPersons": [
+   {
+    "name": "- Carlton Lane Capital LLC",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Robert D Anderson",
+    "roles": [
+     "Executive Officer"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Pooled investment fund interest"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2150580/000215058026000001/0002150580-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2150580/000215058026000001/primary_doc.xml"
+ },
+ "021-610076": {
+  "accession": "0002167507-26-000001",
+  "amountOffered": 5000000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 3025000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002167507",
+  "city": "West Des Moines",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610076",
+  "filed": "2026-12-29",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610076",
+  "industry": "Investing",
+  "industrySlug": "investing",
+  "investorCount": 22,
+  "isAmendment": false,
+  "issuer": "Asymmetria Investors IV, LLC - Pinedge (PS)",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 50000,
+  "purchaserNamesDisclosed": false,
+  "region": "Iowa",
+  "regionCode": "IA",
+  "relatedPersons": [
+   {
+    "name": "Greg Carstensen",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Chad P. Carstensen",
+    "roles": [
+     "Promoter"
+    ]
+   },
+   {
+    "name": "Asymmetria Capital Partners LLC",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "DJ G. Stewart",
+    "roles": [
+     "Promoter"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2167507/000216750726000001/0002167507-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167507/000216750726000001/primary_doc.xml"
+ },
+ "021-610078": {
+  "accession": "0001863359-26-000003",
+  "amountOffered": 7639780,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 7639780,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001863359",
+  "city": "San Francisco",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610078",
+  "filed": "2026-12-30",
+  "firstSale": "2026-09-08",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610078",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 11,
+  "isAmendment": false,
+  "issuer": "Lumen Energy, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Peter Light",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Michael Sachdev",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1863359/000186335926000003/0001863359-26-000003-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1863359/000186335926000003/primary_doc.xml"
+ },
+ "021-610087": {
+  "accession": "0001804972-26-000001",
+  "amountOffered": 15300000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 7199991,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0001804972",
+  "city": "West Sacramento",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610087",
+  "filed": "2026-12-30",
+  "firstSale": "2026-12-10",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610087",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 18,
+  "isAmendment": false,
+  "issuer": "Better Meat Co.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "California",
+  "regionCode": "CA",
+  "relatedPersons": [
+   {
+    "name": "Paul Shapiro",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Beena Goldenberg",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Glenn Hickman",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Pamela Marrone",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Steve Jurvetson",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity",
+   "Option, warrant, or other right to acquire another security",
+   "Security to be acquired upon exercise"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1804972/000180497226000001/0001804972-26-000001-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/1804972/000180497226000001/primary_doc.xml"
+ },
+ "021-610126": {
+  "accession": "0001062993-26-006708",
+  "amountOffered": 950000,
+  "amountOfferedDisclosure": "disclosed",
+  "amountSold": 950000,
+  "amountSoldDisclosure": "disclosed",
+  "cik": "0002003006",
+  "city": "Hackensack",
+  "coIssuers": [],
+  "exemptions": [
+   "Rule 506(b)"
+  ],
+  "fileNumber": "021-610126",
+  "filed": "2026-12-30",
+  "firstSale": "2026-12-18",
+  "firstSaleDisclosure": "date",
+  "form": "D",
+  "id": "021-610126",
+  "industry": "Other",
+  "industrySlug": "other",
+  "investorCount": 1,
+  "isAmendment": false,
+  "issuer": "Brooklyn Dumpling Parent Holdings, Inc.",
+  "issuerSize": "Decline to Disclose",
+  "minimumInvestment": 0,
+  "purchaserNamesDisclosed": false,
+  "region": "New Jersey",
+  "regionCode": "NJ",
+  "relatedPersons": [
+   {
+    "name": "Jeff Galletly",
+    "roles": [
+     "Executive Officer",
+     "Director"
+    ]
+   },
+   {
+    "name": "Igor Kostioutchenko",
+    "roles": [
+     "Executive Officer"
+    ]
+   },
+   {
+    "name": "Pat Carey",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Tim Driscoll",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Daniel Nauth",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Claudia Lezcano",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Rose Registre",
+    "roles": [
+     "Director"
+    ]
+   },
+   {
+    "name": "Ashley Davis",
+    "roles": [
+     "Director"
+    ]
+   }
+  ],
+  "salesRecipients": [],
+  "securities": [
+   "Equity"
+  ],
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2003006/000106299326006708/0001062993-26-006708-index.html",
+  "stage": "undisclosed",
+  "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2003006/000106299326006708/primary_doc.xml"
  }
 }

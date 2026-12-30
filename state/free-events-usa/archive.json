@@ -8,6 +8,15 @@
   "title": "100 Years of Tea",
   "venue": "Howson Branch"
  },
+ "apl-1st-3rd-wednesday-online-talk-time-7792333": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "1st & 3rd Wednesday Online Talk Time",
+  "venue": "Online Event"
+ },
  "apl-3d-printing-open-hours-7788530": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -15,6 +24,15 @@
   "state": "TX",
   "time": "5 p.m. (end time not in the source)",
   "title": "3D Printing Open Hours - A drop-in session",
+  "venue": "Central Library"
+ },
+ "apl-ableton-beginners-7792495": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Ableton for Beginners",
   "venue": "Central Library"
  },
  "apl-all-ages-storytime-7784117": {
@@ -44,6 +62,24 @@
   "title": "All Ages Storytime",
   "venue": "Little Walnut Creek Branch"
  },
+ "apl-all-ages-storytime-7788737": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-all-ages-storytime-7788739": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Windsor Park Branch"
+ },
  "apl-all-ages-storytime-7790068": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -53,6 +89,96 @@
   "title": "All Ages Storytime",
   "venue": "Central Library"
  },
+ "apl-all-ages-storytime-7790169": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Central Library"
+ },
+ "apl-all-ages-storytime-7790170": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Central Library"
+ },
+ "apl-all-ages-storytime-7790904": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-all-ages-storytime-7790905": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-all-ages-storytime-7791312": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-all-ages-storytime-7791313": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-all-ages-storytime-7791888": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-all-ages-storytime-7791889": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-all-ages-storytime-7792183": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Little Walnut Creek Branch"
+ },
+ "apl-all-ages-storytime-7792184": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "All Ages Storytime",
+  "venue": "Little Walnut Creek Branch"
+ },
  "apl-all-ages-storytime-holiday-7784794": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -61,6 +187,15 @@
   "time": "10:30 a.m. (end time not in the source)",
   "title": "All Ages Storytime: Holiday",
   "venue": "Little Walnut Creek Branch"
+ },
+ "apl-all-ages-storytime-pajama-party-7791976": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "All Ages Storytime: Pajama Party",
+  "venue": "Hampton Branch at Oak Hill"
  },
  "apl-animanga-club-7785979": {
   "city": "Austin",
@@ -80,6 +215,15 @@
   "title": "AniManga Club - Teen Anime/Manga Fans age 13-18 welcome!",
   "venue": "Austin Public Library"
  },
+ "apl-animanga-club-7790938": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "AniManga Club - Teen Anime/Manga Fans age 13-18 welcome!",
+  "venue": "Austin Public Library"
+ },
  "apl-aplan-7788853": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -88,6 +232,33 @@
   "time": "5 p.m. (end time not in the source)",
   "title": "APLAN - Austin Public Library LAN Party",
   "venue": "Howson Branch"
+ },
+ "apl-aplan-arcade-7789280": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T17:00:00-06:00",
+  "state": "TX",
+  "time": "5 p.m. (end time not in the source)",
+  "title": "APLAN: Arcade - Single-Screen Party Game Night",
+  "venue": "Howson Branch"
+ },
+ "apl-arbor-day-contest-poster-making-7792569": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Arbor Day Contest Poster Making",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-art-after-school-jar-snow-globe-7792156": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Art After School: Jar Snow Globe - tarde de artes y manualidades",
+  "venue": "Little Walnut Creek Branch"
  },
  "apl-art-smart-season-special-7790070": {
   "city": "Austin",
@@ -129,6 +300,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-17T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "ASL Practice",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-asl-practice-7791838": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:00:00-06:00",
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "ASL Practice",
@@ -224,6 +404,15 @@
   "title": "Baby's First Symphony with Austin Soundwaves: Outside!",
   "venue": "Twin Oaks Branch"
  },
+ "apl-barking-book-buddies-7789901": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Barking Book Buddies - Lectura con nuestro amigo perruno",
+  "venue": "Yarborough Branch"
+ },
  "apl-barking-book-buddies-7790114": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -260,6 +449,15 @@
   "title": "Beginners Drumming Class",
   "venue": "Carver Branch"
  },
+ "apl-beginners-drumming-class-7786161": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Beginners Drumming Class",
+  "venue": "Carver Branch"
+ },
  "apl-beginning-spanish-class-7786583": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -273,6 +471,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T18:45:00-06:00",
+  "state": "TX",
+  "time": "6:45 p.m. (end time not in the source)",
+  "title": "Beginning Spanish Class",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-beginning-spanish-class-7792338": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:45:00-06:00",
   "state": "TX",
   "time": "6:45 p.m. (end time not in the source)",
   "title": "Beginning Spanish Class",
@@ -296,6 +503,24 @@
   "title": "Bicycle Repair Workshop - Presented by Austin Yellow Bike Project",
   "venue": "Windsor Park Branch"
  },
+ "apl-bilingual-books-and-babies-7792055": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Bilingual Books and Babies - Libros y bebés bilingües",
+  "venue": "Southeast Branch"
+ },
+ "apl-bizaid-business-orientation-7791305": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "BizAid Business Orientation",
+  "venue": "Little Walnut Creek Branch"
+ },
  "apl-board-books-7772605": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -304,6 +529,24 @@
   "time": "5 p.m. (end time not in the source)",
   "title": "Board with Books",
   "venue": "Central Library"
+ },
+ "apl-board-books-tabletop-rpg-edition-7789780": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T17:30:00-06:00",
+  "state": "TX",
+  "time": "5:30 p.m. (end time not in the source)",
+  "title": "Board with Books - Tabletop RPG Edition",
+  "venue": "Central Library"
+ },
+ "apl-board-game-bash-7788567": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Board Game Bash",
+  "venue": "Spicewood Springs Branch"
  },
  "apl-board-game-bash-spicewood-springs-7779206": {
   "city": "Austin",
@@ -322,6 +565,15 @@
   "time": "6 p.m. (end time not in the source)",
   "title": "Board Game Bash at Spicewood Springs",
   "venue": "Spicewood Springs Branch"
+ },
+ "apl-board-game-club-7792385": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T17:00:00-06:00",
+  "state": "TX",
+  "time": "5 p.m. (end time not in the source)",
+  "title": "Board Game Club",
+  "venue": "Hampton Branch at Oak Hill"
  },
  "apl-board-game-fun-7775688": {
   "city": "Austin",
@@ -386,6 +638,15 @@
   "title": "Books and Babies",
   "venue": "Hampton Branch at Oak Hill"
  },
+ "apl-books-and-babies-7788767": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Windsor Park Branch"
+ },
  "apl-books-and-babies-7789545": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -404,10 +665,118 @@
   "title": "Books and Babies",
   "venue": "Terrazas Branch"
  },
+ "apl-books-and-babies-7789955": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Howson Branch"
+ },
+ "apl-books-and-babies-7790173": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Central Library"
+ },
+ "apl-books-and-babies-7790174": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Central Library"
+ },
+ "apl-books-and-babies-7790181": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Central Library"
+ },
  "apl-books-and-babies-7790338": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-books-and-babies-7790866": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies - for non-walking babies from 0-12 months",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-books-and-babies-7790867": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies - for non-walking babies from 0-12 months",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-books-and-babies-7791031": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Terrazas Branch"
+ },
+ "apl-books-and-babies-7791217": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-books-and-babies-7791289": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-books-and-babies-7791290": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-books-and-babies-7792309": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Books and Babies",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-books-and-babies-7792312": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T14:00:00-06:00",
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Books and Babies",
@@ -458,6 +827,15 @@
   "title": "Chair Yoga with Chelsea",
   "venue": "Milwood Branch"
  },
+ "apl-chair-yoga-chelsea-7790830": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Chair Yoga with Chelsea",
+  "venue": "Milwood Branch"
+ },
  "apl-chess-club-7776771": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -493,6 +871,33 @@
   "time": "4:30 p.m. (end time not in the source)",
   "title": "Chess Club - Club de ajedrez",
   "venue": "Southeast Branch"
+ },
+ "apl-chess-club-7788532": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Chess Club",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-chess-club-7790370": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Chess Club",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-chess-club-7791526": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Chess Club - Club de Ajedrez",
+  "venue": "Pleasant Hill Branch"
  },
  "apl-chess-club-kids-teens-7775700": {
   "city": "Austin",
@@ -566,6 +971,15 @@
   "title": "Coding4All - A Creative Coding Workshop!",
   "venue": "Yarborough Branch"
  },
+ "apl-coding4all-7792506": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T17:45:00-06:00",
+  "state": "TX",
+  "time": "5:45 p.m. (end time not in the source)",
+  "title": "Coding4All - A Creative Coding Workshop!",
+  "venue": "Central Library"
+ },
  "apl-collage-corner-7784579": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -575,6 +989,15 @@
   "title": "Collage Corner",
   "venue": "Milwood Branch"
  },
+ "apl-community-story-hour-japanese-7791256": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-03T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Community Story Hour in Japanese",
+  "venue": "Central Library"
+ },
  "apl-computer-class-austin-free-net-7790342": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -582,6 +1005,15 @@
   "state": "TX",
   "time": "12:30 p.m. (end time not in the source)",
   "title": "Computer class with Austin Free-Net - Clase de computación con Austin Free-Net",
+  "venue": "Southeast Branch"
+ },
+ "apl-computer-classes-austin-free-net-7789673": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Computer classes with Austin Free-Net - Clases de computación con Austin FreeNet",
   "venue": "Southeast Branch"
  },
  "apl-computer-help-7790489": {
@@ -638,6 +1070,15 @@
   "title": "Computer Help - One on One computer assistance",
   "venue": "Pleasant Hill Branch"
  },
+ "apl-computer-help-7792329": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Computer Help - One on One computer assistance",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-craft-social-7783579": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -673,6 +1114,42 @@
   "time": "2 p.m. (end time not in the source)",
   "title": "The Crafty Adult - Glass Beaded Earrings & Necklaces",
   "venue": "Yarborough Branch"
+ },
+ "apl-crafty-adult-7791826": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "The Crafty Adult - 2027 Visions: Zines and Junk Journals",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-crafty-adult-basket-weaving-7792567": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "The Crafty Adult: Basket Weaving - with Melissa Knight",
+  "venue": "Terrazas Branch"
+ },
+ "apl-crafty-adult-beaded-plant-7789218": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Crafty Adult: Beaded Plant",
+  "venue": "Southeast Branch"
+ },
+ "apl-crafty-adult-coloring-pages-7790681": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "The Crafty Adult: Coloring Pages",
+  "venue": "Hampton Branch at Oak Hill"
  },
  "apl-crafty-adult-embroidered-photographs-7789263": {
   "city": "Austin",
@@ -728,6 +1205,15 @@
   "title": "Crafty Adult: Holiday Ornaments - Adulto Astuto",
   "venue": "Little Walnut Creek Branch"
  },
+ "apl-crafty-adult-reverse-applique-sewing-7790048": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T17:30:00-06:00",
+  "state": "TX",
+  "time": "5:30 p.m. (end time not in the source)",
+  "title": "The Crafty Adult: Reverse Appliqué Sewing - with Jennifer Connor",
+  "venue": "Spicewood Springs Branch"
+ },
  "apl-crafty-adult-simmer-pot-jars-and-dala-horses-7775664": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -755,6 +1241,15 @@
   "title": "The Crafty Adult: Winter Cheer Gift Making and Gift Wrapping - Have a Low-Cost Holiday at APL!",
   "venue": "Windsor Park Branch"
  },
+ "apl-creative-writing-workshop-7792336": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T12:00:00-06:00",
+  "state": "TX",
+  "time": "12 p.m. (end time not in the source)",
+  "title": "Creative Writing Workshop",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-cuentos-con-senora-lili-programa-en-espanol-7785096": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -773,6 +1268,15 @@
   "title": "Deep Dives into Popular Films",
   "venue": "Terrazas Branch"
  },
+ "apl-detective-fiction-book-club-new-years-meet-greet-7792327": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Detective Fiction Book Club - New Year's Meet & Greet",
+  "venue": "Windsor Park Branch"
+ },
  "apl-dig-it-gardening-texas-mushroom-gardening-7789889": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -789,6 +1293,15 @@
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Disability Dialogues Book Club",
+  "venue": "Yarborough Branch"
+ },
+ "apl-disability-dialogues-book-club-7788969": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Disability Dialogues Book Club - The Mourner's Bestiary",
   "venue": "Yarborough Branch"
  },
  "apl-dungeons-dragons-7784413": {
@@ -813,6 +1326,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Dungeons & Dragons Club",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-dungeons-dragons-club-7791454": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T16:00:00-06:00",
   "state": "TX",
   "time": "4 p.m. (end time not in the source)",
   "title": "Dungeons & Dragons Club",
@@ -872,6 +1394,60 @@
   "title": "Early Literacy Playgroup",
   "venue": "Menchaca Road Branch"
  },
+ "apl-early-literacy-playgroup-7789860": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-early-literacy-playgroup-7789861": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-early-literacy-playgroup-7791034": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Terrazas Branch"
+ },
+ "apl-early-literacy-playgroup-7791871": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-early-literacy-playgroup-7791872": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "Menchaca Road Branch"
+ },
+ "apl-early-literacy-playgroup-7792499": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playgroup",
+  "venue": "St. John Branch"
+ },
  "apl-early-literacy-playtime-7788104": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -889,6 +1465,42 @@
   "time": "10 a.m. (end time not in the source)",
   "title": "Early Literacy Playtime",
   "venue": "Cepeda Branch"
+ },
+ "apl-early-literacy-playtime-7790278": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playtime",
+  "venue": "Cepeda Branch"
+ },
+ "apl-early-literacy-playtime-7790279": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Early Literacy Playtime",
+  "venue": "Cepeda Branch"
+ },
+ "apl-english-practice-7792090": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "English Practice - Practiquemos Inglés",
+  "venue": "Terrazas Branch"
+ },
+ "apl-english-practice-7792091": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "English Practice - Practiquemos Inglés",
+  "venue": "Terrazas Branch"
  },
  "apl-english-practice-hablemos-ingles-7775404": {
   "city": "Austin",
@@ -935,6 +1547,15 @@
   "title": "Fiber Arts Social",
   "venue": "Yarborough Branch"
  },
+ "apl-fiber-arts-social-7789011": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Fiber Arts Social",
+  "venue": "Yarborough Branch"
+ },
  "apl-fiber-arts-untangled-yarners-7786533": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -953,10 +1574,37 @@
   "title": "Fiber Arts with the Untangled Yarners - Experts and Novices Welcome",
   "venue": "Austin Public Library"
  },
+ "apl-fiber-arts-untangled-yarners-7792396": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Fiber Arts with the Untangled Yarners - Experts and Novices Welcome",
+  "venue": "St. John Branch"
+ },
+ "apl-fiber-arts-untangled-yarners-7792397": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Fiber Arts with the Untangled Yarners - Experts and Novices Welcome",
+  "venue": "St. John Branch"
+ },
  "apl-film-strip-club-7774865": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Film Strip Club - 16mm Direct Animation Workshop",
+  "venue": "Howson Branch"
+ },
+ "apl-film-strip-club-7788834": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Film Strip Club - 16mm Direct Animation Workshop",
@@ -980,6 +1628,15 @@
   "title": "Free ESL Class at Twin Oaks",
   "venue": "Twin Oaks Branch"
  },
+ "apl-free-esl-class-twin-oaks-7791637": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Free ESL Class at Twin Oaks",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-free-play-friday-7788108": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -987,6 +1644,15 @@
   "state": "TX",
   "time": "10 a.m. (end time not in the source)",
   "title": "Free Play Friday",
+  "venue": "Cepeda Branch"
+ },
+ "apl-free-play-fridays-7790299": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Free Play Fridays",
   "venue": "Cepeda Branch"
  },
  "apl-free-yoga-windsor-park-library-7782915": {
@@ -1034,6 +1700,15 @@
   "title": "Gentle Yoga & Sound Bath Meditation with Tracy",
   "venue": "Yarborough Branch"
  },
+ "apl-gentle-yoga-sound-bath-meditation-tracy-7790567": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Gentle Yoga & Sound Bath Meditation with Tracy",
+  "venue": "Yarborough Branch"
+ },
  "apl-get-crafty-perler-play-7784157": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1060,6 +1735,15 @@
   "time": "6:30 p.m. (end time not in the source)",
   "title": "Graphic Novel Book Club - Daughters of Snow and Cinders",
   "venue": "Central Library"
+ },
+ "apl-historical-fiction-book-club-7791927": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Historical Fiction Book Club - The Girl From Guernica",
+  "venue": "Hampton Branch at Oak Hill"
  },
  "apl-holiday-clothing-swap-7789446": {
   "city": "Austin",
@@ -1097,6 +1781,24 @@
   "title": "Homeschool Social",
   "venue": "Pleasant Hill Branch"
  },
+ "apl-homeschool-social-7791478": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Homeschool Social",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-homeschool-social-7792582": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Homeschool Social",
+  "venue": "Ruiz Branch"
+ },
  "apl-homeschool-social-winter-cheer-7790112": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1105,6 +1807,24 @@
   "time": "11 a.m. (end time not in the source)",
   "title": "Homeschool Social: Winter Cheer",
   "venue": "Ruiz Branch"
+ },
+ "apl-hooks-and-needles-7790369": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Hooks and Needles",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-horror-book-club-you-7789830": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Horror Book Club: You",
+  "venue": "St. John Branch"
  },
  "apl-imagination-station-7787317": {
   "city": "Austin",
@@ -1115,6 +1835,15 @@
   "title": "Imagination Station - Library",
   "venue": "Twin Oaks Branch"
  },
+ "apl-imagination-station-ice-cream-parlor-7788766": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Imagination Station: Ice Cream Parlor",
+  "venue": "Windsor Park Branch"
+ },
  "apl-intro-3d-printing-7789619": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1122,6 +1851,15 @@
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Intro to 3D Printing - Learn how to 3D Model",
+  "venue": "Central Library"
+ },
+ "apl-intro-digital-media-snowflakes-procreate-7792542": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Intro to Digital Media: Snowflakes on Procreate",
   "venue": "Central Library"
  },
  "apl-introduction-mahjong-7785259": {
@@ -1133,6 +1871,15 @@
   "title": "Introduction to Mahjong",
   "venue": "Twin Oaks Branch"
  },
+ "apl-kids-crafternoon-lego-lab-7790949": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Kids Crafternoon: Lego Lab - for ages 6 and up!",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-kids-crafternoon-water-color-painting-7785986": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1142,6 +1889,33 @@
   "title": "Kids Crafternoon: Water Color Painting - for ages 6 and up!",
   "venue": "Twin Oaks Branch"
  },
+ "apl-kids-crafternoon-winter-perler-beads-7790827": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Kids Crafternoon: Winter Perler Beads",
+  "venue": "Milwood Branch"
+ },
+ "apl-kids-create-7791969": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Kids Create",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-kids-create-collaged-trinket-boxes-7792580": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Kids Create: Collaged Trinket Boxes",
+  "venue": "Ruiz Branch"
+ },
  "apl-kids-create-holiday-cards-7791066": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1150,6 +1924,15 @@
   "time": "3:30 p.m. (end time not in the source)",
   "title": "Kids Create: Holiday Cards",
   "venue": "St. John Branch"
+ },
+ "apl-kids-create-squeegee-paintings-7785916": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Kids Create: Squeegee Paintings",
+  "venue": "Central Library"
  },
  "apl-kids-create-stuffie-sleepover-7789888": {
   "city": "Austin",
@@ -1177,6 +1960,42 @@
   "time": "4 p.m. (end time not in the source)",
   "title": "Kids' Yoga for Beginners",
   "venue": "Yarborough Branch"
+ },
+ "apl-kids-yoga-beginners-7790154": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Kids' Yoga for Beginners",
+  "venue": "Yarborough Branch"
+ },
+ "apl-kinder-storytime-german-7791258": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T11:30:00-06:00",
+  "state": "TX",
+  "time": "11:30 a.m. (end time not in the source)",
+  "title": "Kinder Storytime in German",
+  "venue": "Central Library"
+ },
+ "apl-latinas-anxiety-7790445": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-10T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Latinas & Anxiety - English Language",
+  "venue": "Ruiz Branch"
+ },
+ "apl-leamos-juntos-7790887": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Leamos Juntos - Spanish/English Storytime",
+  "venue": "Twin Oaks Branch"
  },
  "apl-lego-club-7779100": {
   "city": "Austin",
@@ -1259,6 +2078,69 @@
   "title": "Lego Lab",
   "venue": "Howson Branch"
  },
+ "apl-lego-lab-7790256": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T16:30:00-06:00",
+  "state": "TX",
+  "time": "4:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "Cepeda Branch"
+ },
+ "apl-lego-lab-7790257": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T16:30:00-06:00",
+  "state": "TX",
+  "time": "4:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "Cepeda Branch"
+ },
+ "apl-lego-lab-7790450": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "Milwood Branch"
+ },
+ "apl-lego-lab-7791405": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-lego-lab-7791971": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "LEGO Lab",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-lego-lab-7792496": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "St. John Branch"
+ },
+ "apl-lego-lab-7792497": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Lego Lab",
+  "venue": "St. John Branch"
+ },
  "apl-lets-play-go-7772446": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1267,6 +2149,24 @@
   "time": "10 a.m. (end time not in the source)",
   "title": "Let's Play Go",
   "venue": "Spicewood Springs Branch"
+ },
+ "apl-lets-play-go-7788543": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Let's Play Go",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-lisons-ensemble-7790896": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Lisons Ensemble - French/English Storytime",
+  "venue": "Twin Oaks Branch"
  },
  "apl-little-builders-7784307": {
   "city": "Austin",
@@ -1295,6 +2195,15 @@
   "title": "For the Love of Books Club - A NO HOMEWORK Book Club",
   "venue": "Milwood Branch"
  },
+ "apl-love-books-club-7790829": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "For the Love of Books Club - A NO HOMEWORK Book Club",
+  "venue": "Milwood Branch"
+ },
  "apl-mahjong-meet-7788814": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1313,6 +2222,15 @@
   "title": "Memory Café",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-memory-cafe-7788922": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Memory Café",
+  "venue": "Carver Branch"
+ },
  "apl-memory-cafe-7789237": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1326,6 +2244,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-13T12:00:00-06:00",
+  "state": "TX",
+  "time": "12 p.m. (end time not in the source)",
+  "title": "Mending Circle at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-mending-circle-spicewood-springs-7788555": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-10T12:00:00-06:00",
   "state": "TX",
   "time": "12 p.m. (end time not in the source)",
   "title": "Mending Circle at Spicewood Springs",
@@ -1376,10 +2303,28 @@
   "title": "Morning Mah Jongg!",
   "venue": "Howson Branch"
  },
+ "apl-morning-mah-jongg-7790107": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Morning Mah Jongg!",
+  "venue": "Howson Branch"
+ },
  "apl-music-and-movement-7784270": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Music and Movement",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-music-and-movement-7788764": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T14:00:00-06:00",
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Music and Movement",
@@ -1421,6 +2366,51 @@
   "title": "Music & Movement",
   "venue": "Terrazas Branch"
  },
+ "apl-music-movement-7791001": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Ruiz Branch"
+ },
+ "apl-music-movement-7791029": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Terrazas Branch"
+ },
+ "apl-music-movement-7791037": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Terrazas Branch"
+ },
+ "apl-music-movement-7791216": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-music-movement-7791221": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Music & Movement",
+  "venue": "Hampton Branch at Oak Hill"
+ },
  "apl-nature-sensory-play-7790111": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1430,6 +2420,15 @@
   "title": "Nature Sensory Play",
   "venue": "Southeast Branch"
  },
+ "apl-nature-sensory-playgroup-7791025": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Nature Sensory Playgroup",
+  "venue": "Terrazas Branch"
+ },
  "apl-new-year-vision-board-workshop-7788334": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1438,6 +2437,24 @@
   "time": "2 p.m. (end time not in the source)",
   "title": "New Year Vision Board Workshop - featuring Sari Fujimaru",
   "venue": "Pleasant Hill Branch"
+ },
+ "apl-new-year-vision-board-workshop-sari-fujimaru-7790326": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "New Year Vision Board Workshop with Sari Fujimaru",
+  "venue": "Cepeda Branch"
+ },
+ "apl-no-homework-book-club-7791014": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "No Homework Book Club - (formerly For the Love of Books)",
+  "venue": "Old Quarry Branch"
  },
  "apl-noche-de-fiesta-7789946": {
   "city": "Austin",
@@ -1502,6 +2519,24 @@
   "title": "Online ESL class",
   "venue": "Online Event"
  },
+ "apl-online-esl-class-7792330": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Online ESL class",
+  "venue": "Online Event"
+ },
+ "apl-online-esl-class-7792331": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Online ESL class",
+  "venue": "Online Event"
+ },
  "apl-pajama-storytime-7784327": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1510,6 +2545,15 @@
   "time": "6:30 p.m. (end time not in the source)",
   "title": "Pajama Storytime",
   "venue": "Milwood Branch"
+ },
+ "apl-pajama-storytime-7788762": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Pajama Storytime",
+  "venue": "Windsor Park Branch"
  },
  "apl-pajama-storytime-7790067": {
   "city": "Austin",
@@ -1529,6 +2573,24 @@
   "title": "Pajama Storytime",
   "venue": "Central Library"
  },
+ "apl-pajama-storytime-7790185": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Pajama Storytime",
+  "venue": "Central Library"
+ },
+ "apl-pajama-storytime-7790824": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Pajama Storytime",
+  "venue": "Milwood Branch"
+ },
  "apl-parenting-hour-7788891": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1537,6 +2599,33 @@
   "time": "11:30 a.m. (end time not in the source)",
   "title": "Parenting Hour - Parenting through the Holidays",
   "venue": "Windsor Park Branch"
+ },
+ "apl-parenting-hour-7789313": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T11:30:00-06:00",
+  "state": "TX",
+  "time": "11:30 a.m. (end time not in the source)",
+  "title": "Parenting Hour - Handling Big Emotions",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-perler-beads-7792498": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Perler Beads",
+  "venue": "St. John Branch"
+ },
+ "apl-persian-community-story-hour-7791257": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Persian Community Story Hour",
+  "venue": "Central Library"
  },
  "apl-person-virtual-true-crime-book-club-7779847": {
   "city": "Austin",
@@ -1554,6 +2643,24 @@
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Piano Caroling at the Library",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-plant-swap-7792078": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Plant Swap",
+  "venue": "Terrazas Branch"
+ },
+ "apl-plantas-medicinales-con-chaman-jesus-garcia-7790026": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Plantas Medicinales con Chamán Jesús García - En EspañoI | In Spanish",
   "venue": "Windsor Park Branch"
  },
  "apl-pokemon-craft-play-7784348": {
@@ -1587,6 +2694,24 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-17T09:00:00-06:00",
+  "state": "TX",
+  "time": "9 a.m. (end time not in the source)",
+  "title": "Pop Up Library Van Stop",
+  "venue": "Mobile Library"
+ },
+ "apl-pop-library-van-stop-7792530": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Pop Up Library Van Stop",
+  "venue": "Mobile Library"
+ },
+ "apl-pop-library-van-stop-7792536": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T09:00:00-06:00",
   "state": "TX",
   "time": "9 a.m. (end time not in the source)",
   "title": "Pop Up Library Van Stop",
@@ -1628,6 +2753,24 @@
   "title": "Practiquemos Español",
   "venue": "Windsor Park Branch"
  },
+ "apl-practiquemos-espanol-7791777": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Practiquemos Español",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-practiquemos-espanol-7792273": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Practiquemos Español",
+  "venue": "Windsor Park Branch"
+ },
  "apl-practiquemos-espanol-spicewood-springs-7782896": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1659,6 +2802,24 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-29T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Practiquemos Español at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-practiquemos-espanol-spicewood-springs-7788655": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Practiquemos Español at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-practiquemos-espanol-spicewood-springs-7788656": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T18:00:00-06:00",
   "state": "TX",
   "time": "6 p.m. (end time not in the source)",
   "title": "Practiquemos Español at Spicewood Springs",
@@ -1700,10 +2861,46 @@
   "title": "Preschool Storytime",
   "venue": "Spicewood Springs Branch"
  },
+ "apl-preschool-storytime-7791218": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Preschool Storytime",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-preschool-storytime-7792311": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Preschool Storytime",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-puzzle-swap-7788644": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Puzzle Swap",
+  "venue": "Spicewood Springs Branch"
+ },
  "apl-qigong-meditation-7787504": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-11T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Qigong Meditation",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-qigong-meditation-7792350": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T14:00:00-06:00",
   "state": "TX",
   "time": "2 p.m. (end time not in the source)",
   "title": "Qigong Meditation",
@@ -1717,6 +2914,42 @@
   "time": "6:30 p.m. (end time not in the source)",
   "title": "Read the Author Book Club - Jasmine Guillory",
   "venue": "Milwood Branch"
+ },
+ "apl-read-author-book-club-7788493": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Read the Author Book Club - Joanne Harris",
+  "venue": "Milwood Branch"
+ },
+ "apl-reading-rainbow-book-club-north-7789264": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T15:00:00-06:00",
+  "state": "TX",
+  "time": "3 p.m. (end time not in the source)",
+  "title": "Reading the Rainbow Book Club: North",
+  "venue": "Yarborough Branch"
+ },
+ "apl-reading-rainbow-book-club-south-7789687": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T19:00:00-06:00",
+  "state": "TX",
+  "time": "7 p.m. (end time not in the source)",
+  "title": "Reading the Rainbow Book Club: South - In-Person & Virtual",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-root-canopy-hands-mycorrhizal-fungi-workshop-7791919": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Root to Canopy - A Hands-On Mycorrhizal Fungi Workshop",
+  "venue": "Ruiz Branch"
  },
  "apl-science-monday-7786399": {
   "city": "Austin",
@@ -1754,6 +2987,24 @@
   "title": "Seed Gathering",
   "venue": "Carver Branch"
  },
+ "apl-seed-gathering-7789633": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Seed Gathering",
+  "venue": "Central Library"
+ },
+ "apl-seed-sorting-7792328": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Seed Sorting",
+  "venue": "Pleasant Hill Branch"
+ },
  "apl-senior-book-club-7778937": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1778,6 +3029,15 @@
   "start": "2026-12-23T10:30:00-06:00",
   "state": "TX",
   "time": "10:30 a.m. (end time not in the source)",
+  "title": "Senior Social Hour",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-senior-social-hour-7790611": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
   "title": "Senior Social Hour",
   "venue": "Windsor Park Branch"
  },
@@ -1817,6 +3077,15 @@
   "title": "Sew Much Fun: Stars",
   "venue": "Ruiz Branch"
  },
+ "apl-shrinky-dinks-everyone-7790610": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Shrinky Dinks for Everyone!",
+  "venue": "Windsor Park Branch"
+ },
  "apl-sound-bath-meditation-7779933": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1826,10 +3095,37 @@
   "title": "Sound Bath Meditation - with Yvonne Stull",
   "venue": "Howson Branch"
  },
+ "apl-south-austin-senior-activity-center-book-club-7791707": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "South Austin Senior Activity Center Book Club",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-spanish-english-music-movement-7784837": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-20T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "Spanish-English Music & Movement - Música y movimiento español-inglés",
+  "venue": "Little Walnut Creek Branch"
+ },
+ "apl-spanish-english-music-movement-7792137": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-03T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "Spanish-English Music & Movement - Música y movimiento español-inglés",
+  "venue": "Little Walnut Creek Branch"
+ },
+ "apl-spanish-english-music-movement-7792138": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-10T14:30:00-06:00",
   "state": "TX",
   "time": "2:30 p.m. (end time not in the source)",
   "title": "Spanish-English Music & Movement - Música y movimiento español-inglés",
@@ -1853,6 +3149,42 @@
   "title": "Spanish-English Storytime - Hora de cuentos en dos idiomas",
   "venue": "Little Walnut Creek Branch"
  },
+ "apl-spanish-english-storytime-7790177": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Spanish-English Storytime",
+  "venue": "Central Library"
+ },
+ "apl-spanish-english-storytime-7792051": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Spanish-English Storytime - Cuentos bilingües",
+  "venue": "Southeast Branch"
+ },
+ "apl-spanish-english-storytime-7792165": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Spanish-English Storytime - Hora de cuentos en dos idiomas",
+  "venue": "Little Walnut Creek Branch"
+ },
+ "apl-spanish-english-storytime-7792166": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Spanish-English Storytime - Hora de cuentos en dos idiomas",
+  "venue": "Little Walnut Creek Branch"
+ },
  "apl-spanish-english-storytime-holiday-7784782": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1861,6 +3193,15 @@
   "time": "9:30 a.m. (end time not in the source)",
   "title": "Spanish-English Storytime: Holiday - Hora de cuentos en dos idiomas",
   "venue": "Little Walnut Creek Branch"
+ },
+ "apl-spicewood-springs-adult-social-hour-7788707": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Spicewood Springs Adult Social Hour",
+  "venue": "Spicewood Springs Branch"
  },
  "apl-spicewood-springs-afternoon-book-club-7783325": {
   "city": "Austin",
@@ -1916,6 +3257,24 @@
   "title": "Steeped In Books",
   "venue": "Hampton Branch at Oak Hill"
  },
+ "apl-steeped-books-7792371": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Steeped In Books",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-steeped-books-7792372": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Steeped In Books",
+  "venue": "Hampton Branch at Oak Hill"
+ },
  "apl-stem-builder-lab-7790337": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -1938,6 +3297,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-31T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Storytime & Little Messy Art",
+  "venue": "Terrazas Branch"
+ },
+ "apl-storytime-little-messy-art-7791032": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
   "state": "TX",
   "time": "10:30 a.m. (end time not in the source)",
   "title": "Storytime & Little Messy Art",
@@ -2015,6 +3383,33 @@
   "title": "Talk Time",
   "venue": "Windsor Park Branch"
  },
+ "apl-talk-time-7789350": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Talk Time",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-talk-time-7791571": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Talk Time",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-talk-time-7791572": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Talk Time",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-talk-time-spicewood-springs-7772384": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2028,6 +3423,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-16T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Talk Time at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-talk-time-spicewood-springs-7791110": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T13:00:00-06:00",
   "state": "TX",
   "time": "1 p.m. (end time not in the source)",
   "title": "Talk Time at Spicewood Springs",
@@ -2055,6 +3459,24 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-29T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Tech Savvy Seniors",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-tech-savvy-seniors-7791655": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Tech Savvy Seniors",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-tech-savvy-seniors-7791656": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T09:30:00-06:00",
   "state": "TX",
   "time": "9:30 a.m. (end time not in the source)",
   "title": "Tech Savvy Seniors",
@@ -2096,10 +3518,28 @@
   "title": "Teen Library Fellowship Convening",
   "venue": "Central Library"
  },
+ "apl-teen-library-fellowship-convening-7784212": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Teen Library Fellowship Convening",
+  "venue": "Central Library"
+ },
  "apl-teen-social-7788220": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Teen Social",
+  "venue": "Pleasant Hill Branch"
+ },
+ "apl-teen-social-7791063": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T13:00:00-06:00",
   "state": "TX",
   "time": "1 p.m. (end time not in the source)",
   "title": "Teen Social",
@@ -2132,6 +3572,24 @@
   "title": "Teen Writers Group - All teens 13-18 welcome",
   "venue": "Central Library"
  },
+ "apl-teens-only-dungeons-dragons-7792212": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T13:30:00-06:00",
+  "state": "TX",
+  "time": "1:30 p.m. (end time not in the source)",
+  "title": "Teens Only: Dungeons & Dragons",
+  "venue": "Little Walnut Creek Branch"
+ },
+ "apl-terrazas-sketch-crew-7790858": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "The Terrazas Sketch Crew - A Monthly Drawing Meetup",
+  "venue": "Terrazas Branch"
+ },
  "apl-theatre-ages-7787416": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2159,6 +3617,24 @@
   "title": "Toddler Free Play",
   "venue": "Southeast Branch"
  },
+ "apl-toddler-music-circle-7790820": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Toddler Music Circle",
+  "venue": "Milwood Branch"
+ },
+ "apl-toddler-music-circle-7790821": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Toddler Music Circle",
+  "venue": "Milwood Branch"
+ },
  "apl-toddler-storytime-7786402": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2177,6 +3653,24 @@
   "title": "Toddler Storytime",
   "venue": "Hampton Branch at Oak Hill"
  },
+ "apl-toddler-storytime-7788732": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-toddler-storytime-7788733": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T09:30:00-06:00",
+  "state": "TX",
+  "time": "9:30 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Windsor Park Branch"
+ },
  "apl-toddler-storytime-7790335": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2185,6 +3679,78 @@
   "time": "10:15 a.m. (end time not in the source)",
   "title": "Toddler Storytime",
   "venue": "Spicewood Springs Branch"
+ },
+ "apl-toddler-storytime-7790962": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Ruiz Branch"
+ },
+ "apl-toddler-storytime-7791214": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-toddler-storytime-7791215": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-toddler-storytime-7791219": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-toddler-storytime-7791220": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-toddler-storytime-7792310": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-toddler-storytime-7792313": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-13T10:15:00-06:00",
+  "state": "TX",
+  "time": "10:15 a.m. (end time not in the source)",
+  "title": "Toddler Storytime",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-toddler-yoga-storytime-atx-yoga-girl-7790165": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "TX",
+  "time": "10 a.m. (end time not in the source)",
+  "title": "Toddler Yoga Storytime with ATX Yoga Girl",
+  "venue": "Central Library"
  },
  "apl-tuesday-night-make-play-7789541": {
   "city": "Austin",
@@ -2213,6 +3779,24 @@
   "title": "Tuesday Night Make & Play",
   "venue": "Terrazas Branch"
  },
+ "apl-tuesday-night-make-play-7791027": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Tuesday Night Make & Play",
+  "venue": "Terrazas Branch"
+ },
+ "apl-tuesday-night-make-play-7791036": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "Tuesday Night Make & Play",
+  "venue": "Terrazas Branch"
+ },
  "apl-turkish-community-storyhour-7786288": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2221,6 +3805,24 @@
   "time": "10:30 a.m. (end time not in the source)",
   "title": "Turkish Community Storyhour - Türkçe Hikaye Saatimize Davetlisiniz!",
   "venue": "Central Library"
+ },
+ "apl-tween-dd-spicewood-springs-7789705": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-09T13:00:00-06:00",
+  "state": "TX",
+  "time": "1 p.m. (end time not in the source)",
+  "title": "Tween D&D at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-tween-writing-workshop-badgerdog-7792545": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T15:30:00-06:00",
+  "state": "TX",
+  "time": "3:30 p.m. (end time not in the source)",
+  "title": "Tween Writing Workshop with Badgerdog",
+  "venue": "Howson Branch"
  },
  "apl-ukrainian-storytime-spicewood-springs-7779955": {
   "city": "Austin",
@@ -2267,6 +3869,15 @@
   "title": "VICTORY Tutoring",
   "venue": "Little Walnut Creek Branch"
  },
+ "apl-victory-tutoring-7791719": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "TX",
+  "time": "4 p.m. (end time not in the source)",
+  "title": "VICTORY Tutoring",
+  "venue": "Twin Oaks Branch"
+ },
  "apl-victory-tutoring-sponsored-aisd-7786877": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2294,6 +3905,15 @@
   "title": "Virtual Graphic Novel Book Club - End of Year Best & Worst",
   "venue": "Online Event"
  },
+ "apl-virtual-graphic-novel-book-club-7791012": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Virtual Graphic Novel Book Club - Billy Bat v1",
+  "venue": "Online Event"
+ },
  "apl-virtual-graphic-novel-book-club-jr-7790085": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2311,6 +3931,15 @@
   "time": "7 p.m. (end time not in the source)",
   "title": "Virtual Romance Book Club: How You Get the Girl by Anita Kelly",
   "venue": "Online Event"
+ },
+ "apl-watch-and-make-paddington-7792579": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T11:00:00-06:00",
+  "state": "TX",
+  "time": "11 a.m. (end time not in the source)",
+  "title": "Watch and Make: Paddington",
+  "venue": "Ruiz Branch"
  },
  "apl-watch-make-paddington-party-7785322": {
   "city": "Austin",
@@ -2357,10 +3986,28 @@
   "title": "Weeknight Cinema: Silent Nights - The Gold Rush (NR) 1925",
   "venue": "John Gillum Branch"
  },
+ "apl-weeknight-cinema-silents-sound-7792366": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T17:45:00-06:00",
+  "state": "TX",
+  "time": "5:45 p.m. (end time not in the source)",
+  "title": "Weeknight Cinema: Silents to Sound - Sunset Boulevard (NR) 1950",
+  "venue": "John Gillum Branch"
+ },
  "apl-windsor-park-neighborhood-book-club-7775993": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-08T18:30:00-06:00",
+  "state": "TX",
+  "time": "6:30 p.m. (end time not in the source)",
+  "title": "Windsor Park Neighborhood Book Club",
+  "venue": "Windsor Park Branch"
+ },
+ "apl-windsor-park-neighborhood-book-club-7790491": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-12T18:30:00-06:00",
   "state": "TX",
   "time": "6:30 p.m. (end time not in the source)",
   "title": "Windsor Park Neighborhood Book Club",
@@ -2393,6 +4040,15 @@
   "title": "Winter Cheer at Howson",
   "venue": "Howson Branch"
  },
+ "apl-wintry-drawing-workshop-tweens-sarah-doan-7790037": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T14:00:00-06:00",
+  "state": "TX",
+  "time": "2 p.m. (end time not in the source)",
+  "title": "Wintry Drawing Workshop for Tweens with Sarah Doan",
+  "venue": "Central Library"
+ },
  "apl-wooden-bookmark-painting-7789442": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2409,6 +4065,15 @@
   "state": "TX",
   "time": "5:30 p.m. (end time not in the source)",
   "title": "Write with Spike",
+  "venue": "Hampton Branch at Oak Hill"
+ },
+ "apl-write-spike-7792255": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-05T17:30:00-06:00",
+  "state": "TX",
+  "time": "5:30 p.m. (end time not in the source)",
+  "title": "Write with Spike - Writing Workshop with Spike Gillespie",
   "venue": "Hampton Branch at Oak Hill"
  },
  "apl-writing-miguel-7784919": {
@@ -2447,6 +4112,24 @@
   "title": "YA for Adults Book Club",
   "venue": "Hampton Branch at Oak Hill"
  },
+ "apl-ya-adults-book-club-spicewood-springs-7788685": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-07T19:00:00-06:00",
+  "state": "TX",
+  "time": "7 p.m. (end time not in the source)",
+  "title": "YA for Adults Book Club at Spicewood Springs",
+  "venue": "Spicewood Springs Branch"
+ },
+ "apl-yarn-and-yammer-7788632": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T18:00:00-06:00",
+  "state": "TX",
+  "time": "6 p.m. (end time not in the source)",
+  "title": "Yarn and Yammer",
+  "venue": "Spicewood Springs Branch"
+ },
  "apl-yellow-bike-pop-repair-clinic-7784955": {
   "city": "Austin",
   "source": "Austin Public Library",
@@ -2460,6 +4143,15 @@
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-19T10:30:00-06:00",
+  "state": "TX",
+  "time": "10:30 a.m. (end time not in the source)",
+  "title": "Yoga Bilingüe con Aneika | Bilingual Yoga with Aneika",
+  "venue": "Southeast Branch"
+ },
+ "apl-yoga-bilingue-con-aneika-bilingual-yoga-aneika-7787648": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-02T10:30:00-06:00",
   "state": "TX",
   "time": "10:30 a.m. (end time not in the source)",
   "title": "Yoga Bilingüe con Aneika | Bilingual Yoga with Aneika",
@@ -2510,10 +4202,37 @@
   "title": "Yoga with Patti",
   "venue": "Carver Branch"
  },
+ "apl-yoga-patti-7786145": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-06T12:30:00-06:00",
+  "state": "TX",
+  "time": "12:30 p.m. (end time not in the source)",
+  "title": "Yoga with Patti",
+  "venue": "Carver Branch"
+ },
  "apl-yoga-patti-7787338": {
   "city": "Austin",
   "source": "Austin Public Library",
   "start": "2026-12-14T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "Yoga with Patti",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-yoga-patti-7791618": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-04T14:30:00-06:00",
+  "state": "TX",
+  "time": "2:30 p.m. (end time not in the source)",
+  "title": "Yoga with Patti",
+  "venue": "Twin Oaks Branch"
+ },
+ "apl-yoga-patti-7791619": {
+  "city": "Austin",
+  "source": "Austin Public Library",
+  "start": "2027-01-11T14:30:00-06:00",
   "state": "TX",
   "time": "2:30 p.m. (end time not in the source)",
   "title": "Yoga with Patti",
@@ -57190,7 +58909,7 @@
   "start": "2027-01-25T16:00:00-06:00",
   "state": "IL",
   "time": "4 p.m.–5 p.m.",
-  "title": "Create-Your-Own: Capes and Crooks",
+  "title": "Create-Your-Own: Panels and Plotlines",
   "venue": "Near North"
  },
  "cpl-6b2c3f943c44772f5f58629d": {
@@ -59019,6 +60738,2652 @@
   "time": "1:30 p.m.–4:30 p.m.",
   "title": "Tabletop Gaming Open Shop",
   "venue": "Sulzer Regional"
+ },
+ "cpl-6b33c7c2821b6e002c15cb79": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-21T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "World Kamishibai Forum Festival Performances for Children and Families",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33c91012cb570045120713": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–4:30 p.m.",
+  "title": "World Kamishibai Forum Festival for Artists, Educators, Librarians and Storytellers",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33dbf8788e168f279d234a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d234b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d234c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d234d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d234e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d234f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2350": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2351": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2352": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2353": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2354": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2355": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-08T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2356": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-15T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2357": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-22T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2358": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-29T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2359": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-10T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-17T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-24T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-01T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-08T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-15T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d235f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-22T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2360": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-07-29T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2361": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-05T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2362": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-12T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2363": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-19T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2364": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-08-26T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2365": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-02T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2366": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-09T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2367": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-16T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2368": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-23T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2369": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-09-30T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-07T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-14T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-21T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-10-28T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-04T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d236f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-11T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2370": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-11-18T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2371": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-02T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2372": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-09T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2373": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-16T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2374": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-23T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dbf8788e168f279d2375": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-12-30T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Baby and Toddler Story Time",
+  "venue": "Near North"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3e7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3e8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3e9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3ea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3eb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcb5ee7fa0750ba3a3ec": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Science Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcd2ca937b98224c29cc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Saturday Stories and Crafts",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcd2ca937b98224c29cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Saturday Stories and Crafts",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dcd2ca937b98224c29ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-27T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Saturday Stories and Crafts",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dd2f788e168f279d23f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dd2f788e168f279d23fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dd2f788e168f279d23fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-20T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33dd68ee7fa0750ba3a486": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33dd68ee7fa0750ba3a487": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "The Artist's Studio at the Library",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33dd8e59f14694f03b0294": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-03T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Children's Craft: Junk Journals",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b33ddb05681ad9469c0ede0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddb05681ad9469c0ede9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-29T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "South Shore"
+ },
+ "cpl-6b33ddd159f14694f03b0297": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Open Play at the Library",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33ddd159f14694f03b0298": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Open Play at the Library",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33ddd159f14694f03b0299": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Open Play at the Library",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33ddd159f14694f03b029a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Open Play at the Library",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33ddefee7fa0750ba3a493": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a494": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a495": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a496": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a497": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a498": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33ddefee7fa0750ba3a499": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33dec0e81fb69af221be08": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Create Club",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33dec0e81fb69af221be09": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Create Club",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33dec0e81fb69af221be0a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Create Club",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33df13ca937b98224c29e7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Wednesday Workshop",
+  "venue": "North Pulaski"
+ },
+ "cpl-6b33e2be59f14694f03b0377": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-05T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Claws DIY: Nail Art and Decorate a Claw Clip",
+  "venue": "Uptown"
+ },
+ "cpl-6b33e2f8788e168f279d2482": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2483": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2484": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2485": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2486": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2487": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2488": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2489": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d248f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-07T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2490": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-14T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2491": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-21T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2492": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-28T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2493": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-05T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2494": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-12T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2495": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-19T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2496": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-05-26T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2497": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-02T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e2f8788e168f279d2498": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-06-09T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Tween Takeover",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b33e5d87825e56fabbfe029": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe02f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe030": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe031": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe032": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-10T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe033": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-17T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe034": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e5d87825e56fabbfe035": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T18:00:00-05:00",
+  "state": "IL",
+  "time": "6 p.m.–7:30 p.m.",
+  "title": "Wednesday in Stitches",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b33e6287825e56fabbfe039": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Preschool Story Time and Play Group",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33e6287825e56fabbfe03a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Preschool Story Time and Play Group",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33e6287825e56fabbfe03b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Preschool Story Time and Play Group",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33e6287825e56fabbfe03c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Preschool Story Time and Play Group",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33e6287825e56fabbfe03d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Preschool Story Time and Play Group",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33e643a31c88945d4a7aa1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e643a31c88945d4a7aa8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Tales for Twos and Threes",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e7255681ad9469c0ef97": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-07T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef98": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef99": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-04T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0ef9f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0efa0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-11T16:15:00-06:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0efa1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-18T16:15:00-05:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0efa2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T16:15:00-05:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7255681ad9469c0efa3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T16:15:00-05:00",
+  "state": "IL",
+  "time": "4:15 p.m.–5:15 p.m.",
+  "title": "Tinkering Time: Chess Club",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e7f4e81fb69af221bedd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Pokémon Club",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33e7f4e81fb69af221bede": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Pokémon Club",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33e7f4e81fb69af221bedf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Pokémon Club",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33e7f4e81fb69af221bee0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4:30 p.m.",
+  "title": "Pokémon Club",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33e8185681ad9469c0efb8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-09T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efb9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efba": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efbb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efbc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efbd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-13T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efbe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-20T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efbf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efc0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-06T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efc1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-13T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8185681ad9469c0efc2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-20T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Family Story Time",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03f5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-10T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03f6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03f7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-14T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03fa": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-21T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03fb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-28T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03fc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-07T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03fd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-14T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ba59f14694f03b03fe": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-21T15:00:00-05:00",
+  "state": "IL",
+  "time": "3 p.m.–3:30 p.m.",
+  "title": "Parachute Play",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33e8ea59f14694f03b0417": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b0418": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b0419": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-01T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-08T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-22T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-08T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-15T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-22T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e8ea59f14694f03b041f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-29T15:30:00-05:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:45 p.m.",
+  "title": "Afterschool Board and Video Game Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e92eca937b98224c2a86": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-11T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Kids' Crafternoon: New Year's Wishing Wands",
+  "venue": "Mayfair"
+ },
+ "cpl-6b33e95e5681ad9469c0efe5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Preschool Story Time / La hora del cuento",
+  "venue": "Toman"
+ },
+ "cpl-6b33e95e5681ad9469c0efe6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Preschool Story Time / La hora del cuento",
+  "venue": "Toman"
+ },
+ "cpl-6b33e95e5681ad9469c0efe7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Preschool Story Time / La hora del cuento",
+  "venue": "Toman"
+ },
+ "cpl-6b33e95e5681ad9469c0efe8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Preschool Story Time / La hora del cuento",
+  "venue": "Toman"
+ },
+ "cpl-6b33e9987825e56fabbfe0cb": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-12T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0cc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0cd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-26T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0ce": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0cf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-16T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0d0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-02T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0d1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-16T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9987825e56fabbfe0d2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-30T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Drawing Club",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33e9d87825e56fabbfe0d9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0da": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0db": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0dc": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0dd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0de": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e5": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-03T11:15:00-06:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e7": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-24T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0e9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T10:30:00-05:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9d87825e56fabbfe0ea": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-31T11:15:00-05:00",
+  "state": "IL",
+  "time": "11:15 a.m.–11:45 a.m.",
+  "title": "Tots and Toddlers Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6bd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6be": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6bf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6c0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-03T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6c1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6c2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-17T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33e9f5ee7fa0750ba3a6c3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-24T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:30 a.m.",
+  "title": "Storypalooza",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33ea43ca937b98224c2aa1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Read, Write, Draw",
+  "venue": "North Pulaski"
+ },
+ "cpl-6b33ea617825e56fabbfe0f8": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Crafternoon",
+  "venue": "Toman"
+ },
+ "cpl-6b33ea617825e56fabbfe0f9": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-20T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Crafternoon",
+  "venue": "Toman"
+ },
+ "cpl-6b33ea7b59f14694f03b0447": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "A Snowy Town",
+  "venue": "Blackstone"
+ },
+ "cpl-6b33ebd1e81fb69af221bf73": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Family Game Night",
+  "venue": "Whitney M. Young, Jr."
+ },
+ "cpl-6b33ec4ee81fb69af221bf7c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf7d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf7e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf7f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-21T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf80": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf81": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf82": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf83": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf84": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf85": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-18T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf86": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf87": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-25T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf88": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T12:30:00-06:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf89": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T13:15:00-06:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf8a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf8b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-25T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf8c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T12:30:00-05:00",
+  "state": "IL",
+  "time": "12:30 p.m.–1 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec4ee81fb69af221bf8d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-04-01T13:15:00-05:00",
+  "state": "IL",
+  "time": "1:15 p.m.–1:45 p.m.",
+  "title": "Read and Sign Baby Story Time",
+  "venue": "West Loop"
+ },
+ "cpl-6b33ec7d5681ad9469c0f02a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Tween Book Club: The Door Of No Return",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b33eca5a31c88945d4a7c01": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-14T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33eca5a31c88945d4a7c02": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33eca5a31c88945d4a7c03": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-11T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33eca5a31c88945d4a7c04": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-04T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33eca5a31c88945d4a7c05": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-23T16:00:00-05:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "Edgewater"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c0c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c0d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c0e": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c0f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-05T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c10": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-19T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c11": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-26T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c12": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-05T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c13": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-12T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ecb4a31c88945d4a7c14": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-03-19T10:00:00-05:00",
+  "state": "IL",
+  "time": "10 a.m.–11 a.m.",
+  "title": "Book Builders",
+  "venue": "Harold Washington Library Center"
+ },
+ "cpl-6b33ef9ea31c88945d4a7c88": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–10:30 a.m.",
+  "title": "Milk and Cookies Book Club: Mouse Loves Snow",
+  "venue": "West Loop"
+ },
+ "cpl-6b33efffee7fa0750ba3a77d": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Brick by Brick: LEGO® Library Builders",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b33f3887825e56fabbfe35b": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T12:00:00-06:00",
+  "state": "IL",
+  "time": "12 p.m.–2 p.m.",
+  "title": "Drop-In Peace Craft Honoring Dr. Martin Luther King Jr.",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b33f3c3a1a4bb9c8159aec2": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-16T13:00:00-06:00",
+  "state": "IL",
+  "time": "1 p.m.–1:45 p.m.",
+  "title": "Curious Kids Club",
+  "venue": "West Town"
+ },
+ "cpl-6b33f67b7825e56fabbfe447": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–12 p.m.",
+  "title": "LEGO® Club",
+  "venue": "Bezazian"
+ },
+ "cpl-6b33f9807825e56fabbfe507": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-08T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Come, Stay, Play",
+  "venue": "South Chicago"
+ },
+ "cpl-6b33f9807825e56fabbfe508": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-15T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Come, Stay, Play",
+  "venue": "South Chicago"
+ },
+ "cpl-6b33f9807825e56fabbfe509": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-22T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Come, Stay, Play",
+  "venue": "South Chicago"
+ },
+ "cpl-6b33f9807825e56fabbfe50a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T10:00:00-06:00",
+  "state": "IL",
+  "time": "10 a.m.–12 p.m.",
+  "title": "Come, Stay, Play",
+  "venue": "South Chicago"
+ },
+ "cpl-6b33f9f1118a429cd4b8ae24": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T10:30:00-06:00",
+  "state": "IL",
+  "time": "10:30 a.m.–11:15 a.m.",
+  "title": "Saturday Story Time",
+  "venue": "Little Italy"
+ },
+ "cpl-6b33fa34118a429cd4b8ae27": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Fold, Cut and Create: Snowflakes",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b33faaca5e29d9c39ea3f68": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Crafternoon",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33fb3469d78e9cbd2c9378": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-23T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Read, Write, Draw",
+  "venue": "Legler Regional"
+ },
+ "cpl-6b33fc1d7825e56fabbfe5b0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Dungeons & Dragons Club",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b33fc1d7825e56fabbfe5b1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T13:30:00-06:00",
+  "state": "IL",
+  "time": "1:30 p.m.–2:30 p.m.",
+  "title": "Dungeons & Dragons Club",
+  "venue": "Lincoln Belmont"
+ },
+ "cpl-6b33fc92118a429cd4b8aef0": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-24T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Stories Come Alive Workshop with Lifeline Theatre",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b33ff03a5e29d9c39ea3ff6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5:30 p.m.",
+  "title": "LEGO® at the Library",
+  "venue": "West Town"
+ },
+ "cpl-6b33ff2c2e67059c994b41c4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–4:30 p.m.",
+  "title": "Read-Along and Craft: Martin's Big Words",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b340123ca937b98224c303a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-28T16:30:00-06:00",
+  "state": "IL",
+  "time": "4:30 p.m.–5:30 p.m.",
+  "title": "Crafternoon",
+  "venue": "South Shore"
+ },
+ "cpl-6b3402148d13f39c5d6e2b91": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-29T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "National Puzzle Day Fun",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b34023059f14694f03b0b5a": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Picture Frame Decorating",
+  "venue": "Oriole Park"
+ },
+ "cpl-6b340266118a429cd4b8af74": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-30T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Kids Cook! with Schoolhouse Kitchen + Studio",
+  "venue": "Mayfair"
+ },
+ "cpl-6b34038469d78e9cbd2c94c6": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3 p.m.",
+  "title": "Pokémon Club",
+  "venue": "Budlong Woods"
+ },
+ "cpl-6b3404a77825e56fabbfe72c": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-31T15:00:00-06:00",
+  "state": "IL",
+  "time": "3 p.m.–4 p.m.",
+  "title": "Play Chess with Ms. M",
+  "venue": "Hegewisch"
+ },
+ "cpl-6b3404fea5e29d9c39ea413f": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-02T18:00:00-06:00",
+  "state": "IL",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Tween Book Club",
+  "venue": "Chicago Lawn"
+ },
+ "cpl-6b340529a5e29d9c39ea4147": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-06T11:00:00-06:00",
+  "state": "IL",
+  "time": "11 a.m.–12 p.m.",
+  "title": "Stories Come Alive Workshop with Lifeline Theatre",
+  "venue": "Rogers Park"
+ },
+ "cpl-6b340558a5e29d9c39ea4152": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-10T15:30:00-06:00",
+  "state": "IL",
+  "time": "3:30 p.m.–5:30 p.m.",
+  "title": "Sweetheart Slime Lab",
+  "venue": "Wrightwood-Ashburn"
+ },
+ "cpl-6b340570ca937b98224c31df": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-02-27T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–3:30 p.m.",
+  "title": "Dungeons & Dragons Club: Current Currency",
+  "venue": "Edgebrook"
+ },
+ "cpl-6b3416413c44772f5f59c6b1": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "DIY Candle Making Workshop",
+  "venue": "North Austin"
+ },
+ "cpl-6b341668357d162f6abf7acd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-06T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Teen Gaming: Press Play",
+  "venue": "Austin"
+ },
+ "cpl-6b341677357d162f6abf7acf": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-13T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "North Austin"
+ },
+ "cpl-6b34167f357d162f6abf7ad4": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-17T14:00:00-06:00",
+  "state": "IL",
+  "time": "2 p.m.–4 p.m.",
+  "title": "Vision Board Party",
+  "venue": "West Belmont"
+ },
+ "cpl-6b3416a03c44772f5f59c6bd": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-25T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–6 p.m.",
+  "title": "D.I.Y. Project: Bath Bombs",
+  "venue": "North Austin"
+ },
+ "cpl-6b34173689c5d52f8363fe74": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-27T17:00:00-06:00",
+  "state": "IL",
+  "time": "5 p.m.–7 p.m.",
+  "title": "Canvas and Conversation",
+  "venue": "North Austin"
+ },
+ "cpl-6b341a79357d162f6abf7ce3": {
+  "city": "Chicago",
+  "source": "Chicago Public Library",
+  "start": "2027-01-19T16:00:00-06:00",
+  "state": "IL",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Southside Scholarship Information Session",
+  "venue": "Chicago Public Library"
  },
  "loc-421542-202612031000": {
   "city": "Washington",
@@ -64825,6 +69190,15 @@
   "title": "Garden Conflict Transformation Circle— A 2-Month Journey for Community Gardeners | Session #2",
   "venue": "Virtual/Online Workshop"
  },
+ "nyc-2262944": {
+  "city": "New York",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T18:00:00-05:00",
+  "state": "NY",
+  "time": "6 p.m.–8 p.m.",
+  "title": "Building Bylaws for Membership",
+  "venue": "Virtual/Online Workshop"
+ },
  "nyc-2295663": {
   "city": "Brooklyn",
   "source": "NYC Parks via NYC Open Data",
@@ -64933,6 +69307,15 @@
   "city": "Bronx",
   "source": "NYC Parks via NYC Open Data",
   "start": "2026-12-09T16:00:00-05:00",
+  "state": "NY",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+  "venue": "Williamsbridge Oval"
+ },
+ "nyc-2306280": {
+  "city": "Bronx",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T16:00:00-05:00",
   "state": "NY",
   "time": "4 p.m.–5 p.m.",
   "title": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
@@ -65577,6 +69960,15 @@
   "title": "Jr. Knicks Basketball Clinic at Alfred E Smith Recreation Center (Ages: 8 to 10)",
   "venue": "Alfred E. Smith Playground"
  },
+ "nyc-2325814": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T15:15:00-05:00",
+  "state": "NY",
+  "time": "3:15 p.m.–4 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Alfred E Smith Recreation Center (Ages:8 to 10)",
+  "venue": "Alfred E. Smith Playground"
+ },
  "nyc-2325820": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -66000,6 +70392,24 @@
   "title": "Jr. Knicks Basketball Clinic at Highbridge Recreation Center (Ages: 8 to 10)",
   "venue": "Highbridge Park"
  },
+ "nyc-2331192": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T16:00:00-05:00",
+  "state": "NY",
+  "time": "4 p.m.–5 p.m.",
+  "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 8-10)",
+  "venue": "Gertrude Ederle Recreation Center"
+ },
+ "nyc-2331193": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T17:00:00-05:00",
+  "state": "NY",
+  "time": "5 p.m.–6 p.m.",
+  "title": "Jr. Knicks Basketball Clinics at Gertrude Ederle Recreation Center (Ages 11-12)",
+  "venue": "Gertrude Ederle Recreation Center"
+ },
  "nyc-2331194": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -66162,6 +70572,24 @@
   "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 8-10)",
   "venue": "Constance Baker Motley Recreation Center"
  },
+ "nyc-2331294": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T15:00:00-05:00",
+  "state": "NY",
+  "time": "3 p.m.–5 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 11-12)",
+  "venue": "Constance Baker Motley Recreation Center"
+ },
+ "nyc-2331345": {
+  "city": "Manhattan",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-13T18:00:00-05:00",
+  "state": "NY",
+  "time": "6 p.m.–7 p.m.",
+  "title": "Jr. Knicks Basketball Clinic at Constance Baker Motley Recreation Center (Ages: 8-10)",
+  "venue": "Constance Baker Motley Recreation Center"
+ },
  "nyc-2331421": {
   "city": "Manhattan",
   "source": "NYC Parks via NYC Open Data",
@@ -66251,5 +70679,14 @@
   "time": "10 a.m.–4:30 p.m.",
   "title": "Wellness Weekend",
   "venue": "Wave Hill"
+ },
+ "nyc-2341608": {
+  "city": "New York",
+  "source": "NYC Parks via NYC Open Data",
+  "start": "2027-01-12T18:00:00-05:00",
+  "state": "NY",
+  "time": "6 p.m.–6:45 p.m.",
+  "title": "Full body Circuit Training",
+  "venue": "20 New York Ave Brooklyn, NY 11216"
  }
 }

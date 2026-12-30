@@ -1,9 +1,5 @@
 {
  "days": {
-  "2026-12-27": [
-   "/records/1a07c813358ef735/",
-   "/status/"
-  ],
   "2026-12-28": [
    "/status/"
   ],
@@ -17,6 +13,13 @@
    "/records/85cbdc83b0c238ba/",
    "/records/8a9b4b63017157f5/",
    "/records/977c9c2d99499fd6/",
+   "/status/"
+  ],
+  "2026-12-30": [
+   "/records/1ac532f25efe59db/",
+   "/records/a2b6ef04927de232/",
+   "/records/b4ebdb824132a543/",
+   "/records/bf4160aa48505831/",
    "/status/"
   ]
  }

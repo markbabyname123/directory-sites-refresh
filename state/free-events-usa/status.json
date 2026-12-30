@@ -1,19 +1,24 @@
 {
- "built_at": "2026-12-29T17:06:02.547140+00:00",
+ "built_at": "2026-12-30T16:58:27.194654+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4295,
+   "count": 4533,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 304,
+   "count": 298,
    "state": "DC"
   },
   {
+   "city": "Austin",
+   "count": 200,
+   "state": "TX"
+  },
+  {
    "city": "Manhattan",
-   "count": 58,
+   "count": 60,
    "state": "NY"
   },
   {
@@ -22,7 +27,7 @@
    "state": "NY"
   },
   {
-   "city": "Brooklyn",
+   "city": "Bronx",
    "count": 10,
    "state": "NY"
   },
@@ -32,58 +37,60 @@
    "state": "VA"
   },
   {
-   "city": "Bronx",
+   "city": "Brooklyn",
    "count": 9,
+   "state": "NY"
+  },
+  {
+   "city": "New York",
+   "count": 4,
    "state": "NY"
   },
   {
    "city": "Staten Island",
    "count": 2,
    "state": "NY"
-  },
-  {
-   "city": "New York",
-   "count": 2,
-   "state": "NY"
   }
  ],
  "by_source": {
-  "chicago-public-library": 4295,
-  "library-of-congress": 314,
-  "nyc-parks": 95
+  "austin-public-library": 200,
+  "chicago-public-library": 4533,
+  "library-of-congress": 308,
+  "nyc-parks": 99
  },
  "country": "US",
- "editorial_date": "2026-12-29",
- "event_count": 4704,
+ "editorial_date": "2026-12-30",
+ "event_count": 5140,
  "rejected": {
-  "cancelled": 7,
-  "past": 237
+  "cancelled": 1,
+  "duplicate": 4,
+  "past": 7
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4323 upcoming rows from the open-data API.",
+   "detail": "Read 4566 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4296,
+   "parsed": 4534,
    "status": "live"
   },
   {
-   "detail": "Read 488 rows. Kept those whose text says the event is free.",
+   "detail": "Read 481 rows. Kept those whose text says the event is free.",
    "id": "nyc-parks",
-   "parsed": 97,
+   "parsed": 100,
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (241 items).",
+   "detail": "Read the public RSS feed (204 items).",
    "id": "austin-public-library",
-   "parsed": 241,
+   "parsed": 204,
    "status": "live"
   },
   {
-   "detail": "Read 326 event records across 10 requests, waiting 5 seconds between them.",
+   "detail": "HTTPError: HTTP Error 525: <none> Kept the previous upcoming rows from this source.",
    "id": "library-of-congress",
-   "parsed": 314,
-   "status": "live"
+   "parsed": 0,
+   "status": "error"
   },
   {
    "detail": "Read 0 upcoming rows. Kept those with admission marked free.",
