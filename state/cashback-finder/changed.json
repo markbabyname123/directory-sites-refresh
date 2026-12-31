@@ -1,7 +1,18 @@
 {
  "days": {
-  "2026-12-28": [],
   "2026-12-29": [],
-  "2026-12-30": []
+  "2026-12-30": [],
+  "2026-12-31": [
+   "/",
+   "/categories/charity/",
+   "/categories/dining/",
+   "/categories/groceries/",
+   "/issuers/chase/",
+   "/offers/chase-q4-dining-flex-7/",
+   "/offers/chase-q4-dining/",
+   "/offers/chase-q4-grocery/",
+   "/offers/chase-q4-red-cross/",
+   "/stores/american-red-cross/"
+  ]
  }
 }
