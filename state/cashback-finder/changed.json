@@ -1,6 +1,5 @@
 {
  "days": {
-  "2026-12-29": [],
   "2026-12-30": [],
   "2026-12-31": [
    "/",
@@ -8,6 +7,21 @@
    "/categories/dining/",
    "/categories/groceries/",
    "/issuers/chase/",
+   "/offers/chase-q4-dining-flex-7/",
+   "/offers/chase-q4-dining/",
+   "/offers/chase-q4-grocery/",
+   "/offers/chase-q4-red-cross/",
+   "/stores/american-red-cross/"
+  ],
+  "2027-01-01": [
+   "/",
+   "/categories/charity/",
+   "/categories/dining/",
+   "/categories/groceries/",
+   "/categories/streaming/",
+   "/issuers/chase/",
+   "/offers/chase-q1-2027-grocery/",
+   "/offers/chase-q1-2027-streaming/",
    "/offers/chase-q4-dining-flex-7/",
    "/offers/chase-q4-dining/",
    "/offers/chase-q4-grocery/",
