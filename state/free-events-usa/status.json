@@ -1,24 +1,24 @@
 {
- "built_at": "2027-01-01T17:16:54.925912+00:00",
+ "built_at": "2027-01-02T16:07:22.465652+00:00",
  "by_city": [
   {
    "city": "Chicago",
-   "count": 4604,
+   "count": 4603,
    "state": "IL"
   },
   {
    "city": "Washington",
-   "count": 472,
+   "count": 381,
    "state": "DC"
   },
   {
    "city": "Manhattan",
-   "count": 58,
+   "count": 53,
    "state": "NY"
   },
   {
    "city": "Queens",
-   "count": 14,
+   "count": 10,
    "state": "NY"
   },
   {
@@ -28,12 +28,12 @@
   },
   {
    "city": "Bronx",
-   "count": 9,
+   "count": 8,
    "state": "NY"
   },
   {
    "city": "Brooklyn",
-   "count": 8,
+   "count": 6,
    "state": "NY"
   },
   {
@@ -48,23 +48,23 @@
   }
  ],
  "by_source": {
-  "chicago-public-library": 4604,
-  "library-of-congress": 482,
-  "nyc-parks": 96
+  "chicago-public-library": 4603,
+  "library-of-congress": 391,
+  "nyc-parks": 84
  },
  "country": "US",
- "editorial_date": "2027-01-01",
- "event_count": 5182,
+ "editorial_date": "2027-01-02",
+ "event_count": 5078,
  "rejected": {
   "cancelled": 6,
-  "past": 137
+  "past": 212
  },
  "site_url": "https://freeeventsusa.com",
  "sources": [
   {
-   "detail": "Read 4636 upcoming rows from the open-data API.",
+   "detail": "Read 4635 upcoming rows from the open-data API.",
    "id": "chicago-public-library",
-   "parsed": 4604,
+   "parsed": 4603,
    "status": "live"
   },
   {
@@ -74,15 +74,15 @@
    "status": "live"
   },
   {
-   "detail": "Read the public RSS feed (138 items).",
+   "detail": "Read the public RSS feed (205 items).",
    "id": "austin-public-library",
-   "parsed": 138,
+   "parsed": 205,
    "status": "live"
   },
   {
-   "detail": "Read 506 event records across 14 requests, waiting 5 seconds between them.",
+   "detail": "Read 406 event records across 13 requests, waiting 5 seconds between them.",
    "id": "library-of-congress",
-   "parsed": 486,
+   "parsed": 391,
    "status": "live"
   },
   {

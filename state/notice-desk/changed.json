@@ -1,12 +1,5 @@
 {
  "days": {
-  "2026-12-30": [
-   "/records/1ac532f25efe59db/",
-   "/records/a2b6ef04927de232/",
-   "/records/b4ebdb824132a543/",
-   "/records/bf4160aa48505831/",
-   "/status/"
-  ],
   "2026-12-31": [
    "/records/00c7f5691d27c293/",
    "/records/6e7ff172994d0ecd/",
@@ -76,6 +69,13 @@
    "/records/ef5a96bd102f5c74/",
    "/records/f4f64aa52815ef78/",
    "/records/f5cd9568363d4888/",
+   "/status/"
+  ],
+  "2027-01-02": [
+   "/records/31f4e265d49304ce/",
+   "/records/7dffca72dcc8b8ab/",
+   "/records/b827d1b93d4297a7/",
+   "/records/ce96d428b6a0e2b7/",
    "/status/"
   ]
  }

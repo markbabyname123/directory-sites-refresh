@@ -1,55 +1,5 @@
 {
  "days": {
-  "2026-12-30": [
-   "/",
-   "/feed/",
-   "/filings/rss-almb-26-80032/",
-   "/filings/rss-alsb-24-13034/",
-   "/filings/rss-caeb-21-11001/",
-   "/filings/rss-caeb-26-14379/",
-   "/filings/rss-caeb-26-26923/",
-   "/filings/rss-caeb-26-27650/",
-   "/filings/rss-caeb-26-27668/",
-   "/filings/rss-canb-23-51507/",
-   "/filings/rss-canb-24-50680/",
-   "/filings/rss-canb-25-42365/",
-   "/filings/rss-canb-25-51588/",
-   "/filings/rss-canb-26-30096/",
-   "/filings/rss-canb-26-50808/",
-   "/filings/rss-ctb-26-50682/",
-   "/filings/rss-dcb-26-00685/",
-   "/filings/rss-flsb-26-27167/",
-   "/filings/rss-ganb-26-67338/",
-   "/filings/rss-ilcb-25-70551/",
-   "/filings/rss-ilnb-14-41230/",
-   "/filings/rss-ilnb-25-13074/",
-   "/filings/rss-ilnb-25-19467/",
-   "/filings/rss-ilnb-25-19624/",
-   "/filings/rss-ilnb-26-06011/",
-   "/filings/rss-ilnb-26-14647/",
-   "/filings/rss-ilnb-26-18410/",
-   "/filings/rss-ilnb-26-21317/",
-   "/filings/rss-ilnb-26-21329/",
-   "/filings/rss-ksb-18-20776/",
-   "/filings/rss-ksb-25-20636/",
-   "/filings/rss-laeb-24-12511/",
-   "/filings/rss-laeb-26-11345/",
-   "/filings/rss-lawb-25-50760/",
-   "/filings/rss-mab-24-10275/",
-   "/filings/rss-mab-25-41270/",
-   "/filings/rss-mab-26-13094/",
-   "/filings/rss-meb-26-10295/",
-   "/filings/rss-mnb-15-30125/",
-   "/filings/rss-mnb-26-31547/",
-   "/filings/rss-mnb-26-32793/",
-   "/filings/rss-moeb-21-41571/",
-   "/filings/rss-ncmb-26-10160/",
-   "/filings/rss-ndb-12-30679/",
-   "/filings/rss-ndb-23-30352/",
-   "/filings/rss-okwb-26-12056/",
-   "/filings/rss-txeb-21-60451/",
-   "/filings/rss-txeb-24-40025/"
-  ],
   "2026-12-31": [
    "/",
    "/feed/",
@@ -164,6 +114,12 @@
    "/filings/rss-wyb-26-20609/",
    "/filings/rss-wyb-26-20610/",
    "/filings/sec-0001213900-26-134590/"
+  ],
+  "2027-01-02": [
+   "/",
+   "/feed/",
+   "/filings/rss-caeb-22-20632/",
+   "/filings/rss-ganb-27-50003/"
   ]
  }
 }
